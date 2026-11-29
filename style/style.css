@@ -6,7 +6,7 @@
 }
 
 :root {
-  --minColor: RGB(18, 39, 62);
+  --minColor: rgb(18, 39, 62);
   --fontColor: rgb(216, 179, 72);
 }
 
@@ -28,6 +28,7 @@ body {
   grid-template-rows: auto;
   width: 100%;
 }
+
 
 header {
   grid-area: header;
@@ -86,7 +87,9 @@ nav {
   background-image:
     linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a),
     url(../Img/nav2.jpg);
-  transition: transform 0.35s ease, filter 0.35s ease;
+  transition:
+    transform 0.35s ease,
+    filter 0.35s ease;
   height: auto;
   height: 660px;
   padding: 40px 16px;
@@ -105,7 +108,6 @@ nav {
   flex-direction: column;
   caret-color: transparent;
 }
-
 
 nav:hover {
   filter: brightness(1.05);

@@ -1,23 +1,26 @@
+let b = document.getElementById("c");
+window.onload = function () {
+  b.style.backgroundImage = " linear-gradient(to right, rgb(18, 39, 62), #0000009a),url('Img/logo.png')";
+  setTimeout(function () {
+    b.style.backgroundImage = "";
+  }, 4000);
+};
 
-let nav =document.getElementById("nav");
-
-const images = [
-  "Img/nev.jpg",
-  "Img/nav3.jpg",
-  "Img/nav2.jpg"
-];
+let nav = document.getElementById("nav");
+const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 
 let ci = 0;
 
-  nav.onclick = function () {
-    ci = ci + 1;
-    if (ci >= images.length) {
-      ci = 0;
-    }
-    nav.style.backgroundImage = 'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' + images[ci] + '")';
-  };
-
-
+nav.onclick = function () {
+  ci = ci + 1;
+  if (ci >= images.length) {
+    ci = 0;
+  }
+  nav.style.backgroundImage =
+    'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
+    images[ci] +
+    '")';
+};
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
@@ -88,7 +91,6 @@ let mohavza = document.querySelectorAll("img[rg]");
 function All1() {
   for (let i = 0; i < mohavza.length; i++) {
     let c1 = mohavza[i].parentElement;
-    c1.style.display = "";
   }
 }
 
@@ -97,7 +99,6 @@ function filter(rg) {
     let img = mohavza[i];
     let c1 = img.parentElement;
     let irg = img.getAttribute("rg");
-
     if (irg === rg) {
       c1.style.display = "";
     } else {
@@ -105,9 +106,11 @@ function filter(rg) {
     }
   }
 }
+
 all.onclick = function () {
   elasas = "all";
   search1();
+  vid.style.display = "none";
   all.style.backgroundColor = "rgb(216, 179, 72)";
   all.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -121,6 +124,7 @@ all.onclick = function () {
 by.onclick = function () {
   elasas = "ph";
   search1();
+  vid.style.display = "none";
   by.style.backgroundColor = "rgb(216, 179, 72)";
   by.style.backgroundImage = "none";
   all.style.backgroundColor = "";
@@ -133,6 +137,8 @@ by.onclick = function () {
 
 sd.onclick = function () {
   elasas = "kp";
+  search1();
+  vid.style.display = "none";
   sd.style.backgroundColor = "rgb(216, 179, 72)";
   sd.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -141,5 +147,4 @@ sd.onclick = function () {
   all.style.backgroundColor = "";
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
-  search1();
 };
