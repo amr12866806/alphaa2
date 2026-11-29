@@ -1,18 +1,38 @@
-
-let f=document.getElementById("c");
 window.onload = function () {
-  f.style.backgroundImage = "url(../Img/logo.png)";
-  f.style.backgroundColor = "rgb(245, 243, 239)";
-  f.style.backgroundRepeat = "no-repeat";
-  f.style.backgroundPosition = "center";
-  f.style.backgroundAttachment = "fixed";
+  const splash = document.createElement("div");
+  splash.style.position = "fixed";
+  splash.style.inset = "0";
+  splash.style.backgroundColor = "rgb(245, 243, 239)";
+  splash.style.display = "flex";
+  splash.style.alignItems = "center";
+  splash.style.justifyContent = "center";
+  splash.style.zIndex = "99999";
+  splash.style.opacity = "1";
+  splash.style.transition = "opacity 0.8s ease";
+
+  const logo = document.createElement("img");
+  logo.src = "Img/logo.png";
+  logo.alt = "Logo";
+  logo.style.maxWidth = "220px";
+  logo.style.maxHeight = "220px";
+  logo.style.objectFit = "contain";
+
+  // لو الصورة مش لقيت مسارها، هنعرف فوراً في الـ Console
+  logo.onerror = function () {
+    console.error("تعذر تحميل الصورة من المسار:", logo.src);
+  };
+
+  splash.appendChild(logo);
+  document.body.appendChild(splash);
+
   setTimeout(function () {
-    f.style.backgroundImage = "";
-    f.style.backgroundColor = "";
-    f.style.backgroundRepeat = "";
-    f.style.backgroundPosition = "";
-    f.style.backgroundAttachment = "";
-  }, 5000);
+    splash.style.opacity = "0";
+    splash.style.pointerEvents = "none";
+
+    setTimeout(function () {
+      splash.remove();
+    }, 800);
+  }, 1500);
 };
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
@@ -108,7 +128,7 @@ all.onclick = function () {
   by.style.backgroundColor = "";
   by.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
-     sd.style.backgroundColor = "";
+  sd.style.backgroundColor = "";
   sd.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
@@ -121,7 +141,7 @@ by.onclick = function () {
   all.style.backgroundColor = "";
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
-     sd.style.backgroundColor = "";
+  sd.style.backgroundColor = "";
   sd.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
@@ -133,7 +153,7 @@ sd.onclick = function () {
   by.style.backgroundColor = "";
   by.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
-     all.style.backgroundColor = "";
+  all.style.backgroundColor = "";
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
   search1();
