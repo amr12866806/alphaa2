@@ -1,39 +1,4 @@
-window.onload = function () {
-  const splash = document.createElement("div");
-  splash.style.position = "fixed";
-  splash.style.inset = "0";
-  splash.style.backgroundColor = "rgb(245, 243, 239)";
-  splash.style.display = "flex";
-  splash.style.alignItems = "center";
-  splash.style.justifyContent = "center";
-  splash.style.zIndex = "99999";
-  splash.style.opacity = "1";
-  splash.style.transition = "opacity 0.8s ease";
 
-  const logo = document.createElement("img");
-  logo.src = "Img/logo.png";
-  logo.alt = "Logo";
-  logo.style.maxWidth = "220px";
-  logo.style.maxHeight = "220px";
-  logo.style.objectFit = "contain";
-
-  // لو الصورة مش لقيت مسارها، هنعرف فوراً في الـ Console
-  logo.onerror = function () {
-    console.error("تعذر تحميل الصورة من المسار:", logo.src);
-  };
-
-  splash.appendChild(logo);
-  document.body.appendChild(splash);
-
-  setTimeout(function () {
-    splash.style.opacity = "0";
-    splash.style.pointerEvents = "none";
-
-    setTimeout(function () {
-      splash.remove();
-    }, 800);
-  }, 1500);
-};
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
 const vid = document.getElementById("vid");
