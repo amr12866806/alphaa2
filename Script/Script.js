@@ -8,8 +8,10 @@ window.onload = function () {
   b.style.backgroundImage =
     " linear-gradient(to right, rgb(18, 39, 62), #0000009a),url('Img/logo.png')";
   b.style.opacity = "1";
+  b.style.backgroundSize = "cover, 250px auto";
   b.style.pointerEvents = "auto";
   b.style.transition = "opacity 0.8s ease";
+  b.style.backgroundRepeat="no-repeat";
   setTimeout(function () {
     b.style.opacity = "0";
     b.style.pointerEvents = "none";
