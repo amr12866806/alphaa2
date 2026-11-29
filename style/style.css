@@ -84,6 +84,7 @@ nav {
   background-image:
     linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a),
     url(../Img/nav2.jpg);
+  transition: transform 0.35s ease, filter 0.35s ease;
   height: auto;
   height: 660px;
   padding: 40px 16px;
@@ -100,6 +101,16 @@ nav {
   color: white;
   text-shadow: 0 0 10px black;
   flex-direction: column;
+  caret-color: transparent;
+}
+
+
+nav:hover {
+  filter: brightness(1.05);
+}
+
+nav:active {
+  transform: scale(0.99);
 }
 
 nav input {
@@ -118,7 +129,6 @@ nav input {
   cursor: pointer;
   padding: 7px;
 
-  caret-color: transparent;
   user-select: none;
   -webkit-user-select: none;
 }

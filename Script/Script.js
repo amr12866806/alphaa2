@@ -1,4 +1,24 @@
 
+let nav =document.getElementById("nav");
+
+const images = [
+  "Img/nev.jpg",
+  "Img/nav3.jpg",
+  "Img/nav2.jpg"
+];
+
+let ci = 0;
+
+if (nav) {
+  nav.style.backgroundImage = `linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a)url("${images[ci]}")`;
+
+  nav.addEventListener("click", () => {
+    ci = (ci + 1) % images.length;
+    nav.style.backgroundImage = `linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a),url("${images[ci]}")`;
+  });
+}
+
+
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
 const vid = document.getElementById("vid");
