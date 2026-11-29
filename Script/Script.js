@@ -1,9 +1,19 @@
 let b = document.getElementById("c");
 window.onload = function () {
-  b.style.backgroundImage = " linear-gradient(to right, rgb(18, 39, 62), #0000009a),url('Img/logo.png')";
+  b.style.position = "fixed";
+  b.style.backgroundSize = "cover";
+  b.style.backgroundPosition = "center";
+  b.style.zIndex = "9999";
+  b.style.inset = "0";
+  b.style.backgroundImage =
+    " linear-gradient(to right, rgb(18, 39, 62), #0000009a),url('Img/logo.png')";
+  b.style.opacity = "1";
+  b.style.pointerEvents = "auto";
+  b.style.transition = "opacity 0.8s ease";
   setTimeout(function () {
-    b.style.backgroundImage = "";
-  }, 4000);
+    b.style.opacity = "0";
+    b.style.pointerEvents = "none";
+  }, 3000);
 };
 
 let nav = document.getElementById("nav");
