@@ -43,6 +43,8 @@ header {
   padding: 10px 20px;
   position: fixed;
   width: 100%;
+  z-index: 1000;
+  opacity: 1;
 }
 
 header span {
@@ -108,7 +110,6 @@ nav {
 nav:hover {
   filter: brightness(1.05);
 }
-
 nav:active {
   transform: scale(0.99);
 }

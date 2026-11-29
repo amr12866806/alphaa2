@@ -9,14 +9,14 @@ const images = [
 
 let ci = 0;
 
-if (nav) {
-  nav.style.backgroundImage = `linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a)url("${images[ci]}")`;
+  nav.onclick = function () {
+    ci = ci + 1;
+    if (ci >= images.length) {
+      ci = 0;
+    }
+    nav.style.backgroundImage = 'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' + images[ci] + '")';
+  };
 
-  nav.addEventListener("click", () => {
-    ci = (ci + 1) % images.length;
-    nav.style.backgroundImage = `linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a),url("${images[ci]}")`;
-  });
-}
 
 
 const search = document.getElementById("search");
