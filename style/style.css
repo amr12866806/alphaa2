@@ -48,7 +48,10 @@ header {
 header span {
   cursor: pointer;
 }
-
+header a {
+  text-decoration: none;
+  color: var(--fontColor);
+}
 header:hover {
   background-color: black;
   opacity: 0.85;
