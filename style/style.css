@@ -5,11 +5,6 @@
   font-family: "Cairo", sans-serif;
 }
 
-#c {
-  transition: opacity 0.8s ease, background-color 0.8s ease;
-  opacity: 1;
-}
-
 :root {
   --minColor: RGB(18, 39, 62);
   --fontColor: rgb(216, 179, 72);
