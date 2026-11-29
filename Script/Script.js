@@ -1,3 +1,19 @@
+
+let f=document.getElementById("c");
+window.onload = function () {
+  f.style.backgroundImage = "url(../Img/logo.png)";
+  f.style.backgroundColor = "rgb(245, 243, 239)";
+  f.style.backgroundRepeat = "no-repeat";
+  f.style.backgroundPosition = "center";
+  f.style.backgroundAttachment = "fixed";
+  setTimeout(function () {
+    f.style.backgroundImage = "";
+    f.style.backgroundColor = "";
+    f.style.backgroundRepeat = "";
+    f.style.backgroundPosition = "";
+    f.style.backgroundAttachment = "";
+  }, 5000);
+};
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
 const vid = document.getElementById("vid");

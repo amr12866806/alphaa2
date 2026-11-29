@@ -223,6 +223,13 @@ section .img > div {
   box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
   padding: 10px;
 }
+/* section::after{
+  content: "";
+  background-color: black;
+  position: fixed;
+  left: 2px;
+  bottom: 2px;
+} */
 
 footer {
   grid-area: footer;
