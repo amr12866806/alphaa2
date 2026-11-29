@@ -19,19 +19,19 @@ function normalizeArabic(h) {
 
 function search1() {
   const query = normalizeArabic(search.value.trim());
-  let matched = 0;
+  let mch = 0;
 
   for (let i = 0; i < k.length; i++) {
     const title = normalizeArabic(k[i].querySelector("h2").textContent.trim());
     if (query === "" || title.includes(query)) {
       k[i].style.display = "";
-      matched++;
+      mch++;
     } else {
       k[i].style.display = "none";
     }
-  }
+  } 
 
-  if (query !== "" && matched === 0) {
+  if (query !== "" && mch === 0) {
     //الرسالة اللي انا محضرها
     no.style.display = "block";
   } else {
@@ -39,7 +39,7 @@ function search1() {
   }
   if (query === "") {
     vid.style.display = "";
-  } else {
+  } else {   
     vid.style.display = "none";
   }
 }
