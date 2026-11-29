@@ -114,6 +114,10 @@ nav input {
   border-radius: 10px;
   cursor: pointer;
   padding: 7px;
+
+  caret-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .b1:hover {
