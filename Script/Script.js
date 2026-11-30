@@ -154,8 +154,8 @@ sd.onclick = function () {
 
 let cc = document.getElementById("cc");
 let a = 0;
-(cc,
-  (onclick = function () {
+
+  cc.onclick = function () {
     a++;
     if (a === 1) {
       vid1.style.display = "flex";
@@ -167,4 +167,4 @@ let a = 0;
       cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
       a = 0;
     }
-  }));
+  };
