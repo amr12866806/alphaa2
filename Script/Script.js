@@ -8,7 +8,7 @@ const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 
 let ci = 0;
 
-setInterval(function(){
+setInterval(function () {
   ci++;
   if (ci >= images.length) {
     ci = 0;
@@ -17,8 +17,23 @@ setInterval(function(){
     'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
     images[ci] +
     '")';
-},3000)
+}, 3000);
+let cc = document.getElementById("cc");
+let a = 0;
 
+cc.onclick = function () {
+  a++;
+  if (a === 1) {
+    vid1.style.display = "flex";
+    vid1.style.justifyContent = "center";
+    vid1.style.alignItems = "center";
+    cc.style.backgroundColor = "rgb(216, 179, 72)";
+  } else {
+    vid1.style.display = "none";
+    cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+    a = 0;
+  }
+};
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
@@ -108,7 +123,7 @@ function filter(rg) {
 
 all.onclick = function () {
   elasas = "all";
-  search1();//دي بترج الفيد محدش يضيف
+  search1(); //دي بترج الفيد محدش يضيف
   all.style.backgroundColor = "rgb(216, 179, 72)";
   all.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -146,20 +161,3 @@ sd.onclick = function () {
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
-
-let cc = document.getElementById("cc");
-let a = 0;
-
-  cc.onclick = function () {
-    a++;
-    if (a === 1) {
-      vid1.style.display = "flex";
-      vid1.style.justifyContent = "center";
-      vid1.style.alignItems = "center";
-      cc.style.backgroundColor = "rgb(216, 179, 72)";
-    } else {
-      vid1.style.display = "none";
-      cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
-      a = 0;
-    }
-  };
