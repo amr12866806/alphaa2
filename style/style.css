@@ -369,4 +369,9 @@ footer span {
   nav {
     height: 360px;
   }
+  nav input {
+  width: 50%;
+  max-width: 400px;
+  padding: 5px 10px;
+}
 }
