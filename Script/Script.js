@@ -1,8 +1,7 @@
 let b = document.getElementById("c");
-  setTimeout(function () {
-    b.classList.add("A");
-  }, 3000);
-
+setTimeout(function () {
+  b.classList.add("A");
+}, 3000);
 
 let nav = document.getElementById("nav");
 const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
@@ -23,6 +22,7 @@ nav.onclick = function () {
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
 const vid = document.getElementById("vid");
+const vid1 = document.getElementById("vid1");
 const section = document.querySelector(".img");
 
 const no = document.createElement("p");
@@ -73,8 +73,10 @@ function search1() {
   }
   if (query === "") {
     vid.style.display = "";
+    vid1.style.display = "";
   } else {
     vid.style.display = "none";
+    vid1.style.display = "none";
   }
 }
 
@@ -109,6 +111,7 @@ all.onclick = function () {
   elasas = "all";
   search1();
   vid.style.display = "none";
+  vid1.style.display = "none";
   all.style.backgroundColor = "rgb(216, 179, 72)";
   all.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -123,6 +126,7 @@ by.onclick = function () {
   elasas = "ph";
   search1();
   vid.style.display = "none";
+  vid1.style.display = "none";
   by.style.backgroundColor = "rgb(216, 179, 72)";
   by.style.backgroundImage = "none";
   all.style.backgroundColor = "";
@@ -137,6 +141,7 @@ sd.onclick = function () {
   elasas = "kp";
   search1();
   vid.style.display = "none";
+  vid1.style.display = "none";
   sd.style.backgroundColor = "rgb(216, 179, 72)";
   sd.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -146,3 +151,20 @@ sd.onclick = function () {
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
+
+let cc = document.getElementById("cc");
+let a = 0;
+(cc,
+  (onclick = function () {
+    a++;
+    if (a === 1) {
+      vid1.style.display = "flex";
+      vid1.style.justifyContent = "center";
+      vid1.style.alignItems = "center";
+      cc.style.backgroundColor = "rgb(216, 179, 72)";
+    } else {
+      vid1.style.display = "none";
+      cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+      a = 0;
+    }
+  }));

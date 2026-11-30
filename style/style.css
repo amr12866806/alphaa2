@@ -16,14 +16,17 @@
   z-index: 9999;
   opacity: 1;
   pointer-events: auto;
-  background-image: linear-gradient(to right, rgb(18, 39, 62), #0000009a), url(../Img/logo.png);
-  background-size: cover, 250px auto;
+  background-image:
+    linear-gradient(to right, rgb(18, 39, 62), #0000009a), url(../Img/logo.png);
+  background-size:
+    cover,
+    250px auto;
   background-position: center;
   background-repeat: no-repeat;
   transition: opacity 0.8s ease;
 }
 
-#c.A{
+#c.A {
   opacity: 0;
   pointer-events: none;
 }
@@ -36,17 +39,40 @@ body {
 
 .page {
   display: grid;
-  grid-template-columns: repeat(10, 1fr);
+  grid-template-columns: repeat(12, 1fr);
   grid-template-areas:
-    "header header header header header header header header header header"
-    "nav nav nav nav nav nav nav nav nav nav "
-    "main main main main main main main main main main"
-    "section section section section section  section section section section section "
-    "footer footer footer footer footer footer footer footer footer footer ";
+    "header header header header header header header header header header header header"
+    "nav nav nav nav nav nav nav nav nav nav nav nav "
+    "aside aside aside aside aside aside aside aside aside aside aside aside"
+    "main main main  main main main main main main main main main"
+    " section section section section section section section section section section  section section"
+    " footer footer footer footer footer footer footer footer footer footer footer footer";
   grid-template-rows: auto;
   width: 100%;
 }
 
+aside {
+  grid-area: aside;
+  border-radius: 10px;
+  display: none;
+  color: var(--fontColor);
+  background-image: linear-gradient(to right,rgba(18, 39, 62, 0.842),rgba(216, 180, 72, 0.847));
+}
+
+.cc {
+  color: white;
+  font-size: clamp(18px, 2.5vw, 30px);
+  background-image: radial-gradient(rgba(216, 180, 72, 0.613),rgba(18, 39, 62, 0.632));
+  border-radius: 10px;
+  padding: 2px 5px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cc:hover{
+  background-color: black;
+}
 
 header {
   grid-area: header;
