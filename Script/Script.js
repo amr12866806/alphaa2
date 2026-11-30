@@ -8,8 +8,8 @@ const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 
 let ci = 0;
 
-nav.onclick = function () {
-  ci = ci + 1;
+setInterval(function(){
+  ci++;
   if (ci >= images.length) {
     ci = 0;
   }
@@ -17,7 +17,8 @@ nav.onclick = function () {
     'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
     images[ci] +
     '")';
-};
+},3000)
+
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
