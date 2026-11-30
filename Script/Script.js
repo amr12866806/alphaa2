@@ -1,8 +1,6 @@
 let b = document.getElementById("c");
-const splash = document.getElementById("c");
-
   setTimeout(function () {
-    splash.classList.add("hide");
+    splash.classList.add("A");
   }, 3000);
 
 
