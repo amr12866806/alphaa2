@@ -365,12 +365,12 @@ footer span {
   }
 
   nav {
-    height: 360px;
+    height: 460px;
     font-size: 15px;
   }
   nav input {
-  width: 50%;
-  max-width: 400px;
+  width: 60%;
+  max-width: 300px;
   padding: 5px 10px;
 }
 .b1 {
