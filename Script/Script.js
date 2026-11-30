@@ -1,6 +1,6 @@
 let b = document.getElementById("c");
   setTimeout(function () {
-    splash.classList.add("A");
+    b.classList.add("A");
   }, 3000);
 
 
