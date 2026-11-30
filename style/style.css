@@ -181,6 +181,16 @@ nav input {
   user-select: none;
   -webkit-user-select: none;
 }
+.b2 {
+  font-size: clamp(12px, 2vw, 25px);
+  background-color: var(--fontColor);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 7px;
+
+  user-select: none;
+  -webkit-user-select: none;
+}
 
 .b1:hover {
   background-color: var(--fontColor);

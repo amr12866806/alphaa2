@@ -73,10 +73,8 @@ function search1() {
   }
   if (query === "") {
     vid.style.display = "";
-    vid1.style.display = "";
   } else {
     vid.style.display = "none";
-    vid1.style.display = "none";
   }
 }
 
@@ -109,9 +107,7 @@ function filter(rg) {
 
 all.onclick = function () {
   elasas = "all";
-  search1();
-  vid.style.display = "none";
-  vid1.style.display = "none";
+  search1();//دي بترج الفيد محدش يضيف
   all.style.backgroundColor = "rgb(216, 179, 72)";
   all.style.backgroundImage = "none";
   by.style.backgroundColor = "";
@@ -126,7 +122,6 @@ by.onclick = function () {
   elasas = "ph";
   search1();
   vid.style.display = "none";
-  vid1.style.display = "none";
   by.style.backgroundColor = "rgb(216, 179, 72)";
   by.style.backgroundImage = "none";
   all.style.backgroundColor = "";
@@ -141,7 +136,6 @@ sd.onclick = function () {
   elasas = "kp";
   search1();
   vid.style.display = "none";
-  vid1.style.display = "none";
   sd.style.backgroundColor = "rgb(216, 179, 72)";
   sd.style.backgroundImage = "none";
   by.style.backgroundColor = "";
