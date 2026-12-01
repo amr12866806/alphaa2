@@ -57,13 +57,20 @@ aside {
   display: none;
   color: var(--fontColor);
   margin: 20px;
-  background-image: linear-gradient(to right,rgba(18, 39, 62, 0.842),rgba(216, 180, 72, 0.847));
+  background-image: linear-gradient(
+    to right,
+    rgba(18, 39, 62, 0.842),
+    rgba(216, 180, 72, 0.847)
+  );
 }
 
 .cc {
   color: white;
   font-size: 20px;
-  background-image: radial-gradient(rgba(216, 180, 72, 0.613),rgba(18, 39, 62, 0.632));
+  background-image: radial-gradient(
+    rgba(216, 180, 72, 0.613),
+    rgba(18, 39, 62, 0.632)
+  );
   border-radius: 10px;
   padding: 2px 5px;
   margin: 5px;
@@ -72,7 +79,7 @@ aside {
   cursor: pointer;
 }
 
-.cc:hover{
+.cc:hover {
   background-color: black;
 }
 
@@ -94,9 +101,10 @@ header {
   opacity: 1;
   user-select: none;
 }
-#dark{
+#dark {
   width: 40px;
   border-radius: 10px;
+  touch-action: manipulation;
 }
 header span {
   cursor: pointer;
@@ -367,17 +375,17 @@ footer span {
     font-size: 15px;
   }
   nav input {
-  width: 60%;
-  max-width: 300px;
-  padding: 5px 10px;
-}
-.b1 {
-  font-size: 10px;
-}
-.b2{
-  font-size: 10px;
-}
-.cc{
-  font-size: 15px;
-}
+    width: 60%;
+    max-width: 300px;
+    padding: 5px 10px;
+  }
+  .b1 {
+    font-size: 10px;
+  }
+  .b2 {
+    font-size: 10px;
+  }
+  .cc {
+    font-size: 15px;
+  }
 }
