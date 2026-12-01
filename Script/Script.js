@@ -34,6 +34,66 @@ cc.onclick = function () {
     a = 0;
   }
 };
+const logo = document.getElementById("logo");
+const logo1 = document.getElementById("logo1");
+const logo3 = document.getElementById("logo3");
+const hk = document.getElementById("hk");
+
+logo.onclick = function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+};
+logo1.onclick = function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+};
+logo3.onclick = function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+};
+hk.onclick = function () {
+  window.scrollTo({
+    top: 1200,
+    behavior: "smooth",
+  });
+};
+
+let body = document.getElementById("body");
+let main = document.getElementById("main");
+let dark = document.getElementById("dark");
+let white = document.getElementById("white");
+let aa = 0;
+let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
+let wit = "";
+let img2 = ["Img/dark", "Img/dark1"];
+if (window.localStorage.getItem("backgroundImagedark") === "1") {
+  aa = 1;
+  document.body.style.backgroundImage = bck;
+}
+dark.onclick = function () {
+  aa++;
+  if (aa === 1) {
+    body.style.backgroundImage = bck;
+    dark.src = "Img/dark1";
+    window.localStorage.setItem("backgroundImagedark", "1");
+    console.log("amr");
+    body.style.backgroundImage = window.localStorage.getItem("backgroundImage");
+    main.style.color = "white";
+  } else {
+    console.log("amr1");
+    dark.src = "Img/dark";
+    body.style.backgroundImage = wit;
+    main.style.color = "";
+    window.localStorage.setItem("backgroundImagedark", "0");
+    aa = 0;
+  }
+};
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
