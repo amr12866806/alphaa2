@@ -71,19 +71,19 @@ let white = document.getElementById("white");
 let aa = 0;
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 let wit = "";
-let img2 = ["Img/dark", "Img/dark1"];
 if (window.localStorage.getItem("backgroundImagedark") === "1") {
   aa = 1;
-  document.body.style.backgroundImage = bck;
+  body.style.backgroundImage = bck;
+  main.style.color = "white";
+  dark.src = "Img/dark1";
 }
-dark.onclick = function () {
+function dark00() {
   aa++;
   if (aa === 1) {
     body.style.backgroundImage = bck;
     dark.src = "Img/dark1";
     window.localStorage.setItem("backgroundImagedark", "1");
     console.log("amr");
-    body.style.backgroundImage = window.localStorage.getItem("backgroundImage");
     main.style.color = "white";
   } else {
     console.log("amr1");
@@ -93,7 +93,9 @@ dark.onclick = function () {
     window.localStorage.setItem("backgroundImagedark", "0");
     aa = 0;
   }
-};
+}
+
+dark.onclick = dark00;
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
