@@ -223,3 +223,4 @@ sd.onclick = function () {
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
+
