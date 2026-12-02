@@ -28,12 +28,23 @@ cc.onclick = function () {
     vid1.style.justifyContent = "center";
     vid1.style.alignItems = "center";
     cc.style.backgroundColor = "rgb(216, 179, 72)";
+    cc.style.backgroundImage = "none";
     behara1.style.display = "none";
     Cairo1.style.display = "none";
     alex1.style.display = "none";
   } else {
     vid1.style.display = "none";
-    cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+    a = 0;
+    if (aa === 1) {
+      cc.style.backgroundImage = bck;
+      cc.style.backgroundColor = "white";
+      cc.style.color = "white";
+    } else {
+      cc.style.backgroundImage = "";
+      cc.style.backgroundColor = "white";
+      cc.style.color = "rgb(18, 39, 62)";
+    }
+
     a = 0;
   }
 };
@@ -67,10 +78,15 @@ let alex = document.getElementById("alex");
 let behara1 = document.getElementById("behara1");
 let Cairo1 = document.getElementById("cairo1");
 let alex1 = document.getElementById("alex1");
-
 behara.onclick = function () {
   vid1.style.display = "";
   cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  if (aa === 1) {
+    cc.style.backgroundImage = bck;
+  } else {
+    cc.style.backgroundImage = "";
+    cc.style.backgroundColor = "white";
+  }
   a = 0;
   behara1.style.display = "flex";
   Cairo1.style.display = "none";
@@ -79,6 +95,12 @@ behara.onclick = function () {
 Cairo.onclick = function () {
   vid1.style.display = "";
   cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  if (aa === 1) {
+    cc.style.backgroundImage = bck;
+  } else {
+    cc.style.backgroundImage = "";
+    cc.style.backgroundColor = "white";
+  }
   a = 0;
   behara1.style.display = "none";
   Cairo1.style.display = "flex";
@@ -87,16 +109,26 @@ Cairo.onclick = function () {
 alex.onclick = function () {
   vid1.style.display = "";
   cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  if (aa === 1) {
+    cc.style.backgroundImage = bck;
+  } else {
+    cc.style.backgroundImage = "";
+    cc.style.backgroundColor = "white";
+  }
   a = 0;
   behara1.style.display = "none";
   Cairo1.style.display = "none";
   alex1.style.display = "flex";
 };
-
+let vid1 = document.getElementById("vid1");
+let all = document.getElementById("all");
+let by = document.getElementById("by");
+let sd = document.getElementById("sd");
 let body = document.getElementById("body");
 let main = document.getElementById("main");
 let dark = document.getElementById("dark");
 let white = document.getElementById("white");
+let header = document.getElementById("header");
 let aa = 0;
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 let wit = "";
@@ -105,19 +137,36 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   body.style.backgroundImage = bck;
   main.style.color = "white";
   dark.src = "Img/dark1";
+  behara1.style.backgroundImage = bck;
+  Cairo1.style.backgroundImage = bck;
+  vid1.style.backgroundImage = bck;
+  alex1.style.backgroundImage = bck;
+  header.style.backgroundImage = bck;
+  cc.style.backgroundImage = bck;
+  cc.style.color = "white";
 }
 function dark00() {
   aa++;
   if (aa === 1) {
+    window.localStorage.setItem("backgroundImagedark", "1");
+    console.log("amr");
     body.style.backgroundImage = bck;
+    main.style.color = "white";
+    dark.src = "Img/dark1";
     behara1.style.backgroundImage = bck;
     Cairo1.style.backgroundImage = bck;
     vid1.style.backgroundImage = bck;
     alex1.style.backgroundImage = bck;
-    dark.src = "Img/dark1";
-    window.localStorage.setItem("backgroundImagedark", "1");
-    console.log("amr");
-    main.style.color = "white";
+    header.style.backgroundImage = bck;
+    if (a === 1) {
+      cc.style.backgroundColor = "rgb(216, 179, 72)";
+      cc.style.backgroundImage = "none";
+      cc.style.color = "rgb(18, 39, 62)";
+    } else {
+      cc.style.backgroundColor = "white";
+      cc.style.backgroundImage = bck;
+      cc.style.color = "white";
+    }
   } else {
     console.log("amr1");
     dark.src = "Img/dark";
@@ -126,10 +175,20 @@ function dark00() {
     Cairo1.style.backgroundImage = wit;
     vid1.style.backgroundImage = wit;
     alex1.style.backgroundImage = wit;
+    header.style.backgroundImage = wit;
+    cc.style.color = "rgb(18, 39, 62)";
+    if (a === 1) {
+      cc.style.backgroundColor = "rgb(216, 179, 72)";
+      cc.style.backgroundImage = "none";
+    } else {
+      cc.style.backgroundColor = "white";
+      cc.style.backgroundImage = "";
+    }
     main.style.color = "";
     window.localStorage.setItem("backgroundImagedark", "0");
     aa = 0;
   }
+  updateFilterButtons();
 }
 
 dark.onclick = dark00;
@@ -137,7 +196,6 @@ dark.onclick = dark00;
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
 const vid = document.getElementById("vid");
-const vid1 = document.getElementById("vid1");
 const section = document.querySelector(".img");
 
 const no = document.createElement("p");
@@ -155,7 +213,43 @@ function normalizeArabic(h) {
 }
 
 let elasas = "all";
+function updateFilterButtons() {
+  all.style.backgroundImage = "";
+  by.style.backgroundImage = "";
+  sd.style.backgroundImage = "";
 
+  all.style.backgroundColor = "white";
+  by.style.backgroundColor = "white";
+  sd.style.backgroundColor = "white";
+
+  all.style.color = "rgb(18, 39, 62)";
+  by.style.color = "rgb(18, 39, 62)";
+  sd.style.color = "rgb(18, 39, 62)";
+
+  if (aa === 1) {
+    all.style.backgroundImage = bck;
+    by.style.backgroundImage = bck;
+    sd.style.backgroundImage = bck;
+
+    all.style.color = "white";
+    by.style.color = "white";
+    sd.style.color = "white";
+  }
+
+  if (elasas === "all") {
+    all.style.backgroundImage = "none";
+    all.style.backgroundColor = "rgb(216, 179, 72)";
+    all.style.color = "rgb(18, 39, 62)";
+  } else if (elasas === "ph") {
+    by.style.backgroundImage = "none";
+    by.style.backgroundColor = "rgb(216, 179, 72)";
+    by.style.color = "rgb(18, 39, 62)";
+  } else {
+    sd.style.backgroundImage = "none";
+    sd.style.backgroundColor = "rgb(216, 179, 72)";
+    sd.style.color = "rgb(18, 39, 62)";
+  }
+}
 function search1() {
   const query = normalizeArabic(search.value.trim());
   let mch = 0;
@@ -195,10 +289,6 @@ function search1() {
 
 search.oninput = search1;
 
-let all = document.getElementById("all");
-let by = document.getElementById("by");
-let sd = document.getElementById("sd");
-
 let mohavza = document.querySelectorAll("img[rg]");
 
 function All1() {
@@ -223,40 +313,19 @@ function filter(rg) {
 all.onclick = function () {
   elasas = "all";
   search1(); //دي بترج الفيد محدش يضيف
-  all.style.backgroundColor = "rgb(216, 179, 72)";
-  all.style.backgroundImage = "none";
-  by.style.backgroundColor = "";
-  by.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
-  sd.style.backgroundColor = "";
-  sd.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
+  updateFilterButtons();
 };
 
 by.onclick = function () {
   elasas = "ph";
   search1();
+  updateFilterButtons();
   vid.style.display = "none";
-  by.style.backgroundColor = "rgb(216, 179, 72)";
-  by.style.backgroundImage = "none";
-  all.style.backgroundColor = "";
-  all.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
-  sd.style.backgroundColor = "";
-  sd.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
 };
 
 sd.onclick = function () {
   elasas = "kp";
   search1();
+  updateFilterButtons();
   vid.style.display = "none";
-  sd.style.backgroundColor = "rgb(216, 179, 72)";
-  sd.style.backgroundImage = "none";
-  by.style.backgroundColor = "";
-  by.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
-  all.style.backgroundColor = "";
-  all.style.backgroundImage =
-    "linear-gradient(to right, var(--minColor), #0000009a)";
 };

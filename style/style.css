@@ -10,7 +10,7 @@
   --fontColor: rgb(216, 179, 72);
 }
 
-.body {
+#body {
   width: 100%;
   overflow-x: hidden;
   background-color: rgb(245, 243, 239);
@@ -107,7 +107,11 @@ aside img {
 .rahla div a {
   color: var(--minColor);
   text-decoration: none;
-  background-image: linear-gradient(to right, var(--fontColor), rgba(216, 180, 72, 0.258));
+  background-image: linear-gradient(
+    to right,
+    var(--fontColor),
+    rgba(216, 180, 72, 0.258)
+  );
   padding: 5px 30px;
   border-radius: 10px;
   margin: 5px;
@@ -118,7 +122,11 @@ aside img {
 .rahla div span {
   color: var(--minColor);
   text-decoration: none;
-  background-image: linear-gradient(to right, var(--fontColor), rgba(216, 180, 72, 0.258));
+  background-image: linear-gradient(
+    to right,
+    var(--fontColor),
+    rgba(216, 180, 72, 0.258)
+  );
   padding: 5px 53px;
   border-radius: 10px;
   margin: 5px;
@@ -127,27 +135,21 @@ aside img {
 }
 
 .cc {
-  color: white;
+  color: rgb(18, 39, 62);
   font-size: 20px;
-  background-image: radial-gradient(
-    rgba(216, 180, 72, 0.613),
-    rgba(18, 39, 62, 0.632)
-  );
+  background-color: white;
   border-radius: 10px;
-  padding: 2px 5px;
+  padding: 7px;
   margin: 5px;
   display: flex;
   justify-content: center;
   cursor: pointer;
-}
-
-.cc:hover {
-  background-color: black;
+  text-shadow: none;
 }
 
 header {
   grid-area: header;
-  background-image: linear-gradient(to right, var(--minColor), #0000009a);
+  background-color: white;
   color: var(--fontColor);
   display: flex;
   justify-content: space-between;
@@ -171,16 +173,9 @@ header {
 header span {
   cursor: pointer;
 }
-header a{
+header a {
   text-decoration: none;
   color: var(--fontColor);
-}
-
-header:hover {
-  background-color: black;
-  opacity: 0.85;
-  transform: scale(1.03);
-  transition: all 0.3s ease;
 }
 
 .img2:hover {
@@ -229,9 +224,7 @@ nav {
   flex-direction: column;
   caret-color: transparent;
 }
-nav:hover {
-  filter: brightness(1.05);
-}
+
 nav:active {
   transform: scale(0.99);
 }
@@ -246,11 +239,13 @@ nav input {
 }
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
-  background-image: linear-gradient(to right, var(--minColor), #0000009a);
+  background-color: rgb(245, 243, 239);
   border-radius: 10px;
   cursor: pointer;
   padding: 7px;
   user-select: none;
+  text-shadow: none;
+  color: rgb(18, 39, 62);
 }
 .b2 {
   font-size: clamp(12px, 2vw, 25px);
@@ -258,12 +253,10 @@ nav input {
   border-radius: 10px;
   cursor: pointer;
   padding: 7px;
-
+  text-shadow: none;
   user-select: none;
   -webkit-user-select: none;
-}
-.b1:hover {
-  background-color: var(--fontColor);
+  color: rgb(18, 39, 62);
 }
 
 nav input:hover {
