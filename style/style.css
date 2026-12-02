@@ -112,6 +112,7 @@ aside img {
     var(--fontColor),
     rgba(216, 180, 72, 0.258)
   );
+  width: 200px;
   padding: 5px 30px;
   border-radius: 10px;
   margin: 5px;
@@ -149,7 +150,7 @@ aside img {
 
 header {
   grid-area: header;
-  background-color: white;
+  background-image:linear-gradient(to right,rgba(255, 255, 255, 0.797),rgba(255, 255, 255, 0.493)) ;
   color: var(--fontColor);
   display: flex;
   justify-content: space-between;
@@ -361,7 +362,7 @@ section .img > div {
 
 footer {
   grid-area: footer;
-  background-image: linear-gradient(to right, var(--minColor), #00000070);
+  background-image:linear-gradient(to right,rgba(255, 255, 255, 0.797),rgba(255, 255, 255, 0.493)) ;
   min-height: 220px;
   padding: 24px 16px;
   color: var(--fontColor);
