@@ -28,6 +28,9 @@ cc.onclick = function () {
     vid1.style.justifyContent = "center";
     vid1.style.alignItems = "center";
     cc.style.backgroundColor = "rgb(216, 179, 72)";
+    behara1.style.display = "none";
+    Cairo1.style.display = "none";
+    alex1.style.display = "none";
   } else {
     vid1.style.display = "none";
     cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
@@ -62,6 +65,38 @@ hk.onclick = function () {
     top: 1200,
     behavior: "smooth",
   });
+};
+let rahla = document.getElementById("rahla");
+let behara = document.getElementById("behara");
+let Cairo = document.getElementById("Cairo");
+let alex = document.getElementById("alex");
+let behara1 = document.getElementById("behara1");
+let Cairo1 = document.getElementById("cairo1");
+let alex1 = document.getElementById("alex1");
+
+behara.onclick = function () {
+  vid1.style.display = "";
+  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  a = 0;
+  behara1.style.display = "flex";
+  Cairo1.style.display = "none";
+  alex1.style.display = "none";
+};
+Cairo.onclick = function () {
+  vid1.style.display = "";
+  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  a = 0;
+  behara1.style.display = "none";
+  Cairo1.style.display = "flex";
+  alex1.style.display = "none";
+};
+alex.onclick = function () {
+  vid1.style.display = "";
+  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  a = 0;
+  behara1.style.display = "none";
+  Cairo1.style.display = "none";
+  alex1.style.display = "flex";
 };
 
 let body = document.getElementById("body");
@@ -223,4 +258,3 @@ sd.onclick = function () {
   all.style.backgroundImage =
     "linear-gradient(to right, var(--minColor), #0000009a)";
 };
-

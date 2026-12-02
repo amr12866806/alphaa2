@@ -44,8 +44,9 @@
     "header header header header header header header header header header header header"
     "nav nav nav nav nav nav nav nav nav nav nav nav "
     "aside aside aside aside aside aside aside aside aside aside aside aside"
+    " rahla rahla rahla rahla  rahla rahla  rahla rahla  rahla rahla rahla rahla"
     "main main main  main main main main main main main main main"
-    " section section section section section section section section section section  section section"
+    "section section section section section section section section section section  section section"
     " footer footer footer footer footer footer footer footer footer footer footer footer";
   grid-template-rows: auto;
   width: 100%;
@@ -55,13 +56,91 @@ aside {
   grid-area: aside;
   border-radius: 10px;
   display: none;
+  flex-wrap: wrap;
   color: var(--fontColor);
   margin: 20px;
+  height: auto;
   background-image: linear-gradient(
     to right,
     rgba(18, 39, 62, 0.842),
-    rgba(216, 180, 72, 0.847)
+    rgba(0, 0, 0, 0.847)
   );
+}
+aside div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  background-color: #ece6d897;
+  box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
+  border-radius: 10px;
+  margin: 10px;
+  color: var(--minColor);
+  padding: 10px;
+}
+aside img {
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  border-radius: 10px;
+}
+.rahla {
+  grid-area: rahla;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 20px;
+  height: auto;
+}
+.rahla div{
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  border-radius: 10px;
+  background-image: linear-gradient(
+    to right,
+    rgba(18, 39, 62, 0.842),
+    rgba(0, 0, 0, 0.847)
+  );
+  box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
+}
+.rahla img {
+  width: 88vw;
+  height: 400px;
+  border-radius: 10px;
+}
+.rahla div a {
+  color: var(--fontColor);
+  text-decoration: none;
+  background-image: linear-gradient(to right, var(--minColor), #0000009a);
+  padding: 10px 40px;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px;
+  height: auto;
+}
+.rahla span{
+  color: var(--fontColor);
+  text-decoration: none;
+  background-image: linear-gradient(to right, var(--minColor), #0000009a);
+  padding: 10px 40px;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 20px;
+  height: auto;
+}
+.rahla div span {
+  color: var(--fontColor);
+  text-decoration: none;
+  background-image: linear-gradient(to right, var(--minColor), #0000009a);
+  padding: 10px 40px;
+  border-radius: 10px;
+  margin: 5px;
+  font-size: 20px;
+  height: auto;
 }
 
 .cc {
@@ -380,5 +459,13 @@ footer span {
   }
   .cc {
     font-size: 15px;
+  }
+  aside img {
+    width: 70px;
+    height: 70px;
+  }
+  aside div {
+    width: 120px;
+    height: 190px;
   }
 }
