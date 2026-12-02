@@ -40,7 +40,6 @@ cc.onclick = function () {
 const logo = document.getElementById("logo");
 const logo1 = document.getElementById("logo1");
 const logo3 = document.getElementById("logo3");
-const hk = document.getElementById("hk");
 
 logo.onclick = function () {
   window.scrollTo({
@@ -60,12 +59,7 @@ logo3.onclick = function () {
     behavior: "smooth",
   });
 };
-hk.onclick = function () {
-  window.scrollTo({
-    top: 1200,
-    behavior: "smooth",
-  });
-};
+
 let rahla = document.getElementById("rahla");
 let behara = document.getElementById("behara");
 let Cairo = document.getElementById("Cairo");
@@ -116,6 +110,10 @@ function dark00() {
   aa++;
   if (aa === 1) {
     body.style.backgroundImage = bck;
+    behara1.style.backgroundImage = bck;
+    Cairo1.style.backgroundImage = bck;
+    vid1.style.backgroundImage = bck;
+    alex1.style.backgroundImage = bck;
     dark.src = "Img/dark1";
     window.localStorage.setItem("backgroundImagedark", "1");
     console.log("amr");
@@ -124,6 +122,10 @@ function dark00() {
     console.log("amr1");
     dark.src = "Img/dark";
     body.style.backgroundImage = wit;
+    behara1.style.backgroundImage = wit;
+    Cairo1.style.backgroundImage = wit;
+    vid1.style.backgroundImage = wit;
+    alex1.style.backgroundImage = wit;
     main.style.color = "";
     window.localStorage.setItem("backgroundImagedark", "0");
     aa = 0;
