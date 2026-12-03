@@ -38,7 +38,11 @@ header {
   user-select: none;
   text-shadow: 0 0 10px black;
 }
-
+#dark {
+  width: 40px;
+  border-radius: 10px;
+  touch-action: manipulation;
+}
 header span {
   cursor: pointer;
 }
