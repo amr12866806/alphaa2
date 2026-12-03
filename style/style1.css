@@ -194,4 +194,7 @@ footer {
   header {
     font-size: 15px;
   }
+  footer span {
+    font-size: 10px;
+  }
 }
