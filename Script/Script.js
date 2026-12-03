@@ -132,12 +132,14 @@ let dark = document.getElementById("dark");
 let white = document.getElementById("white");
 let header = document.getElementById("header");
 let footer=document.getElementById("footer");
+let c=document.getElementById("c");
 let aa = 0;
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
 let wit = "";
 if (window.localStorage.getItem("backgroundImagedark") === "1") {
   aa = 1;
   body.style.backgroundImage = bck;
+  c.style.backgroundImage = bck;
   footer.style.backgroundImage = bck;
   main.style.color = "white";
   dark.src = "Img/dark1";
@@ -155,6 +157,7 @@ function dark00() {
     window.localStorage.setItem("backgroundImagedark", "1");
     console.log("amr");
     body.style.backgroundImage = bck;
+      c.style.backgroundImage = bck;
     main.style.color = "white";
     dark.src = "Img/dark1";
     behara1.style.backgroundImage = bck;
@@ -176,6 +179,7 @@ function dark00() {
     console.log("amr1");
     dark.src = "Img/dark";
     body.style.backgroundImage = wit;
+      c.style.backgroundImage = wit;
     footer.style.backgroundImage = wit;
     behara1.style.backgroundImage = wit;
     Cairo1.style.backgroundImage = wit;
