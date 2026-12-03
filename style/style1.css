@@ -181,4 +181,10 @@ footer {
   .asmaa2 span {
     font-size: 15px;
   }
+  .asmaa2 {
+    min-height: 400px;
+  }
+  header {
+    font-size: 15px;
+  }
 }
