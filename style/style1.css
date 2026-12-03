@@ -85,6 +85,7 @@ header img {
   align-items: center;
   flex-wrap: wrap;
   flex-direction: column;
+  height: 600px;
 }
 
 .asmaa2 h1 {

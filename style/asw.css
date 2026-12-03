@@ -1,0 +1,8 @@
+.asmaa2 {
+  background:
+    linear-gradient(rgba(19, 34, 52, 0.78), rgba(19, 34, 52, 0.58)),
+    url(../Img/aswan.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
