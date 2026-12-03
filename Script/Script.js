@@ -186,14 +186,14 @@ function dark00() {
       cc.style.backgroundImage = "";
     }
     main.style.color = "";
-    window.localStorage.setItem("backgroundImagedark", "0");
+    window.localStorage.setItem("backgroundImagedark", "dark00");
     aa = 0;
   }
   updateFilterButtons();
 }
 
 dark.onclick = dark00;
-window.addEventListener("pageshow", hh);
+window.addEventListener("pageshow",dark00 );
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
