@@ -1,18 +1,17 @@
+//دخلة الويب
 let b = document.getElementById("c");
 let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
-    page.style.display= "grid";
+  page.style.display = "grid";
 }, 3000);
-
+//تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
 const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
-
 let ci = 0;
-
 setInterval(function () {
   ci++;
-  if (ci >= images.length) {
+  if (ci === images.length) {
     ci = 0;
   }
   nav.style.backgroundImage =
@@ -22,7 +21,6 @@ setInterval(function () {
 }, 3000);
 let cc = document.getElementById("cc");
 let a = 0;
-
 cc.onclick = function () {
   a++;
   if (a === 1) {
@@ -31,6 +29,7 @@ cc.onclick = function () {
     vid1.style.alignItems = "center";
     cc.style.backgroundColor = "rgb(216, 179, 72)";
     cc.style.backgroundImage = "none";
+
     behara1.style.display = "none";
     Cairo1.style.display = "none";
     alex1.style.display = "none";
@@ -46,13 +45,11 @@ cc.onclick = function () {
       cc.style.backgroundColor = "white";
       cc.style.color = "rgb(18, 39, 62)";
     }
-
-    a = 0;
   }
 };
-const logo = document.getElementById("logo");
-const logo1 = document.getElementById("logo1");
-const logo3 = document.getElementById("logo3");
+//التغير في المكان اللي انت فية الي اعلي
+const logo = document.getElementById("logo"); //اللوجو
+const logo1 = document.getElementById("logo1"); //الرئيسية
 
 logo.onclick = function () {
   window.scrollTo({
@@ -66,27 +63,21 @@ logo1.onclick = function () {
     behavior: "smooth",
   });
 };
-logo3.onclick = function () {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth",
-  });
-};
 
-let rahla = document.getElementById("rahla");
-let behara = document.getElementById("behara");
+let behara = document.getElementById("behara"); //زر الفتح
 let Cairo = document.getElementById("Cairo");
 let alex = document.getElementById("alex");
-let behara1 = document.getElementById("behara1");
+let behara1 = document.getElementById("behara1"); //الكرت نفسة
 let Cairo1 = document.getElementById("cairo1");
 let alex1 = document.getElementById("alex1");
+//قفل اخيار الرحلة وفتح حجز الرحلة
 behara.onclick = function () {
   vid1.style.display = "";
-  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  cc.style.backgroundColor = "";
   if (aa === 1) {
     cc.style.backgroundImage = bck;
   } else {
-    cc.style.backgroundImage = "";
+    // cc.style.backgroundImage = "";
     cc.style.backgroundColor = "white";
   }
   a = 0;
@@ -96,11 +87,11 @@ behara.onclick = function () {
 };
 Cairo.onclick = function () {
   vid1.style.display = "";
-  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  cc.style.backgroundColor = "";
   if (aa === 1) {
     cc.style.backgroundImage = bck;
   } else {
-    cc.style.backgroundImage = "";
+    // cc.style.backgroundImage = "";
     cc.style.backgroundColor = "white";
   }
   a = 0;
@@ -110,11 +101,11 @@ Cairo.onclick = function () {
 };
 alex.onclick = function () {
   vid1.style.display = "";
-  cc.style.backgroundColor = "rgba(216, 180, 72, 0)";
+  cc.style.backgroundColor = "";
   if (aa === 1) {
     cc.style.backgroundImage = bck;
   } else {
-    cc.style.backgroundImage = "";
+    // cc.style.backgroundImage = "";
     cc.style.backgroundColor = "white";
   }
   a = 0;
@@ -131,8 +122,8 @@ let main = document.getElementById("main");
 let dark = document.getElementById("dark");
 let white = document.getElementById("white");
 let header = document.getElementById("header");
-let footer=document.getElementById("footer");
-let c=document.getElementById("c");
+let footer = document.getElementById("footer");
+let c = document.getElementById("c");
 let aa = 0;
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
 let wit = "";
@@ -157,7 +148,7 @@ function dark00() {
     window.localStorage.setItem("backgroundImagedark", "1");
     console.log("amr");
     body.style.backgroundImage = bck;
-      c.style.backgroundImage = bck;
+    c.style.backgroundImage = bck;
     main.style.color = "white";
     dark.src = "Img/dark1";
     behara1.style.backgroundImage = bck;
@@ -179,7 +170,7 @@ function dark00() {
     console.log("amr1");
     dark.src = "Img/dark";
     body.style.backgroundImage = wit;
-      c.style.backgroundImage = wit;
+    c.style.backgroundImage = wit;
     footer.style.backgroundImage = wit;
     behara1.style.backgroundImage = wit;
     Cairo1.style.backgroundImage = wit;
@@ -300,12 +291,6 @@ function search1() {
 search.oninput = search1;
 
 let mohavza = document.querySelectorAll("img[rg]");
-
-function All1() {
-  for (let i = 0; i < mohavza.length; i++) {
-    let c1 = mohavza[i].parentElement;
-  }
-}
 
 function filter(rg) {
   for (let i = 0; i < mohavza.length; i++) {
