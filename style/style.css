@@ -376,7 +376,7 @@ footer {
 
 footer span {
   padding: 10px;
-  font-size: clamp(14px, 1.5vw, 18px);
+  font-size: 18px
 }
 
 @media (max-width: 768px) {
@@ -411,8 +411,8 @@ footer span {
     height: 160px;
   }
 
-  footer {
-    font-size: 3px;
+  footer span{
+    font-size: 10px;
   }
 
   main div video {
