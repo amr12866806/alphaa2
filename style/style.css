@@ -99,7 +99,7 @@ aside img {
   box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
 }
 .rahla img {
-  width: 88vw;
+  width: 20vw;
   height: auto;
   border-radius: 10px;
 }
@@ -460,4 +460,6 @@ footer span {
   .rahla img {
     width: 70vw;
   }
+  .rahla img {
+  width: 88vw;}
 }
