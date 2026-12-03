@@ -1,6 +1,8 @@
 let b = document.getElementById("c");
+let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
+    page.style.display= "grid";
 }, 3000);
 
 let nav = document.getElementById("nav");

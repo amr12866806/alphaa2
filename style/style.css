@@ -17,7 +17,7 @@
 }
 
 .page {
-  display: grid;
+  display: none;
   grid-template-columns: repeat(12, 1fr);
   grid-template-areas:
     "header header header header header header header header header header header header"
@@ -34,19 +34,18 @@
 #c {
   position: fixed;
   inset: 0;
-  z-index: 9999;
   opacity: 1;
   pointer-events: auto;
-  background-image:
-    linear-gradient(to right, rgb(18, 39, 62), #0000009a), url(../Img/logo.png);
-  background-size:
-    cover,
-    250px auto;
-  background-position: center;
-  background-repeat: no-repeat;
   transition: opacity 0.8s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: var(--fontColor);
 }
-
+.kk{
+  width: 150px
+}
 #c.A {
   opacity: 0;
   pointer-events: none;
@@ -150,7 +149,11 @@ aside img {
 
 header {
   grid-area: header;
-  background-image:linear-gradient(to right,rgba(255, 255, 255, 0.797),rgba(255, 255, 255, 0.493)) ;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.797),
+    rgba(255, 255, 255, 0.493)
+  );
   color: var(--fontColor);
   display: flex;
   justify-content: space-between;
@@ -363,7 +366,11 @@ section .img > div {
 
 footer {
   grid-area: footer;
-  background-image:linear-gradient(to right,rgba(255, 255, 255, 0.797),rgba(255, 255, 255, 0.493)) ;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.797),
+    rgba(255, 255, 255, 0.493)
+  );
   min-height: 220px;
   padding: 24px 16px;
   color: var(--fontColor);
@@ -376,7 +383,7 @@ footer {
 
 footer span {
   padding: 10px;
-  font-size: 18px
+  font-size: 18px;
 }
 
 @media (max-width: 768px) {
@@ -411,7 +418,7 @@ footer span {
     height: 160px;
   }
 
-  footer span{
+  footer span {
     font-size: 10px;
   }
 
