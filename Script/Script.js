@@ -193,6 +193,7 @@ function dark00() {
 }
 
 dark.onclick = dark00;
+window.addEventListener("pageshow", hh);
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");
