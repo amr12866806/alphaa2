@@ -40,7 +40,6 @@
   left: 35%;
   top: 60px;
   width: 30%;
-  overflow-x: hidden;
   height: auto;
   z-index: 2000;
   display: flex;
@@ -52,6 +51,17 @@
   align-items: center;
   user-select: none;
   gap: 5px;
+}
+
+#li::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid rgb(245, 243, 239);
 }
 
 #overlay {
@@ -75,7 +85,7 @@
 }
 
 #Qr img {
-  display: flex;
+  display: none;
   justify-content: center;
   align-items: center;
   width: 260px;
@@ -103,6 +113,7 @@
   display: flex;
   justify-content: center;
 }
+
 #ll {
   display: flex;
   justify-content: center;
