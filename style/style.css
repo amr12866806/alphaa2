@@ -66,6 +66,21 @@
   display: flex;
   justify-content: center;
 }
+#Qr {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: white;
+}
+
+#Qr img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 260px;
+}
+
 #li a {
   text-decoration: none;
   color: #0f1b2b;
@@ -516,8 +531,8 @@ footer span {
   }
   #li {
     font-size: 13px;
-    width: 40%;
-    left: 30%;
+    width: 45%;
+    left: 27.5%;
   }
   main div video {
     max-height: 60vh;
@@ -560,5 +575,8 @@ footer span {
   }
   .rahla img {
     width: 88vw;
+  }
+  #Qr img {
+    width: 180px;
   }
 }

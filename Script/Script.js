@@ -51,9 +51,19 @@ let ll = document.getElementById("ll");
 let li = document.getElementById("li");
 let overlay = document.getElementById("overlay");
 let gov1 = document.getElementById("gov1");
+let Qr1 = document.getElementById("Qr1");
+let Qr = document.getElementById("Qr");
+let man = document.getElementById("man");
+Qr1.onclick = function () {
+  Qr.style.display = "flex";
+  man.style.display = "none";
+  gov1.style.display = "none";
+  Qr1.style.display = "none";
+  logo1.style.display = "none";
+};
 //التغير في المكان اللي انت فية الي اعلي
 const logo = document.getElementById("logo"); //اللوجو
-const logo1 = document.getElementById("logo1"); //الرئيسية
+let logo1 = document.getElementById("logo1"); //الرئيسية
 gov1.onclick = function () {
   li.style.transform = "scaleY(0)";
   overlay.style.display = "none";
@@ -162,9 +172,6 @@ ll.onclick = function () {
   if (a2 === 1) {
     li.style.transform = "scaleY(1)";
     overlay.style.display = "block";
-  } else {
-    li.style.transform = "scaleY(0)";
-    overlay.style.display = "none";
   }
 };
 
@@ -172,6 +179,11 @@ overlay.onclick = function () {
   a2 = 0;
   li.style.transform = "scaleY(0)";
   overlay.style.display = "none";
+  Qr.style.display = "";
+  man.style.display = "";
+  gov1.style.display = "";
+  Qr1.style.display = "";
+  logo1.style.display = "";
 };
 
 function dark00() {
