@@ -400,13 +400,17 @@ footer span {
   header img {
     width: 60px;
   }
-
   nav {
     min-height: 400px;
   }
-
+  nav span{
+    margin:0px 3px;
+  }
   section {
     padding: 15px;
+  }
+  #cc{
+    margin: 10px 0px;
   }
 
   .img {
@@ -436,7 +440,7 @@ footer span {
     font-size: 15px;
   }
   nav input {
-    width: 60%;
+    width: 53%;
     max-width: 300px;
     padding: 5px 10px;
   }
@@ -447,7 +451,7 @@ footer span {
     font-size: 10px;
   }
   .cc {
-    font-size: 15px;
+    font-size: 12px;
   }
   aside img {
     width: 70px;

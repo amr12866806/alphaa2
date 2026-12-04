@@ -186,11 +186,31 @@ function dark00() {
       cc.style.backgroundImage = "";
     }
     main.style.color = "";
-    window.localStorage.setItem("backgroundImagedark", "dark00");
+    window.localStorage.setItem("backgroundImagedark", "0");
     aa = 0;
   }
   updateFilterButtons();
 }
+window.addEventListener("pageshow", function () {
+  if (localStorage.getItem("backgroundImagedark") === "1") {
+    aa = 1;
+  } else {
+    aa = 0;
+  }
+
+  updateFilterButtons();
+});
+window.onscroll = function () {
+  if (window.scrollY >= 500) {
+    if (a === 1) {
+      header.style.backgroundColor = "black";
+    } else {
+      header.style.backgroundColor = "white";
+    }
+  } else if (window.scrollY < 500) {
+    header.style.backgroundColor = "";
+  }
+};
 
 dark.onclick = dark00;
 
@@ -236,7 +256,6 @@ function updateFilterButtons() {
     by.style.color = "white";
     sd.style.color = "white";
   }
-
   if (elasas === "all") {
     all.style.backgroundImage = "none";
     all.style.backgroundColor = "rgb(216, 179, 72)";
@@ -251,6 +270,7 @@ function updateFilterButtons() {
     sd.style.color = "rgb(18, 39, 62)";
   }
 }
+
 function search1() {
   const query = normalizeArabic(search.value.trim());
   let mch = 0;
