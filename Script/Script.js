@@ -54,12 +54,14 @@ let gov1 = document.getElementById("gov1");
 let Qr1 = document.getElementById("Qr1");
 let Qr = document.getElementById("Qr");
 let man = document.getElementById("man");
+let ak = document.getElementById("a");
 Qr1.onclick = function () {
   Qr.style.display = "flex";
   man.style.display = "none";
   gov1.style.display = "none";
   Qr1.style.display = "none";
   logo1.style.display = "none";
+  ak.style.display = "none";
 };
 //التغير في المكان اللي انت فية الي اعلي
 const logo = document.getElementById("logo"); //اللوجو
@@ -184,6 +186,7 @@ overlay.onclick = function () {
   gov1.style.display = "";
   Qr1.style.display = "";
   logo1.style.display = "";
+  ak.style.display = "";
 };
 
 function dark00() {
