@@ -139,7 +139,7 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   vid1.style.backgroundImage = bck;
   alex1.style.backgroundImage = bck;
   header.style.backgroundImage =
-    "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
+      "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
 }
@@ -158,7 +158,7 @@ function dark00() {
     vid1.style.backgroundImage = bck;
     alex1.style.backgroundImage = bck;
     header.style.backgroundImage =
-      "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
+      "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
     if (a === 1) {
       cc.style.backgroundColor = "rgb(216, 179, 72)";
       cc.style.backgroundImage = "none";
