@@ -47,10 +47,17 @@ cc.onclick = function () {
     }
   }
 };
+let ll = document.getElementById("ll");
+let li = document.getElementById("li");
+let overlay = document.getElementById("overlay");
+let gov1 = document.getElementById("gov1");
 //التغير في المكان اللي انت فية الي اعلي
 const logo = document.getElementById("logo"); //اللوجو
 const logo1 = document.getElementById("logo1"); //الرئيسية
-
+gov1.onclick = function () {
+  li.style.transform = "scaleY(0)";
+  overlay.style.display = "none";
+};
 logo.onclick = function () {
   window.scrollTo({
     top: 0,
@@ -62,6 +69,8 @@ logo1.onclick = function () {
     top: 0,
     behavior: "smooth",
   });
+  li.style.transform = "scaleY(0)";
+  overlay.style.display = "none";
 };
 
 let behara = document.getElementById("behara"); //زر الفتح
@@ -143,9 +152,6 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
 }
-let ll = document.getElementById("ll");
-let li = document.getElementById("li");
-let overlay = document.getElementById("overlay");
 
 let a2 = 0;
 ll.onclick = function () {
