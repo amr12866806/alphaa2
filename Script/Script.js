@@ -138,7 +138,8 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   Cairo1.style.backgroundImage = bck;
   vid1.style.backgroundImage = bck;
   alex1.style.backgroundImage = bck;
-  header.style.backgroundImage = bck;
+  header.style.backgroundImage =
+    "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
 }
@@ -156,7 +157,8 @@ function dark00() {
     Cairo1.style.backgroundImage = bck;
     vid1.style.backgroundImage = bck;
     alex1.style.backgroundImage = bck;
-    header.style.backgroundImage = bck;
+    header.style.backgroundImage =
+      "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
     if (a === 1) {
       cc.style.backgroundColor = "rgb(216, 179, 72)";
       cc.style.backgroundImage = "none";
@@ -202,7 +204,7 @@ window.addEventListener("pageshow", function () {
 });
 window.onscroll = function () {
   if (window.scrollY >= 10) {
-    if (a === 1) {
+    if (aa === 1) {
       header.style.backgroundColor = "black";
     } else {
       header.style.backgroundColor = "white";
