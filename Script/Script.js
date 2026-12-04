@@ -125,7 +125,7 @@ let header = document.getElementById("header");
 let footer = document.getElementById("footer");
 let c = document.getElementById("c");
 let aa = 0;
-let bck = "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
+let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 let wit = "";
 if (window.localStorage.getItem("backgroundImagedark") === "1") {
   aa = 1;
@@ -201,13 +201,13 @@ window.addEventListener("pageshow", function () {
   updateFilterButtons();
 });
 window.onscroll = function () {
-  if (window.scrollY >= 500) {
+  if (window.scrollY >= 10) {
     if (a === 1) {
       header.style.backgroundColor = "black";
     } else {
       header.style.backgroundColor = "white";
     }
-  } else if (window.scrollY < 500) {
+  } else if (window.scrollY < 10) {
     header.style.backgroundColor = "";
   }
 };
