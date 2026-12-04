@@ -139,10 +139,35 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   vid1.style.backgroundImage = bck;
   alex1.style.backgroundImage = bck;
   header.style.backgroundImage =
-      "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
+    "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
 }
+let ll = document.getElementById("ll");
+let li = document.getElementById("li");
+let overlay = document.getElementById("overlay");
+
+let a2 = 0;
+ll.onclick = function () {
+  a2++;
+  if (a2 > 1) {
+    a2 = 0;
+  }
+  if (a2 === 1) {
+    li.style.transform = "scaleY(1)";
+    overlay.style.display = "block";
+  } else {
+    li.style.transform = "scaleY(0)";
+    overlay.style.display = "none";
+  }
+};
+
+overlay.onclick = function () {
+  a2 = 0;
+  li.style.transform = "scaleY(0)";
+  overlay.style.display = "none";
+};
+
 function dark00() {
   aa++;
   if (aa === 1) {
