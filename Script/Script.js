@@ -54,11 +54,13 @@ let gov1 = document.getElementById("gov1");
 let Qr1 = document.getElementById("Qr1");
 let Qr = document.getElementById("Qr");
 let man = document.getElementById("man");
-let ak = document.getElementById("a");
+let al = document.getElementById("al");
+let ak = document.getElementById("ak");
 Qr1.onclick = function () {
   Qr.style.display = "flex";
   man.style.display = "none";
   gov1.style.display = "none";
+  al.style.display = "none";
   Qr1.style.display = "none";
   logo1.style.display = "none";
   ak.style.display = "none";
@@ -187,6 +189,7 @@ overlay.onclick = function () {
   Qr1.style.display = "";
   logo1.style.display = "";
   ak.style.display = "";
+  al.style.display = "";
 };
 
 function dark00() {
@@ -392,3 +395,26 @@ sd.onclick = function () {
   updateFilterButtons();
   vid.style.display = "none";
 };
+
+let hearts = document.querySelectorAll(".img3");
+
+for (let i = 0; i < hearts.length; i++) {
+  let heart = hearts[i];
+  let id = heart.parentElement.dataset.id;
+
+  if (localStorage.getItem("favorite" + id) === "yes") {
+    heart.src = "Img/heart1.png";
+  } else {
+    heart.src = "Img/heart.png";
+  }
+
+  heart.onclick = function () {
+    if (localStorage.getItem("favorite" + id) === "yes") {
+      localStorage.removeItem("favorite" + id);
+      heart.src = "Img/heart.png";
+    } else {
+      localStorage.setItem("favorite" + id, "yes");
+      heart.src = "Img/heart1.png";
+    }
+  };
+}
