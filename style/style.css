@@ -56,7 +56,8 @@
 #overlay {
   display: none;
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
   background: rgba(0, 0, 0, 0.55);
   z-index: 1500;
 }
@@ -482,9 +483,9 @@ footer span {
       rgba(255, 255, 255, 0)
     );
   }
-#ll{
-  top: 26px;
-}
+  #ll {
+    top: 26px;
+  }
   .img {
     grid-template-rows: repeat(2, 1fr);
   }
@@ -519,6 +520,8 @@ footer span {
   }
   #li {
     font-size: 10px;
+    width: 40%;
+    left: 30%;
   }
   main div video {
     max-height: 60vh;
