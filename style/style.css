@@ -101,7 +101,7 @@
   left: 47.5%;
   width: 5%;
   height: 2.5%;
-  top: 26px;
+  top: 35px;
 }
 #ll p {
   height: 4px;
@@ -482,7 +482,9 @@ footer span {
       rgba(255, 255, 255, 0)
     );
   }
-
+#ll{
+  top: 26px;
+}
   .img {
     grid-template-rows: repeat(2, 1fr);
   }
