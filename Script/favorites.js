@@ -20,6 +20,24 @@ setInterval(function () {
     '")';
 }, 3000);
 
+let aa = 0;
+
+if (localStorage.getItem("backgroundImagedark") === "1") {
+  aa = 1;
+}
+
+window.onscroll = function () {
+  if (window.scrollY >= 10) {
+    if (aa === 1) {
+      header.style.backgroundColor = "black";
+    } else {
+      header.style.backgroundColor = "white";
+    }
+  } else if (window.scrollY < 10) {
+    header.style.backgroundColor = "";
+  }
+};
+
 let cards = document.querySelectorAll(".img > div");
 
 for (let i = 0; i < cards.length; i++) {
