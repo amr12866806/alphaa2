@@ -174,19 +174,19 @@ footer {
     grid-template-columns: 1fr;
     gap: 16px;
   }
-  .asmaa2 h1 {
+  #asmaa2 h1 {
     font-size: 25px;
   }
-  .asmaa2 {
+  #asmaa2 {
     height: 200px;
   }
   header img {
     width: 60px;
   }
-  .asmaa2 span {
+  #asmaa2 span {
     font-size: 15px;
   }
-  .asmaa2 {
+  #asmaa2 {
     min-height: 400px;
   }
   header {
