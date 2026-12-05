@@ -1,11 +1,9 @@
-//دخلة الويب
 let b = document.getElementById("c");
 let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
 }, 3000);
-//تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
 const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 let ci = 0;
@@ -38,7 +36,6 @@ cc.onclick = function () {
     a = 0;
     if (aa === 1) {
       cc.style.backgroundImage = bck;
-      cc.style.backgroundColor = "white";
       cc.style.color = "white";
     } else {
       cc.style.backgroundImage = "";
@@ -47,6 +44,7 @@ cc.onclick = function () {
     }
   }
 };
+
 let ll = document.getElementById("ll");
 let li = document.getElementById("li");
 let overlay = document.getElementById("overlay");
@@ -56,6 +54,41 @@ let Qr = document.getElementById("Qr");
 let man = document.getElementById("man");
 let al = document.getElementById("al");
 let ak = document.getElementById("ak");
+let logo1 = document.getElementById("logo1");
+let a2 = 0;
+ll.onclick = function () {
+  a2++;
+  if (a2 > 1) {
+    a2 = 0;
+  }
+  if (a2 === 1) {
+    li.style.transform = "scaleY(1)";
+    overlay.style.display = "block";
+  }
+};
+
+overlay.onclick = function () {
+  a2 = 0;
+  li.style.transform = "scaleY(0)";
+  overlay.style.display = "none";
+  Qr.style.display = "";
+  man.style.display = "";
+  gov1.style.display = "";
+  Qr1.style.display = "";
+  logo1.style.display = "";
+  ak.style.display = "";
+  al.style.display = "";
+};
+
+logo1.onclick = function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+  li.style.transform = "scaleY(0)";
+  overlay.style.display = "none";
+};
+
 Qr1.onclick = function () {
   Qr.style.display = "flex";
   man.style.display = "none";
@@ -65,9 +98,8 @@ Qr1.onclick = function () {
   logo1.style.display = "none";
   ak.style.display = "none";
 };
-//التغير في المكان اللي انت فية الي اعلي
-const logo = document.getElementById("logo"); //اللوجو
-let logo1 = document.getElementById("logo1"); //الرئيسية
+
+const logo = document.getElementById("logo");
 gov1.onclick = function () {
   li.style.transform = "scaleY(0)";
   overlay.style.display = "none";
@@ -77,14 +109,6 @@ logo.onclick = function () {
     top: 0,
     behavior: "smooth",
   });
-};
-logo1.onclick = function () {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth",
-  });
-  li.style.transform = "scaleY(0)";
-  overlay.style.display = "none";
 };
 
 let behara = document.getElementById("behara"); //زر الفتح
@@ -166,31 +190,6 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
 }
-
-let a2 = 0;
-ll.onclick = function () {
-  a2++;
-  if (a2 > 1) {
-    a2 = 0;
-  }
-  if (a2 === 1) {
-    li.style.transform = "scaleY(1)";
-    overlay.style.display = "block";
-  }
-};
-
-overlay.onclick = function () {
-  a2 = 0;
-  li.style.transform = "scaleY(0)";
-  overlay.style.display = "none";
-  Qr.style.display = "";
-  man.style.display = "";
-  gov1.style.display = "";
-  Qr1.style.display = "";
-  logo1.style.display = "";
-  ak.style.display = "";
-  al.style.display = "";
-};
 
 function dark00() {
   aa++;

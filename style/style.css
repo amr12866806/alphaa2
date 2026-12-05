@@ -324,9 +324,7 @@ nav {
     linear-gradient(to right, rgba(0, 0, 0, 0.565), #0000009a),
     url(../Img/nav2.jpg);
   transition:
-    transform 0.35s ease,
-    filter 0.35s ease;
-  height: auto;
+    transform 0.35s ease;
   height: 660px;
   padding: 40px 16px;
   background-position: center;
