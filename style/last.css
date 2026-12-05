@@ -71,7 +71,7 @@ section {
   border-color: #c49a58;
   border-width: 2px;
   border-style: solid;
-  border-radius: 10px;
+  border-radius: 50px;
   padding: 10px;
   box-shadow: 0 0 40px #c49a58;
   display: flex;
@@ -91,7 +91,7 @@ p {
 
 .img2 {
   width: 60%;
-  border-radius: 20px;
+  border-radius: 50px;
 }
 
 .img1 {
