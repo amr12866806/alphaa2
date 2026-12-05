@@ -73,8 +73,8 @@ section {
   border-width: 2px;
   border-style: solid;
   border-radius: 50px;
-  padding: 10px;
   box-shadow: 0 0 40px #c49a58;
+  padding: 15px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -100,7 +100,6 @@ p {
   justify-content: center;
   align-content: center;
   flex-direction: column;
-  padding: 15px;
   gap: 20px;
 }
 
