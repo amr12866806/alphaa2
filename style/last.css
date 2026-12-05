@@ -101,10 +101,7 @@ p {
   flex-direction: column;
   padding: 15px;
   gap: 20px;
-  border-color: #c49a58;
-  border-width: 2px;
-  border-style: solid;
-  border-radius: 10px;
+
 }
 
 footer {
