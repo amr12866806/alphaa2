@@ -42,7 +42,7 @@ header {
 }
 
 header img {
-  width: 80px;
+  width: 70px;
 }
 
 nav {
@@ -54,7 +54,7 @@ nav {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  height: 500px;
+  height: 700px;
   padding: 40px 16px;
   border-radius: 50px;
   display: flex;
@@ -161,5 +161,11 @@ footer span {
   }
   .img2 {
     width: 100%;
+  }
+  nav {
+    height: 400px;
+  }
+  header {
+     height: 80px
   }
 }
