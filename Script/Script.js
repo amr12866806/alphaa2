@@ -295,9 +295,9 @@ function updateFilterButtons() {
   by.style.backgroundColor = "#f5f1e8";
   sd.style.backgroundColor = "#f5f1e8";
 
-  all.style.color = "#0f1b2b";
-  by.style.color = "#0f1b2b";
-  sd.style.color = "#0f1b2b";
+  all.style.color = " #3b2a1a";
+  by.style.color = " #3b2a1a";
+  sd.style.color = " #3b2a1a";
 
   if (aa === 1) {
     all.style.backgroundImage = bck;
