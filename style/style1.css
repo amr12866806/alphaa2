@@ -11,8 +11,8 @@
 body {
   width: 100%;
   overflow-x: hidden;
-  background-color: #f5f1e8 !important;
-  color: #3b2a1a !important;
+  background-color: #f5f1e8 ;
+  color: #3b2a1a;
 }
 
 header {
@@ -67,15 +67,15 @@ header img {
   height: auto;
 }
 
-.asmaa2 {
-  /* background:
+#asmaa2 {
+  background:
     linear-gradient(rgba(19, 34, 52, 0.78), rgba(19, 34, 52, 0.58)),
-    url(../Img/alex.jpg); */
+    url(../Img/alex.jpg);
   padding: 80px 20px;
-  /* background-position: center; */
+  background-position: center;
   color: #ffffff;
-  /* background-size: cover;
-  background-repeat: no-repeat; */
+  background-size: cover;
+  background-repeat: no-repeat;
   text-align: center;
   display: flex;
   justify-content: center;
@@ -85,7 +85,7 @@ header img {
   height: 600px;
 }
 
-.asmaa2 h1 {
+#asmaa2 h1 {
   background-image: linear-gradient(to left, #ffffff, #f3c65f);
   -webkit-background-clip: text;
   background-clip: text;
@@ -93,7 +93,7 @@ header img {
   font-weight: bolder;
   font-size: 70px;
 }
-.asmaa2 span {
+#asmaa2 span {
   color: #eae0ca;
   font-size: 20px;
   display: flex;
@@ -151,7 +151,7 @@ section {
 }
 footer {
   grid-area: footer;
-  background-color: #f5f1e8;
+  /* background-color: #f5f1e8; */
   min-height: 220px;
   padding: 24px 16px;
   /* color: var(--fontColor); */
