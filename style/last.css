@@ -46,6 +46,7 @@ header img {
 }
 
 nav {
+  margin-top: 100px;
   grid-area: nav;
   background-image:
     linear-gradient(to right, rgba(0, 0, 0, 0.602), rgba(0, 3, 51, 0.336)),
@@ -101,7 +102,6 @@ p {
   flex-direction: column;
   padding: 15px;
   gap: 20px;
-
 }
 
 footer {
@@ -163,6 +163,9 @@ footer span {
     height: 400px;
   }
   header {
-     height: 80px
+    height: 80px;
+  }
+  nav {
+    margin-top: 80px;
   }
 }
