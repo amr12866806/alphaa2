@@ -338,7 +338,7 @@ nav {
   align-items: center;
   font-size: clamp(24px, 4vw, 50px);
   text-align: center;
-  color: white;
+  color:  #f5f1e8;
   text-shadow: 0 0 10px black;
   flex-direction: column;
   caret-color: transparent;
