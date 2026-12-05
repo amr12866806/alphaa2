@@ -98,6 +98,7 @@ section {
   gap: 20px;
   border-color: var(--minColor);
 }
+
 section img {
   width: 300px;
   border-radius: 10px;

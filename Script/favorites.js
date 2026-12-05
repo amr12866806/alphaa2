@@ -4,7 +4,7 @@ let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
-}, 1000);
+}, 800);
 //تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
 const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
