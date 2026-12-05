@@ -6,7 +6,7 @@ let footer = document.getElementById("footer");
 let cardTexts = document.querySelectorAll(".img h2, .img span");
 
 let aa = 0;
-let bck = "linear-gradient(to right, rgb(18, 39, 62), #00000098)";
+let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 
 function hh() {
   if (localStorage.getItem("backgroundImagedark") === "1") {
