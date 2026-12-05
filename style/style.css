@@ -13,7 +13,8 @@
 #body {
   width: 100%;
   overflow-x: hidden;
-  background-color: rgb(245, 243, 239);
+  background-color: #f5f1e8  !important;
+  color: #3b2a1a !important;
 }
 div a {
   color: var(--fontColor);
@@ -35,7 +36,7 @@ div a {
 }
 #li {
   position: fixed;
-  background-color: rgb(245, 243, 239);
+  background-color: #f5f1e8;
   border-radius: 5px;
   border-color: rgba(212, 175, 55, 0.15);
   border-style: solid;
@@ -66,7 +67,7 @@ div a {
   transform: translateX(-50%);
   border-left: 10px solid transparent;
   border-right: 10px solid transparent;
-  border-bottom: 10px solid rgb(245, 243, 239);
+  border-bottom: 10px solid #f5f1e8;
 }
 
 #overlay {
@@ -86,7 +87,7 @@ div a {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  background-color: white;
+  background-color: #f5f1e8;
 }
 
 #Qr img {
@@ -183,7 +184,7 @@ aside {
   color: var(--fontColor);
   margin: 20px;
   height: auto;
-  background-color: rgb(245, 243, 239);
+  background-color:#f5f1e8;
 }
 aside div {
   display: flex;
@@ -191,7 +192,7 @@ aside div {
   align-items: center;
   flex-direction: column;
   background-color: #ece6d897;
-  box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
+  box-shadow: 0 0 10px #f5f1e8;
   border-radius: 10px;
   margin: 10px;
   color: var(--minColor);
@@ -261,7 +262,7 @@ aside img {
 .cc {
   color: rgb(18, 39, 62);
   font-size: 20px;
-  background-color: rgb(245, 243, 239);
+  background-color: #f5f1e8;
   border-radius: 10px;
   padding: 7px;
   margin: 5px;
@@ -354,17 +355,17 @@ nav input {
   font-size: 16px;
   border-radius: 10px;
   border-style: none;
-  background-color: rgb(245, 243, 239);
+  background-color: #f5f1e8;
 }
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
-  background-color: rgb(245, 243, 239);
+  background-color: #f5f1e8;
   border-radius: 10px;
   cursor: pointer;
   padding: 7px;
   user-select: none;
   text-shadow: none;
-  color: rgb(18, 39, 62);
+  color: #0f1b2b;
 }
 .b2 {
   font-size: clamp(12px, 2vw, 25px);
@@ -375,8 +376,8 @@ nav input {
   text-shadow: none;
   user-select: none;
   -webkit-user-select: none;
-  color: rgb(18, 39, 62);
-  background-color: rgb(245, 243, 239);
+  color: #0f1b2b;
+  background-color: #f5f1e8;
 }
 
 nav input:hover {
@@ -411,7 +412,6 @@ main div video {
   height: auto;
   max-height: 70vh;
   object-fit: contain;
-  border-color: var(--minColor);
 }
 
 section {
@@ -429,7 +429,7 @@ section {
   width: 100%;
   max-width: 1200px;
   gap: 20px;
-  border-color: var(--minColor);
+  /* border-color:#c49a58; */
 }
 
 .open {
@@ -477,17 +477,17 @@ section .img > div {
   align-items: center;
   gap: 20px;
   background-color: #ece6d897;
-  box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
+  box-shadow: 0 0 10px #c49a58;
   padding: 10px;
 }
 
 footer {
   grid-area: footer;
-  background-image: linear-gradient(
+  /* background-image: linear-gradient(
     to right,
     rgba(255, 255, 255, 0.797),
     rgba(255, 255, 255, 0.493)
-  );
+  ); */
   min-height: 220px;
   padding: 24px 16px;
   color: var(--fontColor);

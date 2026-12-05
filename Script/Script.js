@@ -87,6 +87,7 @@ logo1.onclick = function () {
   });
   li.style.transform = "scaleY(0)";
   overlay.style.display = "none";
+  a2 = 0;
 };
 
 Qr1.onclick = function () {
@@ -103,6 +104,7 @@ const logo = document.getElementById("logo");
 gov1.onclick = function () {
   li.style.transform = "scaleY(0)";
   overlay.style.display = "none";
+  a2 = 0;
 };
 logo.onclick = function () {
   window.scrollTo({
@@ -232,7 +234,7 @@ function dark00() {
       cc.style.backgroundColor = "rgb(216, 179, 72)";
       cc.style.backgroundImage = "none";
     } else {
-      cc.style.backgroundColor = "white";
+      cc.style.backgroundColor = "#f5f1e8";
       cc.style.backgroundImage = "";
     }
     main.style.color = "";
@@ -255,7 +257,7 @@ window.onscroll = function () {
     if (aa === 1) {
       header.style.backgroundColor = "black";
     } else {
-      header.style.backgroundColor = "white";
+      header.style.backgroundColor = "#f5f1e8";
     }
   } else if (window.scrollY < 10) {
     header.style.backgroundColor = "";
@@ -289,13 +291,13 @@ function updateFilterButtons() {
   by.style.backgroundImage = "";
   sd.style.backgroundImage = "";
 
-  all.style.backgroundColor = "white";
-  by.style.backgroundColor = "white";
-  sd.style.backgroundColor = "white";
+  all.style.backgroundColor = "#f5f1e8";
+  by.style.backgroundColor = "#f5f1e8";
+  sd.style.backgroundColor = "#f5f1e8";
 
-  all.style.color = "rgb(18, 39, 62)";
-  by.style.color = "rgb(18, 39, 62)";
-  sd.style.color = "rgb(18, 39, 62)";
+  all.style.color = "#0f1b2b";
+  by.style.color = "#0f1b2b";
+  sd.style.color = "#0f1b2b";
 
   if (aa === 1) {
     all.style.backgroundImage = bck;
