@@ -255,7 +255,7 @@ window.addEventListener("pageshow", function () {
 window.onscroll = function () {
   if (window.scrollY >= 10) {
     if (aa === 1) {
-      header.style.backgroundColor = "black";
+      header.style.backgroundImage = bck;
     } else {
       header.style.backgroundColor = "#f5f1e8";
     }
