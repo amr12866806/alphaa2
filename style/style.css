@@ -354,6 +354,8 @@ nav:active {
 
 #search {
   grid-area: search;
+  position: relative;
+  right: 3px;
   width: 100%;
   max-width: 400px;
   padding: 10px 20px;
