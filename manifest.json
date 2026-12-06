@@ -1,6 +1,6 @@
 {
-    "name": "اسم التطبيق",
-    "short_name": "تطبيق",
+    "name": "كنوز مصر",
+    "short_name": "كنوز مصر",
     "start_url": "/",
     "display": "standalone",
     "icons": [
