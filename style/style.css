@@ -355,7 +355,7 @@ nav:active {
 #search {
   grid-area: search;
   position: relative;
-  right: 3px;
+  right: 1px;
   width: 100%;
   max-width: 400px;
   padding: 10px 20px;
@@ -377,7 +377,7 @@ nav div {
 }
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
-  background-color: #f5f1e8;
+  background-color: var(--fontColor);
   border-radius: 10px;
   cursor: pointer;
   padding: 7px;
