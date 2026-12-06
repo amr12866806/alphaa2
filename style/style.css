@@ -13,7 +13,7 @@
 #body {
   width: 100%;
   overflow-x: hidden;
-  background-color: #f5f1e8  !important;
+  background-color: #f5f1e8 !important;
   color: #3b2a1a !important;
 }
 div a {
@@ -184,7 +184,7 @@ aside {
   color: var(--fontColor);
   margin: 20px;
   height: auto;
-  background-color:#f5f1e8;
+  background-color: #f5f1e8;
 }
 aside div {
   display: flex;
@@ -260,16 +260,21 @@ aside img {
 }
 
 .cc {
-  color:  #3b2a1a;
+  grid-area: cc;
+  color: #3b2a1a;
   font-size: 20px;
-  background-color: #f5f1e8;
+  background-color: #e8f5eb;
   border-radius: 10px;
-  padding: 7px;
+  padding: 8px;
+  padding-top: 0px;
   margin: 5px;
   display: flex;
   justify-content: center;
+  align-items: center;
   cursor: pointer;
   text-shadow: none;
+  height: 100px;
+  width: 100%;
 }
 
 header {
@@ -320,9 +325,10 @@ header img {
 
 nav {
   grid-area: nav;
-  background-color: var(--minColor);
-  transition:
-    transform 0.35s ease;
+  /* background-color: var(--minColor); */
+  /* background-image: */
+  /* (to right, rgba(0, 0, 0, 0.39), #00000082), url(Img/nev.jpg); */
+  transition: transform 0.35s ease;
   height: 660px;
   padding: 40px 16px;
   background-position: center;
@@ -346,7 +352,8 @@ nav:active {
   transform: scale(0.99);
 }
 
-nav input {
+#search {
+  grid-area: search;
   width: 100%;
   max-width: 400px;
   padding: 10px 20px;
@@ -355,7 +362,17 @@ nav input {
   border-style: none;
   background-color: #f5f1e8;
 }
-
+nav div {
+  gap: 10px;
+}
+.nav10 {
+  grid-area: b1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
   background-color: #f5f1e8;
@@ -365,6 +382,11 @@ nav input {
   user-select: none;
   text-shadow: none;
   color: #0f1b2b;
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .b2 {
   font-size: clamp(12px, 2vw, 25px);
@@ -377,6 +399,11 @@ nav input {
   -webkit-user-select: none;
   color: #0f1b2b;
   background-color: #f5f1e8;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
 
 nav input:hover {
@@ -596,5 +623,25 @@ footer span {
   }
   #Qr img {
     width: 180px;
+  }
+  nav div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      " search search search search search search"
+      " b1 b1 b1 b1 b1 b1"
+      "cc cc cc cc cc cc";
+    gap: 10px;
+    grid-template-rows: auto;
+    width: 50%;
+  }
+  .cc {
+    height: 50px;
+  }
+  .b1 {
+    height: 50px;
+  }
+  .b2 {
+    height: 50px;
   }
 }

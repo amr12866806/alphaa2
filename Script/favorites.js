@@ -4,10 +4,10 @@ let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
-}, 800);
+}, 1000);
 //تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
-const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
+const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg","Img/aswan-1.jpg","Img/south sinai 2.jpg","Img/luxor-2.jpg","Img/geza.jpg","Img/faioum.png"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -18,7 +18,7 @@ setInterval(function () {
     'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
     images[ci] +
     '")';
-}, 3000);
+}, 1000);
 
 let aa = 0;
 
@@ -61,6 +61,7 @@ let body = document.getElementById("body");
 let header = document.getElementById("header");
 let footer = document.getElementById("footer");
 let c = document.getElementById("c");
+let cardTexts = document.querySelectorAll(".img h2, .img span, .img a");
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 
 function applyTheme() {
@@ -69,11 +70,17 @@ function applyTheme() {
     header.style.backgroundImage = bck;
     footer.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
+    for (let i = 0; i < cardTexts.length; i++) {
+      cardTexts[i].style.color = "#f5f1e8";
+    }
   } else {
     body.style.backgroundImage = "";
     header.style.backgroundImage = "";
     footer.style.backgroundImage = "";
     c.style.backgroundImage = "";
+    for (let i = 0; i < cardTexts.length; i++) {
+      cardTexts[i].style.color = "";
+    }
   }
 }
 

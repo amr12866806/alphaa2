@@ -3,9 +3,9 @@ let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
-}, 3000);
+}, 1000);
 let nav = document.getElementById("nav");
-const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
+const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg","Img/aswan-1.jpg","Img/south sinai 2.jpg","Img/luxor-2.jpg","Img/geza.jpg","Img/faioum.png"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -16,7 +16,7 @@ setInterval(function () {
     'linear-gradient(to right, rgba(0, 0, 0, 0.39), #00000082), url("' +
     images[ci] +
     '")';
-}, 3000);
+}, 1000);
 let cc = document.getElementById("cc");
 let a = 0;
 cc.onclick = function () {

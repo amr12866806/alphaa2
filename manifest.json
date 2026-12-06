@@ -3,5 +3,12 @@
     "short_name": "كنوز مصر",
     "scope": "./",
     "start_url": "./index.html",
-    "display": "standalone"
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "Img/logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
 }
