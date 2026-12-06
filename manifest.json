@@ -1,7 +1,6 @@
 {
   "name": "كنوز مصر",
   "short_name": "كنوز مصر",
-  "start_url": "/",
   "display": "standalone",
   "icons": [
     {
