@@ -1,13 +1,13 @@
 {
-    "name": "كنوز مصر",
-    "short_name": "كنوز مصر",
-    "start_url": "/",
-    "display": "standalone",
-    "icons": [
-        {
-            "src": "/icons/icon-192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        }
-    ]
+  "name": "كنوز مصر",
+  "short_name": "كنوز مصر",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "Img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
 }
