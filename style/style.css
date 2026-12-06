@@ -321,9 +321,6 @@ header img {
 nav {
   grid-area: nav;
   background-color: var(--minColor);
-  background-image:
-    linear-gradient(to right, rgba(0, 0, 0, 0.565), #0000009a),
-    url(../Img/nav2.jpg);
   transition:
     transform 0.35s ease;
   height: 660px;
@@ -338,10 +335,11 @@ nav {
   align-items: center;
   font-size: clamp(24px, 4vw, 50px);
   text-align: center;
-  color:  #f5f1e8;
+  color: #f5f1e8;
   text-shadow: 0 0 10px black;
   flex-direction: column;
   caret-color: transparent;
+  user-select: none;
 }
 
 nav:active {
