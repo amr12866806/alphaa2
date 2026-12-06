@@ -63,7 +63,6 @@ let Qr = document.getElementById("Qr");
 let man = document.getElementById("man");
 let al = document.getElementById("al");
 let ak = document.getElementById("ak");
-let search2 = document.getElementById("search2");
 let logo1 = document.getElementById("logo1");
 let a2 = 0;
 ll.onclick = function () {
@@ -88,13 +87,6 @@ overlay.onclick = function () {
   logo1.style.display = "";
   ak.style.display = "";
   al.style.display = "";
-  search2.style.display = "";
-  search.style.position = "";
-  search.style.zIndex = "";
-  search.style.width = "";
-  search.style.top = "";
-  search.style.right = "";
-  search.style.transform = "translateX(0%)";
 };
 
 logo1.onclick = function () {
@@ -114,18 +106,7 @@ Qr1.onclick = function () {
   al.style.display = "none";
   Qr1.style.display = "none";
   logo1.style.display = "none";
-  search2.style.display = "none";
   ak.style.display = "none";
-};
-
-search2.onclick = function () {
-  search.style.position = "fixed";
-  search.style.zIndex = "3000";
-  search.style.width = "50%";
-  search.style.top = "5px";
-  search.style.right = "50%";
-  search.style.transform = "translateX(50%)";
-  li.style.transform = "scaleY(0)";
 };
 
 const logo = document.getElementById("logo");
