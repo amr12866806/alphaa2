@@ -1,5 +1,7 @@
 {
-  "name": "كنوز مصر",
-  "short_name": "كنوز مصر",
-  "display": "standalone"
+    "name": "كنوز مصر",
+    "short_name": "كنوز مصر",
+    "scope": "./",
+    "start_url": "./index.html",
+    "display": "standalone"
 }
