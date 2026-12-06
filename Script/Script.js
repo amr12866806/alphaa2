@@ -172,6 +172,7 @@ let dark = document.getElementById("dark");
 let white = document.getElementById("white");
 let header = document.getElementById("header");
 let footer = document.getElementById("footer");
+let cardTexts = document.querySelectorAll(".img h2, .img span, .img a");
 let c = document.getElementById("c");
 let aa = 0;
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
@@ -191,6 +192,9 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
     "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
   cc.style.backgroundImage = bck;
   cc.style.color = "white";
+  for (let i = 0; i < cardTexts.length; i++) {
+    cardTexts[i].style.color = "#f5f1e8";
+  }
 }
 
 function dark00() {
@@ -209,6 +213,9 @@ function dark00() {
     alex1.style.backgroundImage = bck;
     header.style.backgroundImage =
       "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
+    for (let i = 0; i < cardTexts.length; i++) {
+      cardTexts[i].style.color = "#f5f1e8";
+    }
     if (a === 1) {
       cc.style.backgroundColor = "rgb(216, 179, 72)";
       cc.style.backgroundImage = "none";
@@ -229,6 +236,9 @@ function dark00() {
     vid1.style.backgroundImage = wit;
     alex1.style.backgroundImage = wit;
     header.style.backgroundImage = wit;
+    for (let i = 0; i < cardTexts.length; i++) {
+      cardTexts[i].style.color = "";
+    }
     cc.style.color = "rgb(18, 39, 62)";
     if (a === 1) {
       cc.style.backgroundColor = "rgb(216, 179, 72)";
@@ -261,6 +271,7 @@ window.onscroll = function () {
     }
   } else if (window.scrollY < 10) {
     header.style.backgroundColor = "";
+    header.style.backgroundImage = "";
   }
 };
 
