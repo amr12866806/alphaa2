@@ -305,6 +305,7 @@ header {
   z-index: 1000;
   opacity: 1;
   user-select: none;
+  box-shadow:  0 0 10px black;
 }
 
 header span {

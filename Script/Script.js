@@ -288,7 +288,7 @@ window.onscroll = function () {
     if (aa === 1) {
       header.style.backgroundImage = bck;
     } else {
-      header.style.backgroundColor = "#f5f1e8";
+      header.style.backgroundColor = "#f5f1e888";
     }
   } else if (window.scrollY < 10) {
     header.style.backgroundColor = "";
