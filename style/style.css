@@ -241,7 +241,8 @@ aside img {
   cursor: pointer;
   box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
   height: 50px;
-  width: 35%;
+  width: 100%;
+  max-width: 480px;
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
@@ -323,31 +324,33 @@ nav {
 }
 
 #search {
-  grid-area: search;
   position: relative;
-  right: 1px;
-  width: 97%;
-  margin-bottom: 10px;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-bottom: 10px !important;
   max-width: 400px;
   padding: 10px 20px;
   font-size: 16px;
   border-radius: 20px;
   border-style: none;
   background-color: #f5f1e8;
+  margin-bottom: 10px;
 }
 nav div {
-  gap: 10px;
+  width: 100%;
+  max-width: 480px;
 }
 .nav10 {
-  grid-area: b1;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  flex-direction: row;
 }
 .b1 {
-  font-size: clamp(12px, 2vw, 25px);
+  font-size: clamp(13px, 1.4vw, 18px);
+  padding: 8px 22px;
   /* background-color: #f5f1e8; */
+  flex: 1;
   background-color: #f5f1e8;
   border-radius: 20px;
   white-space: nowrap;
@@ -361,7 +364,9 @@ nav div {
   align-items: center;
 }
 .b2 {
-  font-size: clamp(12px, 2vw, 25px);
+  font-size: clamp(13px, 1.4vw, 18px);
+  padding: 8px 22px;
+  flex: 1;
   background-color: var(--fontColor);
   background-color: #f5f1e8;
   white-space: nowrap;
