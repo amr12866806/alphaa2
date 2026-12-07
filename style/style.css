@@ -247,11 +247,6 @@ aside img {
 
 header {
   grid-area: header;
-  background-image: linear-gradient(
-    to right,
-    rgba(183, 183, 183, 0),
-    rgba(255, 255, 255, 0)
-  );
   color: var(--fontColor);
   display: flex;
   justify-content: space-between;
