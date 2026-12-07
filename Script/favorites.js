@@ -4,7 +4,7 @@ let page = document.getElementById("page");
 setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
-}, 1000);
+}, 2000);
 //تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
 const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg","Img/aswan-1.jpg","Img/south sinai 2.jpg","Img/luxor-2.jpg","Img/geza.jpg","Img/faioum.png"];
@@ -18,7 +18,7 @@ setInterval(function () {
     'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
     images[ci] +
     '")';
-}, 1000);
+}, 2000);
 
 let aa = 0;
 

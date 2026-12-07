@@ -25,7 +25,7 @@ setInterval(function () {
     'linear-gradient(to right, rgba(0, 0, 0, 0.39), #00000082), url("' +
     images[ci] +
     '")';
-}, 1000);
+}, 2000);
 let cc = document.getElementById("cc");
 let a = 0;
 cc.onclick = function () {
