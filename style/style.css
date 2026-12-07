@@ -443,7 +443,7 @@ main > div {
 }
 
 main div video {
-  border-radius: 50px;
+  border-radius: 12px;
   width: auto;
   min-width: 300px;
   max-width: 100%;
