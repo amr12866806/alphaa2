@@ -36,26 +36,23 @@ div a {
 }
 #li {
   position: fixed;
-  /* background-color: #f5f1e8; */
-  background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 50px;
-  border-color: rgba(212, 175, 55, 0.15);
-  /* border-style: solid; */
-  /* border-width: 2px; */
+  background-color: #f5f1e8;
+  border-radius: 20px;
+  border: 1px solid #c49a58;
   left: 4.5%;
   top: 5em;
   width: 30%;
   height: auto;
+  padding: 6px 0;
   z-index: 2000;
   display: flex;
   transform: scaleY(0);
   transform-origin: top;
-  transition: 0.55s ease;
+  transition: 0.35s ease;
   justify-content: center;
   flex-direction: column;
   align-items: center;
   user-select: none;
-  gap: 5px;
 }
 #ak {
   display: flex;
@@ -94,27 +91,25 @@ div a {
   width: 20px;
 }
 
+#li span,
 #li a {
   text-decoration: none;
   color: #0f1b2b;
-  border-color: rgba(0, 0, 0, 0.08);
-  border-style: solid;
-  border-top: none;
+  width: 100%;
+  padding: 11px 16px;
+  border-bottom: 1px solid rgba(216, 180, 72, 0.29);
   width: 100%;
   border-width: 1.7px;
   display: flex;
   justify-content: center;
-}
-#li span {
+  align-items: center;
   cursor: pointer;
-  color: #0f1b2b;
-  border-color: rgba(0, 0, 0, 0.08);
-  border-style: solid;
-  border-width: 1.7px;
-  width: 100%;
-  border-top: none;
-  display: flex;
-  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+#li a:hover,
+#li span:hover {
+  background-color: rgba(216, 179, 72, 0.18);
 }
 
 #ll {
@@ -423,7 +418,11 @@ main div video {
   max-width: 850px;
   max-height: 70vh;
   border-radius: 20px;
-  border: 1px solid rgba(216, 179, 72, 0.4); 
+  border: 1px solid rgba(216, 179, 72, 0.4);
+}
+
+#vid span {
+  line-height: 1.7;
 }
 
 section {
@@ -600,9 +599,11 @@ footer span {
   .rahla img {
     width: 88vw;
   }
-  #Qr img {
-    width: 180px;
-  }
+#Qr img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
   nav div {
     margin-top: 10px;
   }
