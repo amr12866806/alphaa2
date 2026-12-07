@@ -36,7 +36,8 @@ div a {
 }
 #li {
   position: fixed;
-  background-color: #f5f1e8;
+  /* background-color: #f5f1e8; */
+  background-image: linear-gradient(to left, #f5f1e8,#f5f1e8, #f3c65f);
   border-radius: 50px;
   border-color: rgba(212, 175, 55, 0.15);
   border-style: solid;
@@ -265,7 +266,8 @@ aside img {
   grid-area: cc;
   color: #3b2a1a;
   font-size: clamp(12px, 2vw, 25px);
-  background-color: #f5f1e8;
+  /* background-color: #f5f1e8; */
+  background-image: linear-gradient(to left, #f5f1e8,#f5f1e8, #f3c65f);
   border-radius: 40%;
   padding: 8px;
   padding-top: 0px;
@@ -367,7 +369,8 @@ nav:active {
   font-size: 16px;
   border-radius: 20px;
   border-style: none;
-  background-color: #f5f1e8;
+  /* background-color: #f5f1e8; */
+  background-image: linear-gradient(to left, #f5f1e8,#f5f1e8, #f3c65f);
 }
 nav div {
   gap: 10px;
@@ -382,7 +385,8 @@ nav div {
 }
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
-  background-color: #f5f1e8;
+  /* background-color: #f5f1e8; */
+  background-image: linear-gradient(to left, #f5f1e8,#f5f1e8, #f3c65f);
   border-radius: 40%;
   cursor: pointer;
   padding: 7px;
@@ -398,6 +402,7 @@ nav div {
 .b2 {
   font-size: clamp(12px, 2vw, 25px);
   background-color: var(--fontColor);
+  background-image: linear-gradient(to left, #f5f1e8,#f5f1e8, #f3c65f);
   border-radius: 40%;
   cursor: pointer;
   padding: 7px;
