@@ -37,7 +37,7 @@ div a {
 #li {
   position: fixed;
   background-color: #f5f1e8;
-  border-radius: 5px;
+  border-radius: 50px;
   border-color: rgba(212, 175, 55, 0.15);
   border-style: solid;
   border-width: 2px;
@@ -88,6 +88,7 @@ div a {
   align-items: center;
   flex-direction: column;
   background-color: #f5f1e8;
+  border-radius: 50px;
 }
 
 #Qr img {
@@ -95,6 +96,7 @@ div a {
   justify-content: center;
   align-items: center;
   width: 260px;
+  border-radius: 50px;
 }
 
 .img3 {
@@ -294,9 +296,9 @@ header {
   flex-wrap: wrap;
   padding: 10px 20px;
   position: fixed;
-  width: 80%;
+  width: 70%;
   top: 10px;
-  left: 10%;
+  left: 15%;
   z-index: 1000;
   opacity: 1;
   user-select: none;
@@ -552,7 +554,7 @@ footer span {
   }
 
   header img {
-    width: 50px;
+    width: 40px;
   }
   nav {
     min-height: 400px;
