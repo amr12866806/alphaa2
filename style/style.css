@@ -363,6 +363,7 @@ nav:active {
   border-width: 2px;
   border-style: solid;
   border-radius: 40px;
+  padding: 2px 0 2px 0;
   margin: 0 0 5px 0 ;
   width: 50%;
   border-color: var(--fontColor);
