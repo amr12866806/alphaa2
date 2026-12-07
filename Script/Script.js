@@ -208,10 +208,9 @@ if (window.localStorage.getItem("backgroundImagedark") === "1") {
   }
 }
 
-function dark00() {
-  aa++;
-  if (aa === 1) {
-    window.localStorage.setItem("backgroundImagedark", "1");
+function hh() {
+  if (localStorage.getItem("backgroundImagedark") === "1") {
+    aa++;
     console.log("amr");
     body.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
@@ -259,11 +258,22 @@ function dark00() {
       cc.style.backgroundImage = "";
     }
     main.style.color = "";
-    window.localStorage.setItem("backgroundImagedark", "0");
     aa = 0;
   }
   updateFilterButtons();
 }
+function dark00() {
+  if (aa === 0) {
+    localStorage.setItem("backgroundImagedark", "1");
+  } else {
+    localStorage.setItem("backgroundImagedark", "0");
+  }
+  hh();
+}
+dark.onclick = dark00;
+
+window.addEventListener("pageshow", hh);
+
 window.addEventListener("pageshow", function () {
   if (localStorage.getItem("backgroundImagedark") === "1") {
     aa = 1;
@@ -285,8 +295,6 @@ window.onscroll = function () {
     header.style.backgroundImage = "";
   }
 };
-
-dark.onclick = dark00;
 
 const search = document.getElementById("search");
 const k = document.querySelectorAll(".img > div");

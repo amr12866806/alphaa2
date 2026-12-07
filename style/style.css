@@ -263,12 +263,12 @@ aside img {
 }
 
 .cc {
-  grid-area: cc;
+  /* grid-area: cc; */
   color: #3b2a1a;
   font-size: clamp(12px, 2vw, 25px);
   /* background-color: #f5f1e8; */
   background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 40%;
+  border-radius: 20px;
   padding: 8px;
   padding-top: 0px;
   margin: 5px;
@@ -276,9 +276,9 @@ aside img {
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  text-shadow: none;
-  height: 100px;
-  width: 100%;
+  /* text-shadow: none; */
+  height: 50px;
+  width: 21%;
 }
 
 header {
@@ -336,7 +336,7 @@ nav {
   /* background-image: */
   /* (to right, rgba(0, 0, 0, 0.39), #00000082), url(I); */
   transition: transform 0.35s ease;
-  height: 660px;
+  height: 951px;
   padding: 40px 16px;
   background-position: center;
   background-repeat: no-repeat;
@@ -344,8 +344,8 @@ nav {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 16px;
   align-items: center;
+  gap:5px;
   font-size: clamp(24px, 4vw, 50px);
   text-align: center;
   color: #f5f1e8;
@@ -387,7 +387,7 @@ nav div {
   font-size: clamp(12px, 2vw, 25px);
   /* background-color: #f5f1e8; */
   background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 40%;
+  border-radius: 20%;
   cursor: pointer;
   padding: 7px;
   user-select: none;
@@ -403,7 +403,7 @@ nav div {
   font-size: clamp(12px, 2vw, 25px);
   background-color: var(--fontColor);
   background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 40%;
+  border-radius: 20%;
   cursor: pointer;
   padding: 7px;
   text-shadow: none;
@@ -443,7 +443,7 @@ main > div {
 }
 
 main div video {
-  border-radius: 12px;
+  border-radius: 10px;
   width: auto;
   min-width: 300px;
   max-width: 100%;
@@ -604,22 +604,14 @@ footer span {
 
   nav {
     height: 460px;
-    font-size: 15px;
+    font-size: 130%;
+    gap: 2px;
   }
   nav input {
     width: 53%;
     max-width: 300px;
     padding: 5px 10px;
     height: 35px;
-  }
-  .b1 {
-    font-size: 10px;
-  }
-  .b2 {
-    font-size: 10px;
-  }
-  .cc {
-    font-size: 12px;
   }
   aside img {
     width: 70px;
@@ -640,22 +632,25 @@ footer span {
   }
   nav div {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     grid-template-areas:
       " search search search search search search"
-      " b1 b1 b1 b1 b1 b1"
-      "cc cc cc cc cc cc";
+      " b1 b1 b1 b1 b1 b1";
     gap: 10px;
     grid-template-rows: auto;
     width: 50%;
   }
   .cc {
-    height: 50px;
+    height: 37px;
+    font-size: 12px;
+    width: 50%;
   }
   .b1 {
     height: 50px;
+    font-size: 12px;
   }
   .b2 {
     height: 50px;
+    font-size: 12px;
   }
 }
