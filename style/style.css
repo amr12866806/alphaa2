@@ -359,6 +359,14 @@ nav {
 nav:active {
   transform: scale(0.99);
 }
+.pp{
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 40px;
+  margin: 0 0 5px 0 ;
+  width: 50%;
+  border-color: var(--fontColor);
+}
 
 #search {
   grid-area: search;
