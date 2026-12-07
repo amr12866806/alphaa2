@@ -11,7 +11,7 @@
 body {
   width: 100%;
   overflow-x: hidden;
-  background-color: #f5f1e8 ;
+  background-color: #f5f1e8;
   color: #3b2a1a;
 }
 
@@ -33,6 +33,11 @@ header {
   opacity: 1;
   font-weight: bolder;
   user-select: none;
+  position: fixed;
+  width: 70%;
+  top: 10px;
+  left: 15%;
+  border-radius: 40px;
   /* text-shadow: 0 0 10px black; */
 }
 #dark {

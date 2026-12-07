@@ -299,10 +299,10 @@ header {
   width: 70%;
   top: 10px;
   left: 15%;
+  border-radius: 40px;
   z-index: 1000;
   opacity: 1;
   user-select: none;
-  border-radius: 40px;
 }
 
 header span {
