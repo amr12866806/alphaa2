@@ -127,15 +127,15 @@ div a {
 }
 
 #ll {
+  height: 5%; /*3*/
   display: flex;
   justify-content: center;
   flex-direction: column;
   align-items: center;
   position: fixed;
   border-radius: 2px;
-  left: 45%;
+  left: 47.5%;
   width: 5%;
-  height: 2.5%;
   top: 35px;
   cursor: pointer;
 }
@@ -548,6 +548,7 @@ footer span {
   }
   #ll {
     top: 26px;
+    height: 3%;
   }
   .img {
     grid-template-rows: repeat(2, 1fr);
