@@ -246,7 +246,7 @@ aside img {
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  box-shadow:0 0 10px rgba(212, 175, 55, 0.55);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
   height: 50px;
   width: 35%;
   border: 1px solid rgba(255, 255, 255, 0.16);
@@ -445,12 +445,8 @@ section {
 
 .open {
   text-decoration: none;
-  color: var(--minColor);
-  background-image: linear-gradient(
-    to right,
-    var(--fontColor),
-    rgba(0, 0, 0, 0.179)
-  );
+  color: #3b2a1a;
+  background-color: var(--fontColor);
   border-radius: 50px;
   padding: 10px;
   cursor: pointer;
@@ -462,35 +458,42 @@ section {
   transition: all 0.3s ease;
 }
 
+.img3 {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 34px;
+  height: 34px;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 2;
+  cursor: pointer;
+}
 .img2 {
-  width: 100px;
+  width: 100%;
   height: 180px;
-  border-radius: 10px;
   background-size: cover;
   background-position: center;
   display: block;
-}
-
-section div .img2 {
-  width: 100%;
   border-radius: 50px;
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
 }
 
 section .img > div {
-  border-width: 2px;
-  border-radius: 50px;
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  border-radius: 58px;
+  gap: 14px;
   border: 1px solid #c49a58;
   box-shadow: 0 0 10px #c49a58;
-  padding: 5px;
+  gap: 14px;
+  padding: 14px;
+}
+section .img > div span {
+  font-size: 14px;
+  line-height: 1.65;
 }
 
 footer {
