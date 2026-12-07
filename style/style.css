@@ -382,7 +382,7 @@ nav div {
 }
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
-  background-color: var(--fontColor);
+  background-color: #f5f1e8;
   border-radius: 40%;
   cursor: pointer;
   padding: 7px;
