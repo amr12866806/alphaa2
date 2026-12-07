@@ -48,7 +48,7 @@ cc.onclick = function () {
       cc.style.color = "white";
     } else {
       cc.style.backgroundImage = "";
-      cc.style.backgroundImage= "linear-gradient(to left, #ffffff, #f3c65f)";
+      cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
       cc.style.color = " #3b2a1a";
     }
   }
@@ -136,7 +136,7 @@ behara.onclick = function () {
     cc.style.backgroundImage = bck;
   } else {
     // cc.style.backgroundImage = "";
-    cc.style.backgroundColor = "#f5f1e8";
+    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
   }
   a = 0;
   behara1.style.display = "flex";
@@ -150,7 +150,8 @@ Cairo.onclick = function () {
     cc.style.backgroundImage = bck;
   } else {
     // cc.style.backgroundImage = "";
-    cc.style.backgroundColor = "#f5f1e8";
+    // cc.style.backgroundColor = "#f5f1e8";
+    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
   }
   a = 0;
   behara1.style.display = "none";
@@ -164,7 +165,8 @@ alex.onclick = function () {
     cc.style.backgroundImage = bck;
   } else {
     // cc.style.backgroundImage = "";
-    cc.style.backgroundColor = "#f5f1e8";
+    // cc.style.backgroundColor = "#f5f1e8";
+    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
   }
   a = 0;
   behara1.style.display = "none";
