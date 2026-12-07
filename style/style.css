@@ -345,7 +345,7 @@ nav {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap:5px;
+  gap: 5px;
   font-size: clamp(24px, 4vw, 50px);
   text-align: center;
   color: #f5f1e8;
@@ -353,6 +353,7 @@ nav {
   flex-direction: column;
   caret-color: transparent;
   user-select: none;
+  border-radius: 0 0 40px 40px;
 }
 
 nav:active {
