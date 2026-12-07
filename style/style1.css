@@ -18,7 +18,6 @@ body {
 header {
   grid-area: header;
   color: var(--fontColor);
-  background-color: #f5f1e8;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -38,6 +37,8 @@ header {
   top: 10px;
   left: 15%;
   border-radius: 40px;
+  box-shadow: 0 0 10px #3b2a1a;
+  backdrop-filter: blur(12px);
   /* text-shadow: 0 0 10px black; */
 }
 #dark {

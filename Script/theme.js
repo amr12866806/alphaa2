@@ -12,7 +12,8 @@ function hh() {
   if (localStorage.getItem("backgroundImagedark") === "1") {
     aa = 1;
     body.style.backgroundImage = bck;
-    header.style.backgroundImage = bck;
+    header.style.backgroundImage =
+      "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";
     asmaa2.style.color = "#f5f1e8";
     footer.style.color = "#f5f1e8";
     footer.style.backgroundImage = bck;

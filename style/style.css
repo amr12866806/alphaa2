@@ -184,45 +184,45 @@ aside img {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 10px;
-  border-radius: 10px;
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid #c49a58;
   background-color: rgb(245, 243, 239);
   box-shadow: 0 0 10px rgba(216, 180, 72, 0.596);
+  text-align: center;
 }
 .rahla img {
+  order: -2;
   width: 20vw;
   height: auto;
   border-radius: 10px;
 }
 .rahla div a {
-  color: var(--minColor);
+  color: #3b2a1a;
   text-decoration: none;
-  background-image: linear-gradient(
-    to right,
-    var(--fontColor),
-    rgba(216, 180, 72, 0.258)
-  );
-  width: 200px;
-  padding: 5px 30px;
-  border-radius: 10px;
+  background-color: var(--fontColor);
+  width: auto;
+  min-width: 220px;
+  padding: 12px 28px;
+  border-radius: 1000px;
   margin: 5px;
-  font-size: 15px;
-  height: auto;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease;
 }
-
+.rahla div a:hover {
+  transform: scale(1.03);
+}
 .rahla div span {
-  color: var(--minColor);
+  order: -1;
+  color: #3b2a1a;
   text-decoration: none;
-  background-image: linear-gradient(
-    to right,
-    var(--fontColor),
-    rgba(216, 180, 72, 0.258)
-  );
-  padding: 5px 53px;
-  border-radius: 10px;
-  margin: 5px;
+  background-color: var(--fontColor);
+  padding: 6px 18px;
+  border-radius: 1000px;
   font-size: 15px;
-  height: auto;
 }
 
 .cc {
@@ -322,9 +322,6 @@ nav {
   border-radius: 0 0 40px 40px;
 }
 
-nav:active {
-  transform: scale(0.99);
-}
 .pp {
   margin: 0 0 5px 0;
   width: 50%;
@@ -557,7 +554,7 @@ footer span {
   }
 
   footer span {
-    font-size: 10px;
+    font-size: 13px;
   }
   #li {
     font-size: 13px;
