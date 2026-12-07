@@ -73,6 +73,10 @@ section {
   padding: 20px;
   grid-area: section;
   background-color: #f5f1e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
 }
 .img {
   border-color: #c49a58;
