@@ -113,8 +113,6 @@ div a {
 }
 
 #ll {
-  /* left: 5%; */
-  /* transform: translateX(-50%); */
   top: 35px;
   cursor: pointer;
 }
@@ -337,6 +335,7 @@ nav:active {
   position: relative;
   right: 1px;
   width: 97%;
+  margin-bottom: 10px;
   max-width: 400px;
   padding: 10px 20px;
   font-size: 16px;
@@ -475,7 +474,7 @@ section {
   background-size: cover;
   background-position: center;
   display: block;
-  border-radius: 50px;
+  border-radius: 16px;
 }
 
 section .img > div {
@@ -483,7 +482,7 @@ section .img > div {
   display: flex;
   flex-direction: column;
   align-items: center;
-  border-radius: 58px;
+  border-radius: 24px;
   gap: 14px;
   border: 1px solid #c49a58;
   box-shadow: 0 0 10px #c49a58;
@@ -599,25 +598,32 @@ footer span {
   .rahla img {
     width: 88vw;
   }
-#Qr img {
-  width: 180px;
-  max-width: 100%;
-  height: auto;
-}
+  #Qr img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+  }
   nav div {
     margin-top: 10px;
   }
-  .cc {
-    height: 37px;
-    font-size: 15px;
-    width: 56%;
+  .pp {
+    width: 100%;
+    font-size: 22px;
+    margin-bottom: 10px;
   }
-  .b1 {
-    height: 50px;
-    font-size: 10px;
+  nav input {
+    width: 82%;
+    height: 42px;
   }
+  .b1,
   .b2 {
-    height: 50px;
-    font-size: 10px;
+    height: 34px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+  .cc {
+    height: 44px;
+    width: 70%;
+    font-size: 16px;
   }
 }

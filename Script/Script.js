@@ -8,12 +8,7 @@ let nav = document.getElementById("nav");
 const images = [
   "Img/nev.jpg",
   "Img/nav3.jpg",
-  "Img/nav2.jpg",
-  "Img/aswan-1.jpg",
-  "Img/south sinai 2.jpg",
-  "Img/luxor-2.jpg",
-  "Img/geza.jpg",
-  "Img/faioum.png",
+  "Img/nav2.jpg"
 ];
 let ci = 0;
 setInterval(function () {
