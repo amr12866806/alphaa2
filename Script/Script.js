@@ -286,7 +286,7 @@ window.addEventListener("pageshow", function () {
 window.onscroll = function () {
   if (window.scrollY >= 10) {
     if (aa === 1) {
-      header.style.backgroundImage = bck;
+      header.style.backgroundImage = "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";;
     } else {
       header.style.backgroundColor = "#f5f1e888";
     }
@@ -449,3 +449,4 @@ for (let i = 0; i < hearts.length; i++) {
     }
   };
 }
+

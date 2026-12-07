@@ -42,8 +42,8 @@ div a {
   border-color: rgba(212, 175, 55, 0.15);
   /* border-style: solid; */
   /* border-width: 2px; */
-  left: 35%;
-  top: 60px;
+  left: 4.5%;
+  top: 5em;
   width: 30%;
   height: auto;
   z-index: 2000;
@@ -59,16 +59,6 @@ div a {
 }
 #ak {
   display: flex;
-}
-#li::before {
-  content: "";
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  border-left: 10px solid transparent;
-  border-right: 10px solid transparent;
-  border-bottom: 10px solid #f5f1e8;
 }
 
 #overlay {
@@ -128,30 +118,10 @@ div a {
 }
 
 #ll {
-  height: 5%; /*3*/
-  display: flex;
-  justify-content: center;
-  flex-direction: column;
-  align-items: center;
-  position: fixed;
-  border-radius: 2px;
-  left: 47.5%;
-  width: 5%;
+  /* left: 5%; */
+  /* transform: translateX(-50%); */
   top: 35px;
   cursor: pointer;
-}
-
-#ll p {
-  height: 4px;
-}
-#ll span {
-  width: 23px;
-  background-color: var(--fontColor);
-  height: 3px;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  border-radius: 2px;
 }
 
 #dark {
@@ -266,7 +236,7 @@ aside img {
   /* grid-area: cc; */
   color: #3b2a1a;
   font-size: clamp(12px, 2vw, 25px);
-  /* background-color: #f5f1e8; */
+  /* background-color: #D4AF37 ; */
   background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
   border-radius: 20px;
   padding: 8px;
@@ -276,9 +246,10 @@ aside img {
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  /* text-shadow: none; */
+  box-shadow:0 0 10px rgba(212, 175, 55, 0.55);
   height: 50px;
-  width: 21%;
+  width: 35%;
+  border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 header {
@@ -305,7 +276,8 @@ header {
   z-index: 1000;
   opacity: 1;
   user-select: none;
-  box-shadow:  0 0 10px black;
+  box-shadow: 0 0 10px #3b2a1a;
+  backdrop-filter: blur(12px);
 }
 
 header span {
@@ -360,35 +332,28 @@ nav {
 nav:active {
   transform: scale(0.99);
 }
-.pp{
-  border-width: 2px;
-  border-style: solid;
-  border-radius: 40px;
-  padding: 2px 0 2px 0;
-  margin: 0 0 5px 0 ;
+.pp {
+  margin: 0 0 5px 0;
   width: 50%;
-  border-color: var(--fontColor);
 }
 
 #search {
   grid-area: search;
   position: relative;
   right: 1px;
-  width: 100%;
+  width: 97%;
   max-width: 400px;
   padding: 10px 20px;
   font-size: 16px;
   border-radius: 20px;
   border-style: none;
-  /* background-color: #f5f1e8; */
-  background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
+  background-color: #f5f1e8;
 }
 nav div {
   gap: 10px;
 }
 .nav10 {
   grid-area: b1;
-  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -397,15 +362,14 @@ nav div {
 .b1 {
   font-size: clamp(12px, 2vw, 25px);
   /* background-color: #f5f1e8; */
-  background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 20%;
+  background-color: #f5f1e8;
+  border-radius: 20px;
+  white-space: nowrap;
   cursor: pointer;
   padding: 7px;
   user-select: none;
   text-shadow: none;
   color: #0f1b2b;
-  height: 100px;
-  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -413,8 +377,9 @@ nav div {
 .b2 {
   font-size: clamp(12px, 2vw, 25px);
   background-color: var(--fontColor);
-  background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
-  border-radius: 20%;
+  background-color: #f5f1e8;
+  white-space: nowrap;
+  border-radius: 20px;
   cursor: pointer;
   padding: 7px;
   text-shadow: none;
@@ -422,11 +387,9 @@ nav div {
   -webkit-user-select: none;
   color: #0f1b2b;
   background-color: #f5f1e8;
-  height: 100px;
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
 }
 
 nav input:hover {
@@ -563,10 +526,6 @@ footer span {
       rgba(255, 255, 255, 0)
     );
   }
-  #ll {
-    top: 26px;
-    height: 3%;
-  }
   .img {
     grid-template-rows: repeat(2, 1fr);
   }
@@ -602,7 +561,7 @@ footer span {
   #li {
     font-size: 13px;
     width: 45%;
-    left: 27.5%;
+    left: 7%;
   }
   main div video {
     max-height: 60vh;
@@ -642,26 +601,19 @@ footer span {
     width: 180px;
   }
   nav div {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-areas:
-      " search search search search search search"
-      " b1 b1 b1 b1 b1 b1";
-    gap: 10px;
-    grid-template-rows: auto;
-    width: 50%;
+    margin-top: 10px;
   }
   .cc {
     height: 37px;
-    font-size: 12px;
-    width: 50%;
+    font-size: 15px;
+    width: 56%;
   }
   .b1 {
     height: 50px;
-    font-size: 12px;
+    font-size: 10px;
   }
   .b2 {
     height: 50px;
-    font-size: 12px;
+    font-size: 10px;
   }
 }
