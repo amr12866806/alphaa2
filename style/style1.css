@@ -39,6 +39,7 @@ header {
   left: 15%;
   border-radius: 40px;
   box-shadow: 0 0 10px #3b2a1a;
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   /* text-shadow: 0 0 10px black; */
 }

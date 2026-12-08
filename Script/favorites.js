@@ -33,15 +33,16 @@ if (localStorage.getItem("backgroundImagedark") === "1") {
 window.onscroll = function () {
   if (window.scrollY >= 10) {
     if (aa === 1) {
-      header.style.backgroundColor = "black";
+      header.style.backgroundImage =
+        "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";
     } else {
-      header.style.backgroundColor = "white";
+      header.style.backgroundColor = "#f5f1e888";
     }
   } else if (window.scrollY < 10) {
     header.style.backgroundColor = "";
+    header.style.backgroundImage = "";
   }
 };
-
 let cards = document.querySelectorAll(".img > div");
 
 for (let i = 0; i < cards.length; i++) {
@@ -89,3 +90,4 @@ function applyTheme() {
 }
 
 applyTheme();
+window.addEventListener("pageshow", hh);
