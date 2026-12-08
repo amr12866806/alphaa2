@@ -5,11 +5,7 @@ setTimeout(function () {
   page.style.display = "grid";
 }, 1000);
 let nav = document.getElementById("nav");
-const images = [
-  "Img/nev.jpg",
-  "Img/nav3.jpg",
-  "Img/nav2.jpg"
-];
+const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -209,12 +205,12 @@ function hh() {
     console.log("amr");
     body.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
-    main.style.color = "white";
-    dark.src = "Img/dark1";
-    behara1.style.backgroundImage = bck;
+    main.sttyle.backgroundImage = bck;
     footer.style.backgroundImage = bck;
     Cairo1.style.backgroundImage = bck;
-    vid1.style.backgroundImage = bck;
+    vid1.stylyle.color = "white";
+    dark.src = "Img/dark1";
+    behara1.se.backgroundImage = bck;
     alex1.style.backgroundImage = bck;
     header.style.backgroundImage =
       "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
@@ -267,21 +263,21 @@ function dark00() {
 }
 dark.onclick = dark00;
 
-window.addEventListener("pageshow", hh);
-
 window.addEventListener("pageshow", function () {
   if (localStorage.getItem("backgroundImagedark") === "1") {
     aa = 1;
   } else {
     aa = 0;
   }
-
-  updateFilterButtons();
 });
+
+window.addEventListener("pageshow", hh);
+
 window.onscroll = function () {
   if (window.scrollY >= 10) {
     if (aa === 1) {
-      header.style.backgroundImage = "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";;
+      header.style.backgroundImage =
+        "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";
     } else {
       header.style.backgroundColor = "#f5f1e888";
     }
@@ -404,7 +400,7 @@ function filter(rg) {
 
 all.onclick = function () {
   elasas = "all";
-  search1(); //دي بترج الفيد محدش يضيف
+  search1(); //دي بترج الفيد
   updateFilterButtons();
 };
 
@@ -444,4 +440,3 @@ for (let i = 0; i < hearts.length; i++) {
     }
   };
 }
-

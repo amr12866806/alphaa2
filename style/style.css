@@ -266,6 +266,7 @@ header {
   opacity: 1;
   user-select: none;
   box-shadow: 0 0 10px #3b2a1a;
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
 }
 
@@ -612,9 +613,8 @@ footer span {
     /* width: 82%; */
     height: 42px;
   }
-  #search{
+  #search {
     width: 50%;
-
   }
   .b1,
   .b2 {
