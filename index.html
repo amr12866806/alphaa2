@@ -46,11 +46,12 @@
       <nav id="nav">
         <span class="pp">اكتشف اشهر كنوز مصر</span>
         <div>
-          <input type="search" placeholder="بحث" id="search"/>
+          <input type="search" placeholder="بحث" id="search" />
           <div class="nav10">
-            <span class="b2" id="all">اكتشف الكـــل</span>
-            <span class="b1" id="by">الوجه بحــري</span>
-            <span class="b1" id="sd">الوجه القبـلي</span>
+            <audio id="open0" src="Img/open.mp3"></audio>
+            <span class="b2 btn" id="all">اكتشف الكـــل</span>
+            <span class="b1 btn" id="by">الوجه بحــري</span>
+            <span class="b1 btn" id="sd">الوجه القبـلي</span>
           </div>
         </div>
         <span class="cc" id="cc">حجز رحلة</span>
@@ -353,6 +354,17 @@
         >
       </footer>
     </div>
+    <script>
+      const sound = document.getElementById("open0");
+
+      function playOpenSound() {
+        sound.currentTime = 0;
+        sound.play();
+      }
+      document.querySelectorAll(".btn").forEach((el) => {
+        el.addEventListener("click", playOpenSound);
+      });
+    </script>
     <script src="Script/Script.js"></script>
   </body>
 </html>
