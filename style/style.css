@@ -241,7 +241,7 @@ aside img {
   cursor: pointer;
   box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
   height: 50px;
-  width: 100%;
+  width: 76%;
   max-width: 480px;
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
@@ -337,7 +337,7 @@ nav {
   margin-bottom: 10px;
 }
 nav div {
-  width: 100%;
+  width: 76%;
   max-width: 480px;
 }
 .nav10 {
@@ -619,7 +619,7 @@ footer span {
   .b1,
   .b2 {
     height: 42px;
-    padding: 0 14px;
+    /* padding: 0 14px; */
     font-size: 12px;
     width: 50%;
   }
