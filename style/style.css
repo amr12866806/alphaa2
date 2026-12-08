@@ -609,17 +609,22 @@ footer span {
     margin-bottom: 10px;
   }
   nav input {
-    width: 82%;
+    /* width: 82%; */
     height: 42px;
+  }
+  #search{
+    width: 50%;
+
   }
   .b1,
   .b2 {
-    height: 34px;
+    height: 42px;
     padding: 0 14px;
     font-size: 12px;
+    width: 50%;
   }
   .cc {
-    height: 44px;
+    height: 42px;
     font-size: 16px;
   }
 }
