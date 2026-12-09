@@ -286,6 +286,9 @@ aside img {
   gap: 10px;
   font-size: 14px;
   overflow: auto;
+  background-image: url(/Img/backchat.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 #ans {
   background-color: #c49a58;
