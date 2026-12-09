@@ -293,12 +293,12 @@ window.onscroll = function () {
   }
 };
 
-const search = document.getElementById("search");
-const k = document.querySelectorAll(".img > div");
-const vid = document.getElementById("vid");
-const section = document.querySelector(".img");
+let search = document.getElementById("search");
+let k = document.querySelectorAll(".img > div");
+let vid = document.getElementById("vid");
+let section = document.querySelector(".img");
 
-const no = document.createElement("p");
+let no = document.createElement("p");
 no.textContent = "لا توجد محافظات مطابقة لبحثك.";
 no.style.display = "none";
 section.appendChild(no);
@@ -458,18 +458,22 @@ let chatmain = document.getElementById("chatmain");
 let input1 = document.getElementById("input1");
 let input2 = document.getElementById("input2");
 
-const questions = [
+let questions = [
   "الاهرامات", // 0
   "الاقصر", // 1
   "اسوان", // 2
   "المتحف المصري", // 3
+  "السلاموني", //4
+  "شايف", //5
 ];
 
-const answers = [
+let answers = [
   "أهرامات الجيزة من عجائب الدنيا السبع.", // 0
   "الأقصر فيها ثلث آثار العالم زي معبد الكرنك.", // 1
   "أسوان بتتميز بمعبد أبو سمبل وجزيرة فيلة.", // 2
   "المتحف المصري الكبير فيه كنوز توت عنخ آمون.", // 3
+  "ايه يملك ",
+  "رايق يحبيبي والله", //5
 ];
 
 function qus1() {
@@ -479,6 +483,11 @@ function qus1() {
   let qusDiv = document.createElement("div");
   qusDiv.id = "qus";
   qusDiv.textContent = text;
+  if (aa === 1) {
+    qusDiv.style.backgroundImage = bck;
+  } else {
+    qusDiv.style.backgroundImage = wit;
+  }
   chatmain.appendChild(qusDiv);
 
   let word = text.split(" ");
@@ -491,7 +500,6 @@ function qus1() {
       break;
     }
   }
-
   let ansDiv = document.createElement("div");
   ansDiv.id = "ans";
   ansDiv.textContent = reply;
@@ -499,7 +507,6 @@ function qus1() {
   input1.value = "";
   chatmain.scrollTop = chatmain.scrollHeight;
 }
-
 input2.addEventListener("click", qus1);
 input1.addEventListener("keydown", function (e) {
   if (e.key === "Enter") {
