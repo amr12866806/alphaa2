@@ -16,11 +16,11 @@
 }
 .page {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(12, 1fr);
   grid-template-areas:
-    " header header header header header header"
-    "nav nav nav nav nav nav"
-    "section section section section section section";
+    " header header header header header header header header header header header header"
+    "nav nav nav nav nav nav nav nav nav nav nav nav"
+    "section section section section section section section section section section section section";
   grid-template-rows: auto;
   width: 100%;
 }
@@ -34,11 +34,9 @@ header {
   justify-content: space-between;
   align-items: center;
   font-size: clamp(18px, 2.5vw, 30px);
-  font-size: 20px;
   gap: 12px;
   flex-wrap: wrap;
   padding: 10px 20px;
-  /* position: fixed; */
   width: 100%;
   z-index: 1000;
   opacity: 1;
@@ -61,7 +59,6 @@ nav {
   grid-area: nav;
   background-color: var(--minColor);
   background-image: linear-gradient(to right, var(--minColor), #00000054);
-  height: auto;
   height: 440px;
   padding: 40px 16px;
   border-style: solid;
@@ -78,29 +75,43 @@ nav {
   text-shadow: 0 0 10px black;
   flex-direction: column;
   caret-color: transparent;
-  /* left: 6%; */
 }
 
 section {
+  grid-area: section;
   padding: 10px;
   display: flex;
   justify-content: center;
   text-align: center;
+  height: auto;
 }
 .kk {
-  display: flex;
-  /* grid-template-columns: repeat(4, 2fr); */
-  justify-content: center;
-  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas: "a b c d";
   width: 100%;
   max-width: 1200px;
   gap: 20px;
-  border-color: var(--minColor);
 }
-
+#a {
+  grid-area: a;
+}
+#b {
+  grid-area: b;
+}
+#c {
+  grid-area: c;
+}
+#d {
+  grid-area: d;
+}
 section img {
-  width: 350px;
+  width: 100%;
+  height: auto;
   border-radius: 10px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
 }
 .profile {
   border-style: solid;
@@ -110,7 +121,6 @@ section img {
   display: flex;
   padding: 10px;
   padding-top: 0px;
-  justify-content: center;
   align-items: center;
   flex-direction: column;
   color: var(--minColor);
@@ -120,13 +130,19 @@ section img {
 #name {
   font-size: 30px;
 }
+
 @media (max-width: 1000px) {
   .kk {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "a b" " c d";
   }
+}
+@media (max-width: 768px) {
   nav {
     font-size: 15px;
+  }
+  .kk {
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-areas: "a" " b" " c " "d";
   }
 }
