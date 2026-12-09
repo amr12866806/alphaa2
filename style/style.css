@@ -72,17 +72,8 @@ div a {
 }
 #Qr {
   display: none;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  background-color: #f5f1e8;
-  border-radius: 50px;
 }
-
 #Qr img {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   width: 260px;
   border-radius: 50px;
 }
@@ -157,8 +148,7 @@ aside div {
   justify-content: space-between;
   align-items: center;
   flex-direction: column;
-  background-color: #ece6d897;
-  box-shadow: 0 0 10px #f5f1e8;
+  box-shadow: 0 0 10px #f3c65f;
   border-radius: 10px;
   margin: 10px;
   color: var(--minColor);
@@ -246,6 +236,88 @@ aside img {
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
+#btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background: #c49a45;
+  font-size: 25px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 15px #0005;
+}
+
+#chat {
+  display: none;
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  width: 300px;
+  height: 400px;
+  border: none;
+  background: #f5f1e8;
+  font-size: 20px;
+  border-radius: 20px;
+  z-index: 10000;
+  border: #c49a58 2px solid;
+}
+#headChat {
+  background: #c49a45;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  width: 100%;
+}
+#headChat img {
+  width: 60px;
+}
+#chatmain {
+  display: flex;
+  flex-direction: column;
+  height: 240px;
+  padding: 15px;
+  gap: 10px;
+  font-size: 14px;
+  overflow: auto;
+}
+#ans {
+  background-color: #c49a58;
+  padding: 10px;
+  border-radius: 20px;
+}
+#qus {
+  background-color: white;
+  padding: 10px;
+  border-radius: 20px;
+  width: fit-content;
+}
+#chatinput {
+  display: flex;
+  padding: 15px;
+  gap: 10px;
+}
+#input1 {
+  width: 220px;
+  height: 40px;
+  border: black 1.5px solid;
+  border-radius: 20px;
+  font-size: 20px;
+  padding: 10px;
+}
+#input2 {
+  width: 40px;
+  height: 40px;
+  background-color: #c49a45;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+}
 header {
   grid-area: header;
   color: var(--fontColor);
@@ -317,11 +389,6 @@ nav {
   caret-color: transparent;
   user-select: none;
   border-radius: 0 0 40px 40px;
-}
-
-.pp {
-  margin: 0 0 5px 0;
-  width: 50%;
 }
 
 #search {
