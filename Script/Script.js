@@ -235,7 +235,7 @@ function hh() {
     c.style.backgroundImage = wit;
     behara1.style.backgroundImage = wit;
     headChat.style.backgroundImage = wit;
-    logo2.src = "";
+    logo2.src = "Img/Logob";
     Cairo1.style.backgroundImage = wit;
     li.style.backgroundImage = wit;
     vid1.style.backgroundImage = wit;
