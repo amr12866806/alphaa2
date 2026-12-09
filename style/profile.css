@@ -86,31 +86,21 @@ section {
   height: auto;
 }
 .kk {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-areas: "a b c d";
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
   width: 100%;
-  max-width: 1200px;
+  max-width: 100%;
   gap: 20px;
 }
-#a {
-  grid-area: a;
-}
-#b {
-  grid-area: b;
-}
-#c {
-  grid-area: c;
-}
-#d {
-  grid-area: d;
-}
+
 section img {
   width: 100%;
+  max-width: 500px;
   height: auto;
   border-radius: 10px;
-  aspect-ratio: 3 / 4;
   object-fit: cover;
+  aspect-ratio: 3 / 4;
   object-position: center top;
 }
 .profile {
