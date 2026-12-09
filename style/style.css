@@ -264,6 +264,7 @@ aside img {
   border-radius: 20px;
   z-index: 10000;
   border: #c49a58 2px solid;
+  overflow: hidden;
 }
 #headChat {
   background: #c49a45;
@@ -271,7 +272,7 @@ aside img {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-radius: 20px;
+  /* border-radius: 20px; */
   width: 100%;
 }
 #headChat img {
