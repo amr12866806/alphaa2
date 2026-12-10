@@ -28,6 +28,7 @@ cc.onclick = function () {
     behara1.style.display = "none";
     Cairo1.style.display = "none";
     alex1.style.display = "none";
+    sinai1.style.display = "none";
   } else {
     vid1.style.display = "";
     a = 0;

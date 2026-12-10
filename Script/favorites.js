@@ -90,4 +90,4 @@ function applyTheme() {
 }
 
 applyTheme();
-window.addEventListener("pageshow", hh);
+window.addEventListener("pageshow", applyTheme);
