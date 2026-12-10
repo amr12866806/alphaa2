@@ -463,12 +463,12 @@ let questions = [
   "الاقصر", // 1
   "اسوان", // 2
   "المتحف المصري", // 3
-  "السلاموني", //4
-  "شايف", //5
-  "نور", //6
-  "اسماء", //7
-  "محمود", //8
-  "معاذ",//9
+  "السلاموني", // 4
+  "شايف", // 5
+  "نور", // 6
+  "اسماء", // 7
+  "محمود", // 8
+  "معاذ", // 9
 ];
 
 let answers = [
@@ -477,11 +477,11 @@ let answers = [
   "أسوان بتتميز بمعبد أبو سمبل وجزيرة فيلة.", // 2
   "المتحف المصري الكبير فيه كنوز توت عنخ آمون.", // 3
   "ايه يملك ",
-  "رايق يحبيبي والله", //5
-  "الجوهره و الملكه 😂", //6
-  "العقله الراسيه اللي مش فارق معاه اسمها فوق واللا تحت😂", //7
-  "نور وانت رقم واحد يعم❤️(نور معاك عشان منعلش مشاكل😂)", //8
-  "روح جلب عمرو الرايق يحبيبي والله❤️❤️😂",//9
+  "رايق يحبيبي والله", // 5
+  "الجوهره و الملكه 😂", // 6
+  "العقله الراسيه اللي مش فارق معاه اسمها فوق واللا تحت😂", // 7
+  "نور وانت رقم واحد يعم❤️(نور معاك عشان منعلش مشاكل😂)", // 8
+  "روح جلب عمرو الرايق يحبيبي والله❤️❤️😂", // 9
 ];
 
 function qus1() {
@@ -491,23 +491,32 @@ function qus1() {
   let qusDiv = document.createElement("div");
   qusDiv.id = "qus";
   qusDiv.textContent = text;
+
   if (aa === 1) {
     qusDiv.style.backgroundImage = bck;
   } else {
     qusDiv.style.backgroundImage = wit;
   }
+
   chatmain.appendChild(qusDiv);
 
-  let word = text.split(" ");
+  let Text = normalizeArabic(text);
+
   let reply = "مش عندي معلومة عن الكلمة دي.";
 
-  for (let i = 0; i < word.length; i++) {
-    let o = questions.indexOf(word[i]);
-    if (o !== -1) {
-      reply = answers[o];
+  for (let i = 0; i < questions.length; i++) {
+    let q = normalizeArabic(questions[i]);
+
+    if (Text.includes(q)) {
+      reply = answers[i];
+      break;
+    }
+        if (q.includes(Text)&& Text.length>=4) {
+      reply = answers[i];
       break;
     }
   }
+
   let ansDiv = document.createElement("div");
   ansDiv.id = "ans";
   ansDiv.textContent = reply;
@@ -515,9 +524,11 @@ function qus1() {
   input1.value = "";
   chatmain.scrollTop = chatmain.scrollHeight;
 }
+
 input2.addEventListener("click", qus1);
 input1.addEventListener("keydown", function (e) {
   if (e.key === "Enter") {
+    e.preventDefault();
     qus1();
   }
 });
