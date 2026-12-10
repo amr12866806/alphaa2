@@ -216,10 +216,8 @@ aside img {
 }
 
 .cc {
-  /* grid-area: cc; */
   color: #3b2a1a;
   font-size: clamp(12px, 2vw, 25px);
-  /* background-color: #D4AF37 ; */
   background-image: linear-gradient(to left, #f5f1e8, #f5f1e8, #f3c65f);
   border-radius: 20px;
   padding: 8px;

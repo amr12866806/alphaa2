@@ -112,9 +112,11 @@ logo.onclick = function () {
 let behara = document.getElementById("behara"); //زر الفتح
 let Cairo = document.getElementById("Cairo");
 let alex = document.getElementById("alex");
+let sinai = document.getElementById("sinai");
 let behara1 = document.getElementById("behara1"); //الكرت نفسة
 let Cairo1 = document.getElementById("cairo1");
 let alex1 = document.getElementById("alex1");
+let sinai1 = document.getElementById("sinai1");
 
 behara.onclick = function () {
   vid1.style.display = "";
@@ -129,6 +131,7 @@ behara.onclick = function () {
   behara1.style.display = "flex";
   Cairo1.style.display = "none";
   alex1.style.display = "none";
+  sinai1.style.display = "none";
 };
 Cairo.onclick = function () {
   vid1.style.display = "";
@@ -143,6 +146,7 @@ Cairo.onclick = function () {
   behara1.style.display = "none";
   Cairo1.style.display = "flex";
   alex1.style.display = "none";
+  sinai1.style.display = "none";
 };
 alex.onclick = function () {
   vid1.style.display = "";
@@ -157,6 +161,22 @@ alex.onclick = function () {
   behara1.style.display = "none";
   Cairo1.style.display = "none";
   alex1.style.display = "flex";
+  sinai1.style.display = "none";
+};
+sinai.onclick = function () {
+  vid1.style.display = "";
+  cc.style.backgroundColor = "";
+  cc.textContent = "السابق";
+  if (aa === 1) {
+    cc.style.backgroundImage = bck;
+  } else {
+    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
+  }
+  a = 0;
+  behara1.style.display = "none";
+  Cairo1.style.display = "none";
+  alex1.style.display = "none";
+  sinai1.style.display = "flex";
 };
 
 let dark = document.getElementById("dark");
@@ -183,6 +203,7 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   dark.src = "Img/dark1";
   behara1.style.backgroundImage = bck;
   Cairo1.style.backgroundImage = bck;
+  sinai1.style.backgroundImage = bck;
   if (qus) {
     qus.style.backgroundImage = bck;
   }
@@ -209,6 +230,7 @@ function hh() {
     behara1.style.backgroundImage = bck;
     Cairo1.style.backgroundImage = bck;
     vid1.style.backgroundImage = bck;
+    sinai1.style.backgroundImage = bck;
     headChat.style.backgroundImage = bck;
     logo2.src = "Img/logo.png";
     if (qus) {
@@ -237,6 +259,7 @@ function hh() {
     headChat.style.backgroundImage = wit;
     logo2.src = "Img/Logob";
     Cairo1.style.backgroundImage = wit;
+    sinai1.style.backgroundImage = wit;
     li.style.backgroundImage = wit;
     vid1.style.backgroundImage = wit;
     alex1.style.backgroundImage = wit;
@@ -469,6 +492,7 @@ let questions = [
   "اسماء", // 7
   "محمود", // 8
   "معاذ", // 9
+  "اكبرلي", //10
 ];
 
 let answers = [
@@ -482,6 +506,7 @@ let answers = [
   "العقله الراسيه اللي مش فارق معاه اسمها فوق واللا تحت😂", // 7
   "نور وانت رقم واحد يعم❤️(نور معاك عشان منعلش مشاكل😂)", // 8
   "روح جلب عمرو الرايق يحبيبي والله❤️❤️😂", // 9
+  "من عيني اتفضل😂😂", //10
 ];
 
 function qus1() {
@@ -511,7 +536,7 @@ function qus1() {
       reply = answers[i];
       break;
     }
-        if (q.includes(Text)&& Text.length>=4) {
+    if (q.includes(Text) && Text.length >= 4) {
       reply = answers[i];
       break;
     }
