@@ -26,7 +26,7 @@ setInterval(function () {
 
 let aa = 0;
 
-if (localStorage.getItem("backgroundImagedark") === "1") {
+if (localStorage.getItem("backgrounddark") === "1") {
   aa = 1;
 }
 
@@ -70,7 +70,7 @@ let cardTexts = document.querySelectorAll(".img h2, .img span, .img a");
 let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
 
 function applyTheme() {
-  if (localStorage.getItem("backgroundImagedark") === "1") {
+  if (localStorage.getItem("backgrounddark") === "1") {
     body.style.backgroundImage = bck;
     header.style.backgroundImage = bck;
     footer.style.backgroundImage = bck;
