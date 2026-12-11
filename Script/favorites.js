@@ -7,11 +7,7 @@ setTimeout(function () {
 }, 2000);
 //تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
-const images = [
-  "Img/nev.jpg",
-  "Img/nav3.jpg",
-  "Img/nav2.jpg"
-];
+const images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -19,7 +15,7 @@ setInterval(function () {
     ci = 0;
   }
   nav.style.backgroundImage =
-    'linear-gradient(to right, rgba(216, 180, 72, 0.171), #0000009a), url("' +
+    'linear-gradient(to right, rgba(194, 155, 97, 0.18), #12110fa6), url("' +
     images[ci] +
     '")';
 }, 2000);
@@ -30,19 +26,6 @@ if (localStorage.getItem("backgrounddark") === "1") {
   aa = 1;
 }
 
-window.onscroll = function () {
-  if (window.scrollY >= 10) {
-    if (aa === 1) {
-      header.style.backgroundImage =
-        "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";
-    } else {
-      header.style.backgroundColor = "#f5f1e888";
-    }
-  } else if (window.scrollY < 10) {
-    header.style.backgroundColor = "";
-    header.style.backgroundImage = "";
-  }
-};
 let cards = document.querySelectorAll(".img > div");
 
 for (let i = 0; i < cards.length; i++) {
@@ -66,19 +49,33 @@ let body = document.getElementById("body");
 let header = document.getElementById("header");
 let footer = document.getElementById("footer");
 let c = document.getElementById("c");
-let cardTexts = document.querySelectorAll(".img h2, .img span, .img a");
-let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
+let Texts = document.querySelectorAll("h2,span,a,div");
+let btn = document.querySelectorAll(".img a");
+let h2 = document.querySelectorAll(".img h2");
+let kk = document.getElementById("kk");
+
+let bck = "linear-gradient(to right, #12110f, #1c1813)";
 
 function applyTheme() {
   if (localStorage.getItem("backgrounddark") === "1") {
+    aa = 1;
     body.style.backgroundImage = bck;
     header.style.backgroundImage = bck;
     footer.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
-    for (let i = 0; i < cardTexts.length; i++) {
-      cardTexts[i].style.color = "#f5f1e8";
+    kk.src = "Img/heartf.png";
+    for (let i = 0; i < Texts.length; i++) {
+      Texts[i].style.color = "#b8b0a4";
+    }
+    for (let i = 0; i < btn.length; i++) {
+      btn[i].style.backgroundColor = "#c29b61";
+      btn[i].style.color = "#12110f";
+    }
+    for (let i = 0; i < h2.length; i++) {
+      h2[i].style.color = "#f5f0e6";
     }
   } else {
+    aa = 0;
     body.style.backgroundImage = "";
     header.style.backgroundImage = "";
     footer.style.backgroundImage = "";

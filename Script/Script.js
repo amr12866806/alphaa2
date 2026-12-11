@@ -6,7 +6,7 @@ setTimeout(function () {
 }, 1000);
 
 let nav = document.getElementById("nav");
-let images = ["Img/nev.jpg", "Img/nav3.jpg", "Img/nav2.jpg"];
+let images = ["Img/nev.jpg", "Img/nav3.jpg"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -15,16 +15,43 @@ setInterval(function () {
   }
   nav.style.backgroundImage = `linear-gradient(to right, rgba(0, 0, 0, 0.39), #00000082), url("${images[ci]}")`;
 }, 2000);
+
+let map = document.getElementById("map");
 let cc = document.getElementById("cc");
+let ccSpan = document.querySelector("#cc span");
+let vid1 = document.getElementById("vid1");
 let a = 0;
+let aa = 0;
+let bck = "linear-gradient(to right, #12110f, #12110f)";
+let wit = "";
+
+function resetTripButtonOnSelect() {
+  vid1.style.display = "";
+  cc.style.backgroundColor = "";
+  cc.style.backgroundImage = "";
+  a = 0;
+
+  if (aa === 1) {
+    cc.style.backgroundColor = "#c29b61";
+    cc.style.color = "#12110f";
+    if (ccSpan) ccSpan.style.color = "#12110f";
+    if (map) map.src = "Img/map.webp";
+  } else {
+    cc.style.color = "";
+    if (ccSpan) ccSpan.style.color = "";
+    if (map) map.src = "Img/map.webp";
+  }
+}
+
 cc.onclick = function () {
   a++;
   if (a === 1) {
     vid1.style.display = "flex";
     vid1.style.justifyContent = "center";
-    cc.style.backgroundColor = "rgb(216, 179, 72)";
-    cc.style.backgroundImage = "none";
-    cc.textContent = "حجز رحله";
+    cc.style.backgroundColor = "#12110f";
+    cc.style.color = "white";
+    if (ccSpan) ccSpan.style.color = "white";
+    if (map) map.src = "Img/map1.webp";
     behara1.style.display = "none";
     Cairo1.style.display = "none";
     alex1.style.display = "none";
@@ -33,12 +60,16 @@ cc.onclick = function () {
     vid1.style.display = "";
     a = 0;
     if (aa === 1) {
-      cc.style.backgroundImage = bck;
-      cc.style.color = "white";
+      cc.style.backgroundColor = "#c29b61";
+      cc.style.color = "#12110f";
+      if (ccSpan) ccSpan.style.color = "#12110f";
+      if (map) map.src = "Img/map.webp";
     } else {
       cc.style.backgroundImage = "";
-      cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
-      cc.style.color = " #3b2a1a";
+      cc.style.backgroundColor = "";
+      cc.style.color = "";
+      if (ccSpan) ccSpan.style.color = "";
+      if (map) map.src = "Img/map.webp";
     }
   }
 };
@@ -54,6 +85,7 @@ let al = document.getElementById("al");
 let ak = document.getElementById("ak");
 let logo1 = document.getElementById("logo1");
 let a2 = 0;
+
 ll.onclick = function () {
   a2++;
   if (a2 === 1) {
@@ -73,7 +105,6 @@ overlay.onclick = function () {
   logo1.style.display = "";
   ak.style.display = "";
   al.style.display = "";
-  chat.style.display = "";
 };
 
 logo1.onclick = function () {
@@ -110,70 +141,41 @@ logo.onclick = function () {
   });
 };
 
-let behara = document.getElementById("behara"); //زر الفتح
+let behara = document.getElementById("behara"); // زر الفتح
 let Cairo = document.getElementById("Cairo");
 let alex = document.getElementById("alex");
 let sinai = document.getElementById("sinai");
-let behara1 = document.getElementById("behara1"); //الكرت نفسة
+let behara1 = document.getElementById("behara1"); // الكرت نفسه
 let Cairo1 = document.getElementById("cairo1");
 let alex1 = document.getElementById("alex1");
 let sinai1 = document.getElementById("sinai1");
 
 behara.onclick = function () {
-  vid1.style.display = "";
-  cc.style.backgroundColor = "";
-  cc.textContent = "السابق";
-  if (aa === 1) {
-    cc.style.backgroundImage = bck;
-  } else {
-    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
-  }
-  a = 0;
+  resetTripButtonOnSelect();
   behara1.style.display = "flex";
   Cairo1.style.display = "none";
   alex1.style.display = "none";
   sinai1.style.display = "none";
 };
+
 Cairo.onclick = function () {
-  vid1.style.display = "";
-  cc.style.backgroundColor = "";
-  cc.textContent = "السابق";
-  if (aa === 1) {
-    cc.style.backgroundImage = bck;
-  } else {
-    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
-  }
-  a = 0;
+  resetTripButtonOnSelect();
   behara1.style.display = "none";
   Cairo1.style.display = "flex";
   alex1.style.display = "none";
   sinai1.style.display = "none";
 };
+
 alex.onclick = function () {
-  vid1.style.display = "";
-  cc.style.backgroundColor = "";
-  cc.textContent = "السابق";
-  if (aa === 1) {
-    cc.style.backgroundImage = bck;
-  } else {
-    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
-  }
-  a = 0;
+  resetTripButtonOnSelect();
   behara1.style.display = "none";
   Cairo1.style.display = "none";
   alex1.style.display = "flex";
   sinai1.style.display = "none";
 };
+
 sinai.onclick = function () {
-  vid1.style.display = "";
-  cc.style.backgroundColor = "";
-  cc.textContent = "السابق";
-  if (aa === 1) {
-    cc.style.backgroundImage = bck;
-  } else {
-    cc.style.backgroundImage = "linear-gradient(to left, #ffffff, #f3c65f)";
-  }
-  a = 0;
+  resetTripButtonOnSelect();
   behara1.style.display = "none";
   Cairo1.style.display = "none";
   alex1.style.display = "none";
@@ -181,43 +183,61 @@ sinai.onclick = function () {
 };
 
 let dark = document.getElementById("dark");
-let vid1 = document.getElementById("vid1");
 let all = document.getElementById("all");
 let by = document.getElementById("by");
+let lli = document.getElementById("lli");
 let sd = document.getElementById("sd");
 let body = document.getElementById("body");
 let white = document.getElementById("white");
 let header = document.getElementById("header");
-let headChat = document.getElementById("headChat");
 let logo2 = document.getElementById("logo2");
+let kk = document.getElementById("kk");
 let qus = document.getElementById("qus");
 let Texts = document.querySelectorAll("h2,span,a,div");
 let c = document.getElementById("c");
-let aa = 0;
-let bck = "linear-gradient(to right, rgb(18, 39, 62), #000000)";
-let wit = "";
+let box = document.querySelectorAll("section .img div");
+let btn = document.querySelectorAll(".img a");
+let h2 = document.querySelectorAll(".img h2");
 
 if (window.localStorage.getItem("backgrounddark") === "1") {
   aa++;
   body.style.backgroundImage = bck;
   c.style.backgroundImage = bck;
   dark.src = "Img/dark1";
+  lli.src = "Img/dr1.webp";
+  logo2.src = "Img/logo.png";
   behara1.style.backgroundImage = bck;
   Cairo1.style.backgroundImage = bck;
   sinai1.style.backgroundImage = bck;
-  if (qus) {
-    qus.style.backgroundImage = bck;
-  }
   vid1.style.backgroundImage = bck;
-  headChat.style.backgroundImage = bck;
-  logo2.src = "Img/logo.png";
   alex1.style.backgroundImage = bck;
   li.style.backgroundImage = bck;
   header.style.backgroundImage =
     "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
-  cc.style.backgroundImage = bck;
+  for (let i = 0; i < box.length; i++) {
+    box[i].style.borderColor = "#8a8985";
+    box[i].style.boxShadow = "0 0 10px #8a8985";
+  }
   for (let i = 0; i < Texts.length; i++) {
-    Texts[i].style.color = "#f5f1e8";
+    Texts[i].style.color = "#b8b0a4";
+  }
+  for (let i = 0; i < h2.length; i++) {
+    h2[i].style.color = "#f5f0e6";
+  }
+  for (let i = 0; i < btn.length; i++) {
+    btn[i].style.backgroundColor = "#c29b61";
+    btn[i].style.color = "#12110f";
+  }
+  if (a === 1) {
+    cc.style.backgroundColor = "#12110f";
+    cc.style.color = "white";
+    if (ccSpan) ccSpan.style.color = "white";
+    if (map) map.src = "Img/map1.webp";
+  } else {
+    cc.style.backgroundColor = "#c29b61";
+    cc.style.color = "#12110f";
+    if (ccSpan) ccSpan.style.color = "#12110f";
+    if (map) map.src = "Img/map.webp";
   }
 }
 
@@ -228,60 +248,77 @@ function hh() {
     body.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
     dark.src = "Img/dark1";
+    logo2.src = "Img/logo.png";
     behara1.style.backgroundImage = bck;
     Cairo1.style.backgroundImage = bck;
     vid1.style.backgroundImage = bck;
     sinai1.style.backgroundImage = bck;
-    headChat.style.backgroundImage = bck;
-    logo2.src = "Img/logo.png";
-    if (qus) {
-      qus.style.backgroundImage = bck;
-    }
     alex1.style.backgroundImage = bck;
+    lli.src = "Img/dr1.webp";
     li.style.backgroundImage = bck;
-    header.style.backgroundImage =
-      "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
+    kk.src = "Img/logo.png";
+    header.style.backgroundImage = bck;
     for (let i = 0; i < Texts.length; i++) {
-      Texts[i].style.color = "#f5f1e8";
+      Texts[i].style.color = "#b8b0a4";
     }
     if (a === 1) {
-      cc.style.backgroundColor = "rgb(216, 179, 72)";
-      cc.style.color = "rgb(18, 39, 62)";
+      cc.style.backgroundColor = "#12110f";
+      cc.style.color = "white";
+      if (ccSpan) ccSpan.style.color = "white";
+      if (map) map.src = "Img/map1.webp";
     } else {
-      cc.style.backgroundColor = "";
-      cc.style.backgroundImage = bck;
+      cc.style.backgroundColor = "#c29b61";
+      cc.style.color = "#12110f";
+      if (ccSpan) ccSpan.style.color = "#12110f";
+      if (map) map.src = "Img/map.webp";
+    }
+    for (let i = 0; i < btn.length; i++) {
+      btn[i].style.backgroundColor = "#c29b61";
+      btn[i].style.color = "#12110f";
+    }
+    for (let i = 0; i < h2.length; i++) {
+      h2[i].style.color = "#f5f0e6";
     }
   } else {
     console.log("amr1");
     dark.src = "Img/dark";
+    logo2.src = "Img/Logob";
     body.style.backgroundImage = wit;
     c.style.backgroundImage = wit;
     behara1.style.backgroundImage = wit;
-    headChat.style.backgroundImage = wit;
-    logo2.src = "Img/Logob";
     Cairo1.style.backgroundImage = wit;
     sinai1.style.backgroundImage = wit;
     li.style.backgroundImage = wit;
     vid1.style.backgroundImage = wit;
     alex1.style.backgroundImage = wit;
-    if (qus) {
-      qus.style.backgroundImage = wit;
-    }
     header.style.backgroundImage = wit;
+    lli.src = "Img/dr.png";
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "";
     }
-    cc.style.color = "";
+    for (let i = 0; i < btn.length; i++) {
+      btn[i].style.backgroundColor = "#c29b61";
+      btn[i].style.color = "";
+    }
+    for (let i = 0; i < h2.length; i++) {
+      h2[i].style.color = "";
+    }
     if (a === 1) {
-      cc.style.backgroundColor = "rgb(216, 179, 72)";
-      cc.style.backgroundImage = "none";
+      cc.style.backgroundColor = "#12110f";
+      cc.style.color = "white";
+      if (ccSpan) ccSpan.style.color = "white";
+      if (map) map.src = "Img/map1.webp";
     } else {
-      cc.style.backgroundImage = "";
+      cc.style.backgroundColor = "";
+      cc.style.color = "";
+      if (ccSpan) ccSpan.style.color = "";
+      if (map) map.src = "Img/map.webp";
     }
     aa = 0;
   }
   updateFilterButtons();
 }
+
 function dark00() {
   if (aa === 0) {
     localStorage.setItem("backgrounddark", "1");
@@ -290,6 +327,7 @@ function dark00() {
   }
   hh();
 }
+
 dark.onclick = dark00;
 
 window.addEventListener("pageshow", hh);
@@ -300,22 +338,8 @@ window.addEventListener("pageshow", function () {
   } else {
     aa = 0;
   }
-
   updateFilterButtons();
 });
-window.onscroll = function () {
-  if (window.scrollY >= 10) {
-    if (aa === 1) {
-      header.style.backgroundImage =
-        "linear-gradient(to right, rgba(18, 39, 62, 0.69), #00000083)";
-    } else {
-      header.style.backgroundColor = "#f5f1e888";
-    }
-  } else if (window.scrollY < 10) {
-    header.style.backgroundColor = "";
-    header.style.backgroundImage = "";
-  }
-};
 
 let search = document.getElementById("search");
 let k = document.querySelectorAll(".img > div");
@@ -328,7 +352,7 @@ no.style.display = "none";
 section.appendChild(no);
 
 function normalizeArabic(h) {
-  //مشكلة اسوان
+  // مشكلة اسوان
   let k;
   k = h.replace(/[أإآ]/g, "ا");
   k = k.replace(/ى/g, "ي");
@@ -351,26 +375,25 @@ function updateFilterButtons() {
   sd.style.color = " #3b2a1a";
 
   if (aa === 1) {
-    all.style.backgroundImage = bck;
-    by.style.backgroundImage = bck;
-    sd.style.backgroundImage = bck;
-
-    all.style.color = "white";
-    by.style.color = "white";
-    sd.style.color = "white";
+    all.style.backgroundColor = " #c29b61";
+    by.style.backgroundColor = "#c29b61";
+    sd.style.backgroundColor = "#c29b61";
+    all.style.color = "#12110f";
+    by.style.color = "#12110f";
+    sd.style.color = "#12110f";
   }
   if (elasas === "all") {
     all.style.backgroundImage = "none";
-    all.style.backgroundColor = "rgb(216, 179, 72)";
-    all.style.color = "rgb(18, 39, 62)";
+    all.style.backgroundColor = "#12110f";
+    all.style.color = "white";
   } else if (elasas === "ph") {
     by.style.backgroundImage = "none";
-    by.style.backgroundColor = "rgb(216, 179, 72)";
-    by.style.color = "rgb(18, 39, 62)";
+    by.style.backgroundColor = "#12110f";
+    by.style.color = "white";
   } else {
     sd.style.backgroundImage = "none";
-    sd.style.backgroundColor = "rgb(216, 179, 72)";
-    sd.style.color = "rgb(18, 39, 62)";
+    sd.style.backgroundColor = "#12110f";
+    sd.style.color = "white";
   }
 }
 
@@ -399,7 +422,7 @@ function search1() {
   }
 
   if (query !== "" && mch === 0) {
-    //الرسالة اللي انا محضرها
+    // الرسالة اللي انا محضرها
     no.style.display = "block";
   } else {
     no.style.display = "none";
@@ -430,7 +453,7 @@ function filter(rg) {
 
 all.onclick = function () {
   elasas = "all";
-  search1(); //دي بترج الفيد
+  search1(); // دي بترجع الفيد
   updateFilterButtons();
 };
 
@@ -470,91 +493,3 @@ for (let i = 0; i < hearts.length; i++) {
     }
   };
 }
-
-let btn = document.getElementById("btn");
-let chat = document.getElementById("chat");
-
-btn.onclick = function () {
-  chat.style.display = "block";
-  overlay.style.display = "block";
-};
-let chatmain = document.getElementById("chatmain");
-let input1 = document.getElementById("input1");
-let input2 = document.getElementById("input2");
-
-let questions = [
-  "الاهرامات", // 0
-  "الاقصر", // 1
-  "اسوان", // 2
-  "المتحف المصري", // 3
-  "السلاموني", // 4
-  "شايف", // 5
-  "نور", // 6
-  "اسماء", // 7
-  "محمود", // 8
-  "معاذ", // 9
-  "اكبرلي", //10
-];
-
-let answers = [
-  "أهرامات الجيزة من عجائب الدنيا السبع.", // 0
-  "الأقصر فيها ثلث آثار العالم زي معبد الكرنك.", // 1
-  "أسوان بتتميز بمعبد أبو سمبل وجزيرة فيلة.", // 2
-  "المتحف المصري الكبير فيه كنوز توت عنخ آمون.", // 3
-  "ايه يملك ",
-  "رايق يحبيبي والله", // 5
-  "الجوهره و الملكه 😂", // 6
-  "العقله الراسيه اللي مش فارق معاه اسمها فوق واللا تحت😂", // 7
-  "نور وانت رقم واحد يعم❤️(نور معاك عشان منعلش مشاكل😂)", // 8
-  "روح جلب عمرو الرايق يحبيبي والله❤️❤️😂", // 9
-  "من عيني اتفضل😂😂", //10
-];
-
-function qus1() {
-  let text = input1.value.trim();
-  if (!text) return;
-
-  let qusDiv = document.createElement("div");
-  qusDiv.id = "qus";
-  qusDiv.textContent = text;
-
-  if (aa === 1) {
-    qusDiv.style.backgroundImage = bck;
-  } else {
-    qusDiv.style.backgroundImage = wit;
-  }
-
-  chatmain.appendChild(qusDiv);
-
-  let Text = normalizeArabic(text);
-
-  let reply = "مش عندي معلومة عن الكلمة دي.";
-
-  for (let i = 0; i < questions.length; i++) {
-    let q = normalizeArabic(questions[i]);
-
-    if (Text.includes(q)) {
-      reply = answers[i];
-      break;
-    }
-    if (q.includes(Text) && Text.length >= 4) {
-      reply = answers[i];
-      break;
-    }
-  }
-
-  let ansDiv = document.createElement("div");
-  ansDiv.id = "ans";
-  ansDiv.textContent = reply;
-  chatmain.appendChild(ansDiv);
-  input1.value = "";
-  chatmain.scrollTop = chatmain.scrollHeight;
-}
-
-input2.addEventListener("click", qus1);
-input1.addEventListener("keydown", function (e) {
-  if (e.key === "Enter") {
-    e.preventDefault();
-    qus1();
-  }
-});
