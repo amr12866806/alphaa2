@@ -304,10 +304,13 @@ main {
   grid-area: main;
   display: flex;
   justify-content: center;
+  align-items: center;
   padding: 20px;
   width: 100%;
+  text-align: center;
   flex-wrap: wrap;
 }
+
 main div {
   width: 100%;
   max-width: 900px;
