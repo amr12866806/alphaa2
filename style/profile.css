@@ -5,14 +5,17 @@
   font-family: "Cairo", sans-serif;
 }
 :root {
-  --minColor: rgb(18, 39, 62);
-  --fontColor: rgb(216, 179, 72);
+  --ancient-beenl: #e8dec8;
+  --blue: #2a7b76;
+  --stone-grey: #9a9284;
+  --warm-lvory: #eae4d7;
+  --font: #3b2a1a;
 }
-
 #body {
   width: 100%;
   overflow-x: hidden;
-  background-color: rgb(245, 243, 239);
+  background-color: var(--warm-lvory);
+  color: var(--font);
 }
 .page {
   display: grid;
@@ -27,29 +30,24 @@
 
 header {
   grid-area: header;
-  background-image: linear-gradient(to right, var(--minColor), #00000054);
-  background-color: var(--minColor);
-  color: var(--fontColor);
+  background-color: var(--warm-lvory);
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   font-size: clamp(18px, 2.5vw, 30px);
   gap: 12px;
-  flex-wrap: wrap;
-  padding: 10px 20px;
+  padding: 10px;
   width: 100%;
-  z-index: 1000;
-  opacity: 1;
   user-select: none;
 }
 header div img {
-  width: 70px;
+  width: 60px;
   max-width: 100%;
   height: auto;
 }
-header a {
+a {
   text-decoration: none;
-  color: var(--fontColor);
+  color: var(--font);
 }
 header div {
   display: flex;
@@ -57,13 +55,13 @@ header div {
 }
 nav {
   grid-area: nav;
-  background-color: var(--minColor);
-  background-image: linear-gradient(to right, var(--minColor), #00000054);
+  background-color: var(--warm-lvory);
   height: 440px;
   padding: 40px 16px;
   border-style: solid;
   border-radius: 150px;
   border-width: 40px;
+  border-color: white;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -71,10 +69,7 @@ nav {
   align-items: center;
   font-size: clamp(24px, 3vw, 30px);
   text-align: center;
-  color: white;
-  text-shadow: 0 0 10px black;
   flex-direction: column;
-  caret-color: transparent;
 }
 
 section {
@@ -92,11 +87,10 @@ section {
   width: 100%;
   gap: 20px;
 }
-
 section img {
   width: 100%;
   max-width: 350px;
-  border-radius: 10px;
+  border-radius: 20px;
   margin-top: 12px;
   object-fit: cover;
   aspect-ratio: 3 / 4;
@@ -104,33 +98,21 @@ section img {
 }
 .profile {
   width: min(600px, 100%);
-  border: 2px solid var(--fontColor);
+  border: 2px solid var(--ancient-beenl);
   border-radius: 10px;
   padding: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  color: var(--minColor);
-  font-size: 20px;
-  box-shadow: 0 0 10px var(--fontColor);
+  font-size: 16px;
+  box-shadow: 0 0 10px var(--ancient-beenl);
 }
 #name {
   font-size: 30px;
 }
-
-@media (max-width: 1000px) {
-  .kk {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-areas: "a b" " c d";
-  }
-}
 @media (max-width: 768px) {
   nav {
     font-size: 15px;
-  }
-  .kk {
-    grid-template-columns: repeat(1, 1fr);
-    grid-template-areas: "a" " b" " c " "d";
   }
 }
