@@ -71,6 +71,7 @@ nav {
   justify-content: center;
   align-items: center;
   color: var(--warm-lvory);
+  text-align: center;
 }
 /* --------------------------- */
 section {
