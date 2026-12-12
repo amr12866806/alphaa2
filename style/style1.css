@@ -63,6 +63,7 @@ a {
   max-width: 100%;
   justify-content: center;
   align-items: center;
+  text-align: center;
   flex-wrap: wrap;
   flex-direction: column;
   height: 600px;
