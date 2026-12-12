@@ -6,7 +6,6 @@ let asmaa2 = document.getElementById("asmaa2");
 let footer = document.getElementById("footer");
 let Texts = document.querySelectorAll("h2,span,a,div");
 let c = document.getElementById("c");
-// let logo2 = document.getElementById("logo2");
 let box = document.querySelectorAll("section .img div");
 let btn = document.querySelectorAll(".img a");
 let btn1 = document.querySelectorAll(".rahla div span ,.rahla div a");
