@@ -159,6 +159,7 @@ nav {
   color: var(--warm-lvory);
   user-select: none;
   border-radius: 0 0 50px 50px;
+  box-shadow: 0 0 20px var(--font);
 }
 nav div {
   width: 75%;
