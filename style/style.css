@@ -23,7 +23,6 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  color: var(--fontColor);
 }
 #c.A {
   opacity: 0;
@@ -447,7 +446,6 @@ footer span {
   .b1,
   .b2 {
     height: 42px;
-    font-size: 8;
     width: 30%;
   }
   .cc {

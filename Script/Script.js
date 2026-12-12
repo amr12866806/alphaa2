@@ -34,7 +34,6 @@ let by = document.getElementById("by");
 let lli = document.getElementById("lli");
 let sd = document.getElementById("sd");
 let body = document.getElementById("body");
-let white = document.getElementById("white");
 let header = document.getElementById("header");
 let logo2 = document.getElementById("logo2");
 let kk = document.getElementById("kk");
@@ -62,6 +61,9 @@ let ci = 0;
 //-------------------------------------------
 if (window.localStorage.getItem("backgrounddark") === "1") {
   aa++;
+  for (let i = 0; i < Texts.length; i++) {
+    Texts[i].style.color = "#b8b0a4";
+  }
   body.style.backgroundImage = bck;
   c.style.backgroundImage = bck;
   dark.src = "Img/dark1";
@@ -78,9 +80,6 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   for (let i = 0; i < box.length; i++) {
     box[i].style.borderColor = "#8a8985";
     box[i].style.boxShadow = "0 0 10px #8a8985";
-  }
-  for (let i = 0; i < Texts.length; i++) {
-    Texts[i].style.color = "#b8b0a4";
   }
   for (let i = 0; i < h2.length; i++) {
     h2[i].style.color = "#f5f0e6";
@@ -108,6 +107,9 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
 function hh() {
   if (localStorage.getItem("backgrounddark") === "1") {
     aa = 1;
+    for (let i = 0; i < Texts.length; i++) {
+      Texts[i].style.color = "#b8b0a4";
+    }
     console.log("amr");
     body.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
@@ -122,20 +124,6 @@ function hh() {
     li.style.backgroundImage = bck;
     kk.src = "Img/logo.png";
     header.style.backgroundImage = bck;
-    if (a === 1) {
-      cc.style.backgroundColor = "#12110f";
-      cc.style.color = "white";
-      ccSpan.style.color = "white";
-      if (map) map.src = "Img/map1.webp";
-    } else {
-      cc.style.backgroundColor = "#c29b61";
-      cc.style.color = "#12110f";
-      ccSpan.style.color = "#12110f";
-      map.src = "Img/map.webp";
-    }
-    for (let i = 0; i < Texts.length; i++) {
-      Texts[i].style.color = "#b8b0a4";
-    }
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "#c29b61";
       btn[i].style.color = "#12110f";
@@ -151,8 +139,22 @@ function hh() {
       box[i].style.borderColor = "#8a8985";
       box[i].style.boxShadow = "0 0 10px #8a8985";
     }
+    if (a === 1) {
+      cc.style.backgroundColor = "#12110f";
+      cc.style.color = "white";
+      ccSpan.style.color = "white";
+      if (map) map.src = "Img/map1.webp";
+    } else {
+      cc.style.backgroundColor = "#c29b61";
+      cc.style.color = "#12110f";
+      ccSpan.style.color = "#12110f";
+      map.src = "Img/map.webp";
+    }
   } else {
     console.log("amr1");
+    for (let i = 0; i < Texts.length; i++) {
+      Texts[i].style.color = "";
+    }
     dark.src = "Img/dark";
     logo2.src = "Img/Logob";
     body.style.backgroundImage = wit;
@@ -165,9 +167,6 @@ function hh() {
     alex1.style.backgroundImage = wit;
     header.style.backgroundImage = wit;
     lli.src = "Img/dr.png";
-    for (let i = 0; i < Texts.length; i++) {
-      Texts[i].style.color = "";
-    }
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "";
       btn[i].style.color = "";
@@ -208,14 +207,6 @@ function dark00() {
 }
 dark.onclick = dark00;
 window.addEventListener("pageshow", hh);
-window.addEventListener("pageshow", function () {
-  if (localStorage.getItem("backgrounddark") === "1") {
-    aa = 1;
-  } else {
-    aa = 0;
-  }
-  reset1();
-});
 //----------------------------------------
 setInterval(function () {
   ci++;
