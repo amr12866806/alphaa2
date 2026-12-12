@@ -91,7 +91,7 @@ header {
   position: fixed;
   width: 70%;
   top: 10px;
-  left: 15%;
+transform: translateX(-20%);
   border-radius: 40px;
   z-index: 1000;
   user-select: none;
