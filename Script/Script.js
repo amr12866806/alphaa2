@@ -6,7 +6,7 @@ setTimeout(function () {
 }, 1000);
 
 let nav = document.getElementById("nav");
-let images = ["Img/nev.jpg", "Img/nav3.jpg"];
+let images = ["Img/ram2.jpg", "Img/ram1.jpg","Img/ram3.webp","Img/ram4.webp"];
 let ci = 0;
 setInterval(function () {
   ci++;
