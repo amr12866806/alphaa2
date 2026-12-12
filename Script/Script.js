@@ -59,9 +59,55 @@ setTimeout(function () {
   page.style.display = "grid";
 }, 1000);
 let ci = 0;
+//-------------------------------------------
+if (window.localStorage.getItem("backgrounddark") === "1") {
+  aa++;
+  body.style.backgroundImage = bck;
+  c.style.backgroundImage = bck;
+  dark.src = "Img/dark1";
+  lli.src = "Img/dr1.webp";
+  logo2.src = "Img/logo.png";
+  behara1.style.backgroundImage = bck;
+  Cairo1.style.backgroundImage = bck;
+  sinai1.style.backgroundImage = bck;
+  vid1.style.backgroundImage = bck;
+  alex1.style.backgroundImage = bck;
+  li.style.backgroundImage = bck;
+  header.style.backgroundImage =
+    "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
+  for (let i = 0; i < box.length; i++) {
+    box[i].style.borderColor = "#8a8985";
+    box[i].style.boxShadow = "0 0 10px #8a8985";
+  }
+  for (let i = 0; i < Texts.length; i++) {
+    Texts[i].style.color = "#b8b0a4";
+  }
+  for (let i = 0; i < h2.length; i++) {
+    h2[i].style.color = "#f5f0e6";
+  }
+  for (let i = 0; i < btn.length; i++) {
+    btn[i].style.backgroundColor = "#c29b61";
+    btn[i].style.color = "#12110f";
+  }
+  for (let i = 0; i < btn1.length; i++) {
+    btn1[i].style.backgroundColor = "#c29b61";
+    btn1[i].style.color = "#12110f";
+  }
+  if (a === 1) {
+    cc.style.backgroundColor = "#12110f";
+    cc.style.color = "white";
+    ccSpan.style.color = "white";
+    map.src = "Img/map1.webp";
+  } else {
+    cc.style.backgroundColor = "#c29b61";
+    cc.style.color = "#12110f";
+    ccSpan.style.color = "#12110f";
+    map.src = "Img/map.webp";
+  }
+}
 function hh() {
   if (localStorage.getItem("backgrounddark") === "1") {
-    aa=1;
+    aa = 1;
     console.log("amr");
     body.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
@@ -76,19 +122,19 @@ function hh() {
     li.style.backgroundImage = bck;
     kk.src = "Img/logo.png";
     header.style.backgroundImage = bck;
-    for (let i = 0; i < Texts.length; i++) {
-      Texts[i].style.color = "#b8b0a4";
-    }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
-      if (ccSpan) ccSpan.style.color = "white";
+      ccSpan.style.color = "white";
       if (map) map.src = "Img/map1.webp";
     } else {
       cc.style.backgroundColor = "#c29b61";
       cc.style.color = "#12110f";
-      if (ccSpan) ccSpan.style.color = "#12110f";
-      if (map) map.src = "Img/map.webp";
+      ccSpan.style.color = "#12110f";
+      map.src = "Img/map.webp";
+    }
+    for (let i = 0; i < Texts.length; i++) {
+      Texts[i].style.color = "#b8b0a4";
     }
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "#c29b61";
@@ -100,6 +146,10 @@ function hh() {
     }
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "#f5f0e6";
+    }
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.borderColor = "#8a8985";
+      box[i].style.boxShadow = "0 0 10px #8a8985";
     }
   } else {
     console.log("amr1");
@@ -124,6 +174,14 @@ function hh() {
     }
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "";
+    }
+    for (let i = 0; i < btn1.length; i++) {
+      btn1[i].style.backgroundColor = "";
+      btn1[i].style.color = "";
+    }
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.borderColor = "";
+      box[i].style.boxShadow = "0 0 10px #3b2a1a";
     }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
@@ -293,51 +351,6 @@ logo.onclick = function () {
   });
 };
 //-----------------------------------------------------
-if (window.localStorage.getItem("backgrounddark") === "1") {
-  aa++;
-  body.style.backgroundImage = bck;
-  c.style.backgroundImage = bck;
-  dark.src = "Img/dark1";
-  lli.src = "Img/dr1.webp";
-  logo2.src = "Img/logo.png";
-  behara1.style.backgroundImage = bck;
-  Cairo1.style.backgroundImage = bck;
-  sinai1.style.backgroundImage = bck;
-  vid1.style.backgroundImage = bck;
-  alex1.style.backgroundImage = bck;
-  li.style.backgroundImage = bck;
-  header.style.backgroundImage =
-    "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
-  for (let i = 0; i < box.length; i++) {
-    box[i].style.borderColor = "#8a8985";
-    box[i].style.boxShadow = "0 0 10px #8a8985";
-  }
-  for (let i = 0; i < Texts.length; i++) {
-    Texts[i].style.color = "#b8b0a4";
-  }
-  for (let i = 0; i < h2.length; i++) {
-    h2[i].style.color = "#f5f0e6";
-  }
-  for (let i = 0; i < btn.length; i++) {
-    btn[i].style.backgroundColor = "#c29b61";
-    btn[i].style.color = "#12110f";
-  }
-  for (let i = 0; i < btn1.length; i++) {
-    btn1[i].style.backgroundColor = "#c29b61";
-    btn1[i].style.color = "#12110f";
-  }
-  if (a === 1) {
-    cc.style.backgroundColor = "#12110f";
-    cc.style.color = "white";
-    if (ccSpan) ccSpan.style.color = "white";
-    if (map) map.src = "Img/map1.webp";
-  } else {
-    cc.style.backgroundColor = "#c29b61";
-    cc.style.color = "#12110f";
-    if (ccSpan) ccSpan.style.color = "#12110f";
-    if (map) map.src = "Img/map.webp";
-  }
-}
 //-----------------------------------------------
 no.textContent = "لا توجد محافظات مطابقة لبحثك.";
 no.style.display = "none";
