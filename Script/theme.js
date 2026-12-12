@@ -49,7 +49,7 @@ function hh() {
     footer.style.backgroundImage = "";
     footer.style.color = "";
     asmaa2.style.color = "";
-    hoda.src = "Img/logob";
+    hoda.src = "./Img/logob";
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "";
     }
