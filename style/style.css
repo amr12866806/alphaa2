@@ -31,6 +31,30 @@
 #kk {
   width: 150px;
 }
+.load {
+  display: flex;
+  justify-content: center;
+}
+.load div {
+  width: 10px;
+  height: 10px;
+  background-color: var(--font);
+  margin: 40px 5px;
+  border-radius: 50%;
+  animation: load 0.9s infinite alternate;
+}
+.load .two {
+  animation-delay: 0.3s;
+}
+.load .three {
+  animation-delay: 0.6s;
+}
+@keyframes load {
+  to {
+    opacity: 0.2;
+    transform: translateY(-10px);
+  }
+}
 /* -------------------------- */
 #body {
   width: 100%;
@@ -508,11 +532,6 @@ footer span {
     background-color: var(--font);
   }
 }
-/* @keyframes cc {
-  from {
-    background-color: #12110f;
-  }
-} */
 @keyframes appearOnScroll {
   from {
     opacity: 0;
@@ -524,32 +543,20 @@ footer span {
   }
 }
 
-.img div{
-  /* العنصر يبدأ مخفياً ومزاحاً للأسفل */
+.img div {
   opacity: 0;
   transform: translateY(30px);
 
-  /* ربط الحركة بالتمرير داخل نافذة العرض */
   animation: appearOnScroll linear both;
   animation-timeline: view();
 
-  /* تحديد متى تبدأ الحركة وتنتهي أثناء دخول العنصر للشاشة */
   animation-range: entry 10% cover 35%;
 }
-  /* @supports (animation-timeline: view()) {
-    .reveal-side {
-      opacity: 0;
-      transform: translateX(-40px);
-      animation: slideInSmooth ease-out both;
-      animation-timeline: view();
-      animation-range: entry 15% cover 35%;
-    }
+
+/* @media (prefers-reduced-motion: reduce) {
+  .reveal-side {
+    animation: none;
+    opacity: 1;
+    transform: none;
   }
-  
-  @media (prefers-reduced-motion: reduce) {
-    .reveal-side {
-      animation: none;
-      opacity: 1;
-      transform: none;
-    }
-  } */
+} */

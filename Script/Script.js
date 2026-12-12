@@ -56,7 +56,7 @@ let mohavza = document.querySelectorAll("img[rg]");
 setTimeout(function () {
   c.classList.add("A");
   page.style.display = "grid";
-}, 2000);
+}, 3000);
 let ci = 0;
 //-------------------------------------------
 if (window.localStorage.getItem("backgrounddark") === "1") {
