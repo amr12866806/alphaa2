@@ -197,6 +197,7 @@ let Texts = document.querySelectorAll("h2,span,a,div");
 let c = document.getElementById("c");
 let box = document.querySelectorAll("section .img div");
 let btn = document.querySelectorAll(".img a");
+let btn1 = document.querySelectorAll(".rahla div span ,.rahla div a");
 let h2 = document.querySelectorAll(".img h2");
 
 if (window.localStorage.getItem("backgrounddark") === "1") {
@@ -227,6 +228,10 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   for (let i = 0; i < btn.length; i++) {
     btn[i].style.backgroundColor = "#c29b61";
     btn[i].style.color = "#12110f";
+  }
+  for (let i = 0; i < btn1.length; i++) {
+    btn1[i].style.backgroundColor = "#c29b61";
+    btn1[i].style.color = "#12110f";
   }
   if (a === 1) {
     cc.style.backgroundColor = "#12110f";
@@ -276,6 +281,10 @@ function hh() {
       btn[i].style.backgroundColor = "#c29b61";
       btn[i].style.color = "#12110f";
     }
+    for (let i = 0; i < btn1.length; i++) {
+      btn1[i].style.backgroundColor = "#c29b61";
+      btn1[i].style.color = "#12110f";
+    }
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "#f5f0e6";
     }
@@ -297,7 +306,7 @@ function hh() {
       Texts[i].style.color = "";
     }
     for (let i = 0; i < btn.length; i++) {
-      btn[i].style.backgroundColor = "#c29b61";
+      btn[i].style.backgroundColor = "";
       btn[i].style.color = "";
     }
     for (let i = 0; i < h2.length; i++) {
