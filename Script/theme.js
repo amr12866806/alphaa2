@@ -1,7 +1,7 @@
 let body = document.getElementById("body");
 let dark = document.getElementById("dark");
 let header = document.getElementById("header");
-let hoda = document.getElementsByClassName("hoda");
+let hoda = document.querySelector(".hoda");
 let asmaa2 = document.getElementById("asmaa2");
 let footer = document.getElementById("footer");
 let Texts = document.querySelectorAll("h2,span,a,div");
@@ -49,7 +49,7 @@ function hh() {
     footer.style.backgroundImage = "";
     footer.style.color = "";
     asmaa2.style.color = "";
-    hoda.src = "./Img/logob";
+    hoda.src = "Img/Logob";
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "";
     }
