@@ -90,10 +90,9 @@ header {
   padding: 10px 20px;
   position: fixed;
   width: 70%;
-  top: 10px;
-  left: 50%;
-  right: auto;
-  transform: translateX(-50%);
+  left: 0;
+  right: 0;
+  margin-inline: auto;
   border-radius: 40px;
   z-index: 1000;
   user-select: none;
