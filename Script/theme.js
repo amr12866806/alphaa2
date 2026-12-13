@@ -24,8 +24,8 @@ function hh() {
     dark.src = "Img/dark1";
     hoda.src = "Img/logo.png";
     for (let i = 0; i < box.length; i++) {
-      box[i].style.borderColor = "#8a8985";
-      box[i].style.boxShadow = "0 0 10px #8a8985";
+      box[i].style.backgroundColor = "#1e1c18";
+      box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
     }
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "#b8b0a4";
@@ -49,6 +49,10 @@ function hh() {
     footer.style.color = "";
     asmaa2.style.color = "";
     hoda.src = "Img/Logob";
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.backgroundColor = wit;
+      box[i].style.border = "none";
+    }
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "";
     }

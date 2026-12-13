@@ -40,7 +40,7 @@ let kk = document.getElementById("kk");
 let qus = document.getElementById("qus");
 let Texts = document.querySelectorAll("h2,span,a,div");
 let c = document.getElementById("c");
-let box = document.querySelectorAll("section .img div");
+let box = document.querySelectorAll("section .img div ");
 let btn = document.querySelectorAll(".img a");
 let btn1 = document.querySelectorAll(".rahla div span ,.rahla div a");
 let h2 = document.querySelectorAll(".img h2");
@@ -76,10 +76,10 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   alex1.style.backgroundImage = bck;
   li.style.backgroundImage = bck;
   header.style.backgroundColor = "#12110f80";
-  // for (let i = 0; i < box.length; i++) {
-  //   box[i].style.borderColor = "#8a8985";
-  //   box[i].style.boxShadow = "0 0 10px #8a8985";
-  // }
+  for (let i = 0; i < box.length; i++) {
+    box[i].style.backgroundColor = "#1e1c18";
+    box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
+  }
   for (let i = 0; i < h2.length; i++) {
     h2[i].style.color = "#f5f0e6";
   }
@@ -134,10 +134,10 @@ function hh() {
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "#f5f0e6";
     }
-    // for (let i = 0; i < box.length; i++) {
-    //   box[i].style.borderColor = "#8a8985";
-    //   box[i].style.boxShadow = "0 0 10px #8a8985";
-    // }
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.backgroundColor = "#1e1c18";
+      box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
+    }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
@@ -177,10 +177,10 @@ function hh() {
       btn1[i].style.backgroundColor = "";
       btn1[i].style.color = "";
     }
-    // for (let i = 0; i < box.length; i++) {
-    //   box[i].style.borderColor = "";
-    //   box[i].style.boxShadow = "0 0 10px #3b2a1a";
-    // }
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.backgroundColor = wit;
+      box[i].style.border = "1px solid wit";
+    }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
@@ -238,14 +238,14 @@ cc.onclick = function () {
     if (aa === 1) {
       cc.style.backgroundColor = "#c29b61";
       cc.style.color = "#12110f";
-      if (ccSpan) ccSpan.style.color = "#12110f";
-      if (map) map.src = "Img/map.webp";
+      ccSpan.style.color = "#12110f";
+      map.src = "Img/map.webp";
     } else {
       cc.style.backgroundImage = "";
       cc.style.backgroundColor = "";
       cc.style.color = "";
-      if (ccSpan) ccSpan.style.color = "";
-      if (map) map.src = "Img/map.webp";
+      ccSpan.style.color = "";
+      map.src = "Img/map.webp";
     }
   }
 };

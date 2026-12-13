@@ -17,15 +17,17 @@
   position: fixed;
   inset: 0;
   opacity: 1;
+  z-index: 9999; /* عشان يفضل فوق الصفحة كلها */
+  background-color: #ebe4d5;
   pointer-events: auto;
-  transition: opacity 0.8s ease;
+  transition: transform 0.5s ease;
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
 }
 #c.A {
-  opacity: 0;
+  transform: translateY(-100%);
   pointer-events: none;
 }
 #kk {
@@ -265,7 +267,7 @@ nav input:hover {
   animation-duration: 3s;
 }
 .cc img {
-  width: 100px;
+  width: 20%;
 }
 /* ----------------------------- */
 aside {
@@ -505,7 +507,7 @@ footer span {
     margin: 12px 0px;
   }
   .cc img {
-    width: 25%;
+    width: 17%;
   }
   main div video {
     max-height: 60vh;

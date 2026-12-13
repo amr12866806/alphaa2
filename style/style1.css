@@ -78,13 +78,14 @@ a {
   background-clip: text;
   color: transparent;
   font-size: 70px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
 }
 #asmaa2 span {
   color: var(--ancient-beenl);
   font-size: 20px;
   display: flex;
   flex-wrap: wrap;
-  text-shadow: 0 0 10px var(--font);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
 }
 /* ------------------------------- */
 section {
@@ -105,9 +106,8 @@ section {
   border-radius: 50px 5px;
   padding: 16px 16px 26px;
   text-align: center;
-  border: 1px solid var(--font);
+  background-color: var(--ancient-beenl);
   transition: 0.3s ease;
-  box-shadow: 0 0 10px var(--font);
 }
 .img div:hover {
   transform: translatey(-6px);
@@ -119,6 +119,7 @@ section {
   background-size: cover;
   background-position: center;
   border-radius: 20px;
+  object-fit: cover;
 }
 .img2:hover {
   transform: scale(1.03);
