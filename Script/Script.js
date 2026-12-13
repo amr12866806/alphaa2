@@ -208,6 +208,10 @@ function dark00() {
 dark.onclick = dark00;
 window.addEventListener("pageshow", hh);
 //----------------------------------------
+for (let i = 0; i < images.length; i++) {
+  let img = new Image();
+  img.src = images[i];
+}
 setInterval(function () {
   ci++;
   if (ci === images.length) {
