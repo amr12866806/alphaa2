@@ -38,7 +38,8 @@ let header = document.getElementById("header");
 let logo2 = document.getElementById("logo2");
 let kk = document.getElementById("kk");
 let qus = document.getElementById("qus");
-let Texts = document.querySelectorAll("h2,span,a,div");
+let Texts = document.querySelectorAll(
+  "section .img span, #vid span, #vid h2, footer span, #li a, #li span, #c span");
 let c = document.getElementById("c");
 let box = document.querySelectorAll("section .img div ");
 let btn = document.querySelectorAll(".img a");
@@ -64,18 +65,6 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   for (let i = 0; i < Texts.length; i++) {
     Texts[i].style.color = "#b8b0a4";
   }
-  body.style.backgroundImage = bck;
-  c.style.backgroundImage = bck;
-  dark.src = "Img/dark1";
-  lli.src = "Img/dr1.webp";
-  logo2.src = "Img/logo.png";
-  behara1.style.backgroundImage = bck;
-  Cairo1.style.backgroundImage = bck;
-  sinai1.style.backgroundImage = bck;
-  vid1.style.backgroundImage = bck;
-  alex1.style.backgroundImage = bck;
-  li.style.backgroundImage = bck;
-  header.style.backgroundColor = "#12110f80";
   for (let i = 0; i < box.length; i++) {
     box[i].style.backgroundColor = "#1e1c18";
     box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
@@ -91,6 +80,18 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
     btn1[i].style.backgroundColor = "#c29b61";
     btn1[i].style.color = "#12110f";
   }
+  body.style.backgroundImage = bck;
+  c.style.backgroundImage = bck;
+  dark.src = "Img/dark1";
+  lli.src = "Img/dr1.webp";
+  logo2.src = "Img/logo.png";
+  behara1.style.backgroundImage = bck;
+  Cairo1.style.backgroundImage = bck;
+  sinai1.style.backgroundImage = bck;
+  vid1.style.backgroundImage = bck;
+  alex1.style.backgroundImage = bck;
+  li.style.backgroundImage = bck;
+  header.style.backgroundColor = "#12110f80";
   if (a === 1) {
     cc.style.backgroundColor = "#12110f";
     cc.style.color = "white";
@@ -109,20 +110,6 @@ function hh() {
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "#b8b0a4";
     }
-    console.log("amr");
-    body.style.backgroundImage = bck;
-    c.style.backgroundImage = bck;
-    dark.src = "Img/dark1";
-    logo2.src = "Img/logo.png";
-    behara1.style.backgroundImage = bck;
-    Cairo1.style.backgroundImage = bck;
-    vid1.style.backgroundImage = bck;
-    sinai1.style.backgroundImage = bck;
-    alex1.style.backgroundImage = bck;
-    lli.src = "Img/dr1.webp";
-    li.style.backgroundImage = bck;
-    kk.src = "Img/logo.png";
-    header.style.backgroundColor = "#12110f80";
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "#c29b61";
       btn[i].style.color = "#12110f";
@@ -138,6 +125,20 @@ function hh() {
       box[i].style.backgroundColor = "#1e1c18";
       box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
     }
+    console.log("amr");
+    body.style.backgroundImage = bck;
+    c.style.backgroundImage = bck;
+    dark.src = "Img/dark1";
+    logo2.src = "Img/logo.png";
+    behara1.style.backgroundImage = bck;
+    Cairo1.style.backgroundImage = bck;
+    vid1.style.backgroundImage = bck;
+    sinai1.style.backgroundImage = bck;
+    alex1.style.backgroundImage = bck;
+    lli.src = "Img/dr1.webp";
+    li.style.backgroundImage = bck;
+    kk.src = "Img/logo.png";
+    header.style.backgroundColor = "#12110f80";
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
@@ -154,18 +155,6 @@ function hh() {
     for (let i = 0; i < Texts.length; i++) {
       Texts[i].style.color = "";
     }
-    dark.src = "Img/dark";
-    logo2.src = "Img/Logob";
-    body.style.backgroundImage = wit;
-    c.style.backgroundImage = wit;
-    behara1.style.backgroundImage = wit;
-    Cairo1.style.backgroundImage = wit;
-    sinai1.style.backgroundImage = wit;
-    li.style.backgroundImage = wit;
-    vid1.style.backgroundImage = wit;
-    alex1.style.backgroundImage = wit;
-    header.style.backgroundColor = wit;
-    lli.src = "Img/dr.png";
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "";
       btn[i].style.color = "";
@@ -179,8 +168,20 @@ function hh() {
     }
     for (let i = 0; i < box.length; i++) {
       box[i].style.backgroundColor = wit;
-      box[i].style.border = "1px solid wit";
+      box[i].style.border = "";
     }
+    dark.src = "Img/dark";
+    logo2.src = "Img/Logob";
+    body.style.backgroundImage = wit;
+    c.style.backgroundImage = wit;
+    behara1.style.backgroundImage = wit;
+    Cairo1.style.backgroundImage = wit;
+    sinai1.style.backgroundImage = wit;
+    li.style.backgroundImage = wit;
+    vid1.style.backgroundImage = wit;
+    alex1.style.backgroundImage = wit;
+    header.style.backgroundColor = wit;
+    lli.src = "Img/dr.png";
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
