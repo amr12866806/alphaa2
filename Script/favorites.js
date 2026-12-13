@@ -5,7 +5,7 @@ setTimeout(function () {
   b.classList.add("A");
   page.style.display = "grid";
 }, 2000);
-//تغير صورة النيف كل 3 ثواني
+// تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
 let images = ["Img/ram2.jpg", "Img/ram1.jpg", "Img/ram3.webp", "Img/ram4.webp"];
 let ci = 0;
@@ -81,15 +81,14 @@ function applyTheme() {
     }
   } else {
     aa = 0;
-    body.style.backgroundImage = "";
-    header.style.backgroundImage = "";
-    footer.style.backgroundImage = "";
-    c.style.backgroundImage = "";
-    for (let i = 0; i < Texts.length; i++) {
-      Texts[i].style.color = "";
-    }
+    // body.style.backgroundImage = "";
+    // header.style.backgroundImage = "";
+    // footer.style.backgroundImage = "";
+    // c.style.backgroundImage = "";
+    // for (let i = 0; i < Texts.length; i++) {
+    //   Texts[i].style.color = "";
+    // }
   }
 }
-
 applyTheme();
 window.addEventListener("pageshow", applyTheme);

@@ -184,8 +184,8 @@ cc.onclick = function () {
     vid1.style.justifyContent = "center";
     cc.style.backgroundColor = "#12110f";
     cc.style.color = "white";
-    if (ccSpan) ccSpan.style.color = "white";
-    if (map) map.src = "Img/map1.webp";
+    ccSpan.style.color = "white";
+    map.src = "Img/map1.webp";
     behara1.style.display = "none";
     Cairo1.style.display = "none";
     alex1.style.display = "none";
@@ -320,6 +320,7 @@ function search1() {
   let mch = 0;
 
   for (let i = 0; i < k.length; i++) {
+    //السطر 50
     const title = normalizeArabic(k[i].querySelector("h2").textContent.trim());
     const img = k[i].querySelector("img[rg]");
     const irg = img.getAttribute("rg");
@@ -387,7 +388,7 @@ function reset1() {
 }
 all.onclick = function () {
   elasas = "all";
-  search1(); // دي بترجع الفيد
+  search1();
   reset1();
 };
 by.onclick = function () {
