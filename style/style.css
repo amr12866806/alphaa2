@@ -417,11 +417,10 @@ section {
   transition: all 0.3s ease;
 }
 .img2:hover {
-  transform-origin: 75% 75%;
   background-color: black;
-  transform: scaleY(1.4) scalex(1.1) rotate(2deg);
-  -webkit-transform: scaleY(1.4) scalex(1.1) rotate(2deg);
-  /* opacity: 0.9; */
+  transform: scale(1.1) rotate(2deg);
+  -webkit-transform:scale(1.1)  rotate(2deg);
+  opacity: 0.9;
 }
 section .img div {
   position: relative;
