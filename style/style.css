@@ -374,6 +374,7 @@ section {
   display: flex;
   justify-content: center;
   text-align: center;
+  overflow: hidden;
 }
 
 .img {
