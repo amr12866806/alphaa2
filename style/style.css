@@ -65,7 +65,6 @@
   color: var(--font);
   animation-name: change;
   animation-duration: 1s;
-  
 }
 .page {
   display: none;
@@ -461,6 +460,9 @@ footer span {
 
 @media (max-width: 768px) {
   header {
+    width: 92%;
+    flex-wrap: nowrap;
+    padding: 8px 14px;
     font-size: 13px;
   }
   header img {
@@ -491,7 +493,7 @@ footer span {
     margin: 0px 3px;
   }
   nav div {
-    margin-top: 10px;
+    width: 90%;
   }
   #search {
     width: 100%;
@@ -499,8 +501,9 @@ footer span {
   }
   .b1,
   .b2 {
-    height: 42px;
-    width: 30%;
+    width: 32%;
+    padding: 8px 6px;
+    font-size: 12px;
   }
   .cc {
     height: 42px;

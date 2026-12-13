@@ -39,7 +39,8 @@ let logo2 = document.getElementById("logo2");
 let kk = document.getElementById("kk");
 let qus = document.getElementById("qus");
 let Texts = document.querySelectorAll(
-  "section .img span, #vid span, #vid h2, footer span, #li a, #li span, #c span");
+  "section .img span, #vid span, #vid h2, footer span, #li a, #li span, #c span, #header p",
+);
 let c = document.getElementById("c");
 let box = document.querySelectorAll("section .img div ");
 let btn = document.querySelectorAll(".img a");
@@ -60,50 +61,6 @@ setTimeout(function () {
 }, 3000);
 let ci = 0;
 //-------------------------------------------
-if (window.localStorage.getItem("backgrounddark") === "1") {
-  aa++;
-  for (let i = 0; i < Texts.length; i++) {
-    Texts[i].style.color = "#b8b0a4";
-  }
-  for (let i = 0; i < box.length; i++) {
-    box[i].style.backgroundColor = "#1e1c18";
-    box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
-  }
-  for (let i = 0; i < h2.length; i++) {
-    h2[i].style.color = "#f5f0e6";
-  }
-  for (let i = 0; i < btn.length; i++) {
-    btn[i].style.backgroundColor = "#c29b61";
-    btn[i].style.color = "#12110f";
-  }
-  for (let i = 0; i < btn1.length; i++) {
-    btn1[i].style.backgroundColor = "#c29b61";
-    btn1[i].style.color = "#12110f";
-  }
-  body.style.backgroundImage = bck;
-  c.style.backgroundImage = bck;
-  dark.src = "Img/dark1";
-  lli.src = "Img/dr1.webp";
-  logo2.src = "Img/logo.png";
-  behara1.style.backgroundImage = bck;
-  Cairo1.style.backgroundImage = bck;
-  sinai1.style.backgroundImage = bck;
-  vid1.style.backgroundImage = bck;
-  alex1.style.backgroundImage = bck;
-  li.style.backgroundImage = bck;
-  header.style.backgroundColor = "#12110f80";
-  if (a === 1) {
-    cc.style.backgroundColor = "#12110f";
-    cc.style.color = "white";
-    ccSpan.style.color = "white";
-    map.src = "Img/map1.webp";
-  } else {
-    cc.style.backgroundColor = "#c29b61";
-    cc.style.color = "#12110f";
-    ccSpan.style.color = "#12110f";
-    map.src = "Img/map.webp";
-  }
-}
 function hh() {
   if (localStorage.getItem("backgrounddark") === "1") {
     aa = 1;

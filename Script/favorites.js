@@ -7,7 +7,7 @@ setTimeout(function () {
 }, 2000);
 //تغير صورة النيف كل 3 ثواني
 let nav = document.getElementById("nav");
-let images = ["Img/ram2.jpg", "Img/ram1.jpg","Img/ram3.webp","Img/ram4.webp"];
+let images = ["Img/ram2.jpg", "Img/ram1.jpg", "Img/ram3.webp", "Img/ram4.webp"];
 let ci = 0;
 setInterval(function () {
   ci++;
@@ -45,6 +45,7 @@ for (let i = 0; i < cards.length; i++) {
     card.style.display = "none";
   };
 }
+let box = document.querySelectorAll("section .img div ");
 let body = document.getElementById("body");
 let header = document.getElementById("header");
 let footer = document.getElementById("footer");
@@ -60,7 +61,7 @@ function applyTheme() {
   if (localStorage.getItem("backgrounddark") === "1") {
     aa = 1;
     body.style.backgroundImage = bck;
-    header.style.backgroundImage = bck;
+    header.style.backgroundColor = "#12110f80";
     footer.style.backgroundImage = bck;
     c.style.backgroundImage = bck;
     kk.src = "Img/heartf.png";
@@ -73,6 +74,10 @@ function applyTheme() {
     }
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "#f5f0e6";
+    }
+    for (let i = 0; i < box.length; i++) {
+      box[i].style.backgroundColor = "#1e1c18";
+      box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
     }
   } else {
     aa = 0;
