@@ -39,7 +39,7 @@ let logo2 = document.getElementById("logo2");
 let kk = document.getElementById("kk");
 let qus = document.getElementById("qus");
 let Texts = document.querySelectorAll(
-  "section .img span, #vid span, #vid h2, footer span, #li a, #li span, #c span, #header p",
+  "section .img span, #vid span, #vid h2, footer span, #li a, #li span, #c span, #header p,#vid1 span",
 );
 let c = document.getElementById("c");
 let box = document.querySelectorAll("section .img div ");
@@ -100,7 +100,7 @@ function hh() {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
       ccSpan.style.color = "white";
-      if (map) map.src = "Img/map1.webp";
+      map.src = "Img/map1.webp";
     } else {
       cc.style.backgroundColor = "#c29b61";
       cc.style.color = "#12110f";

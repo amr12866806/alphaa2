@@ -85,8 +85,8 @@ function applyTheme() {
     header.style.backgroundImage = "";
     footer.style.backgroundImage = "";
     c.style.backgroundImage = "";
-    for (let i = 0; i < cardTexts.length; i++) {
-      cardTexts[i].style.color = "";
+    for (let i = 0; i < Texts.length; i++) {
+      Texts[i].style.color = "";
     }
   }
 }
