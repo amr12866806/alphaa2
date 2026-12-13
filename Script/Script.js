@@ -75,12 +75,11 @@ if (window.localStorage.getItem("backgrounddark") === "1") {
   vid1.style.backgroundImage = bck;
   alex1.style.backgroundImage = bck;
   li.style.backgroundImage = bck;
-  header.style.backgroundImage =
-    "linear-gradient(to right, rgba(18, 39, 62, 0.43), #00000073)";
-  for (let i = 0; i < box.length; i++) {
-    box[i].style.borderColor = "#8a8985";
-    box[i].style.boxShadow = "0 0 10px #8a8985";
-  }
+  header.style.backgroundColor = "#12110f80";
+  // for (let i = 0; i < box.length; i++) {
+  //   box[i].style.borderColor = "#8a8985";
+  //   box[i].style.boxShadow = "0 0 10px #8a8985";
+  // }
   for (let i = 0; i < h2.length; i++) {
     h2[i].style.color = "#f5f0e6";
   }
@@ -123,7 +122,7 @@ function hh() {
     lli.src = "Img/dr1.webp";
     li.style.backgroundImage = bck;
     kk.src = "Img/logo.png";
-    header.style.backgroundImage = bck;
+    header.style.backgroundColor = "#12110f80";
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "#c29b61";
       btn[i].style.color = "#12110f";
@@ -135,10 +134,10 @@ function hh() {
     for (let i = 0; i < h2.length; i++) {
       h2[i].style.color = "#f5f0e6";
     }
-    for (let i = 0; i < box.length; i++) {
-      box[i].style.borderColor = "#8a8985";
-      box[i].style.boxShadow = "0 0 10px #8a8985";
-    }
+    // for (let i = 0; i < box.length; i++) {
+    //   box[i].style.borderColor = "#8a8985";
+    //   box[i].style.boxShadow = "0 0 10px #8a8985";
+    // }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
@@ -165,7 +164,7 @@ function hh() {
     li.style.backgroundImage = wit;
     vid1.style.backgroundImage = wit;
     alex1.style.backgroundImage = wit;
-    header.style.backgroundImage = wit;
+    header.style.backgroundColor = wit;
     lli.src = "Img/dr.png";
     for (let i = 0; i < btn.length; i++) {
       btn[i].style.backgroundColor = "";
@@ -178,10 +177,10 @@ function hh() {
       btn1[i].style.backgroundColor = "";
       btn1[i].style.color = "";
     }
-    for (let i = 0; i < box.length; i++) {
-      box[i].style.borderColor = "";
-      box[i].style.boxShadow = "0 0 10px #3b2a1a";
-    }
+    // for (let i = 0; i < box.length; i++) {
+    //   box[i].style.borderColor = "";
+    //   box[i].style.boxShadow = "0 0 10px #3b2a1a";
+    // }
     if (a === 1) {
       cc.style.backgroundColor = "#12110f";
       cc.style.color = "white";
@@ -217,7 +216,7 @@ setInterval(function () {
   if (ci === images.length) {
     ci = 0;
   }
-  nav.style.backgroundImage = `linear-gradient(to right, rgba(0, 0, 0, 0.39), #00000082), url("${images[ci]}")`;
+  nav.style.backgroundImage = `linear-gradient(to right, #12110f98, #12110fb3), url("${images[ci]}")`;
 }, 3000);
 //-------------------------------------------------
 cc.onclick = function () {
@@ -258,12 +257,12 @@ function reset() {
   if (aa === 1) {
     cc.style.backgroundColor = "#c29b61";
     cc.style.color = "#12110f";
-    if (ccSpan) ccSpan.style.color = "#12110f";
-    if (map) map.src = "Img/map.webp";
+    ccSpan.style.color = "#12110f";
+    map.src = "Img/map.webp";
   } else {
     cc.style.color = "";
-    if (ccSpan) ccSpan.style.color = "";
-    if (map) map.src = "Img/map.webp";
+    ccSpan.style.color = "";
+    map.src = "Img/map.webp";
   }
 }
 behara.onclick = function () {
@@ -400,9 +399,9 @@ function reset1() {
   all.style.backgroundImage = "";
   by.style.backgroundImage = "";
   sd.style.backgroundImage = "";
-  all.style.backgroundColor = "#f5f1e8";
-  by.style.backgroundColor = "#f5f1e8";
-  sd.style.backgroundColor = "#f5f1e8";
+  all.style.backgroundColor = " var(--warm-lvory)";
+  by.style.backgroundColor = " var(--warm-lvory)";
+  sd.style.backgroundColor = " var(--warm-lvory)";
   all.style.color = " #3b2a1a";
   by.style.color = " #3b2a1a";
   sd.style.color = " #3b2a1a";

@@ -81,7 +81,9 @@
 /* -------------------------- */
 header {
   grid-area: header;
-  background-color: var(--warm-lvory);
+  background-color: #eae4d780;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -193,6 +195,9 @@ nav {
 nav div {
   width: 75%;
   max-width: 480px;
+}
+.as {
+  font-weight: bold;
 }
 #search {
   width: 100%;
@@ -368,7 +373,7 @@ main div video {
 /* -------------------- */
 section {
   grid-area: section;
-  padding: 10px;
+  padding: 20px;
   display: flex;
   justify-content: center;
   text-align: center;
@@ -384,11 +389,17 @@ section {
 }
 .open {
   text-decoration: none;
-  color: white;
-  background-color: var(--stone-grey);
+  color: var(--font);
+  background-color: #c29b61;
   border-radius: 50px;
   padding: 10px;
   transition: 0.3s ease;
+  animation: open1 1s infinite alternate;
+}
+@keyframes open1 {
+  from {
+    background-color: var(--stone-grey);
+  }
 }
 .img a:hover {
   transform: scale(1.05);
@@ -412,6 +423,7 @@ section {
   background-position: center;
   border-radius: 20px;
   transition: all 0.3s ease;
+  object-fit: cover;
 }
 .img2:hover {
   transform: scale(1.1) rotate(2deg);
@@ -423,13 +435,12 @@ section .img div {
   display: flex;
   flex-direction: column;
   align-items: center;
+  background-color: var(--ancient-beenl);
   border-radius: 20px;
   gap: 15px;
-  border: 1px solid var(--font);
-  box-shadow: 0 0 10px var(--font);
-  padding: 5px;
   font-size: 14px;
   overflow: hidden;
+  padding: 10px;
 }
 footer {
   grid-area: footer;
@@ -529,28 +540,20 @@ footer span {
     background-color: var(--font);
   }
 }
-@keyframes shadow {
+@keyframes show {
   from {
     opacity: 0;
-    transform: scale(0);
+    transform: translateY(50px);
   }
   to {
     opacity: 1;
-    transform: scale(1);
+    transform: translateY(0);
   }
 }
-
-.img div {
-  opacity: 0;
-  animation: shadow linear both;
-  animation-timeline: view();
-  animation-range: entry 10% cover 35%;
-}
-
-/* @media (prefers-reduced-motion: reduce) {
-  .reveal-side {
-    animation: none;
-    opacity: 1;
-    transform: none;
+@supports (animation-timeline: view()) {
+  .img div {
+    animation: show linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 35%;
   }
-} */
+}
