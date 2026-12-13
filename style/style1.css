@@ -20,7 +20,9 @@
 /* ---------------------------- */
 header {
   grid-area: header;
-  background-color: var(--warm-lvory);
+  background-color: #eae4d780;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -69,14 +71,7 @@ a {
   height: 600px;
 }
 #asmaa2 h1 {
-  background-image: linear-gradient(
-    to left,
-    var(--stone-grey),
-    var(--warm-lvory)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--warm-lvory);
   font-size: 70px;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
 }

@@ -17,12 +17,12 @@ function hh() {
   if (localStorage.getItem("backgrounddark") === "1") {
     aa = 1;
     body.style.backgroundImage = bck;
-    header.style.backgroundImage = bck;
     asmaa2.style.color = "";
     footer.style.color = "";
     footer.style.backgroundImage = bck;
     dark.src = "Img/dark1";
     hoda.src = "Img/logo.png";
+    header.style.backgroundColor = "#12110f80";
     for (let i = 0; i < box.length; i++) {
       box[i].style.backgroundColor = "#1e1c18";
       box[i].style.border = "1px solid rgba(196, 164, 107, 0.16)";
@@ -44,13 +44,13 @@ function hh() {
   } else {
     aa = 0;
     body.style.backgroundImage = "";
-    header.style.backgroundImage = "";
+    header.style.backgroundColor = "";
     footer.style.backgroundImage = "";
     footer.style.color = "";
     asmaa2.style.color = "";
     hoda.src = "Img/Logob";
     for (let i = 0; i < box.length; i++) {
-      box[i].style.backgroundColor = wit;
+      box[i].style.backgroundColor = "";
       box[i].style.border = "none";
     }
     for (let i = 0; i < Texts.length; i++) {
