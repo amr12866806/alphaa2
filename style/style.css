@@ -90,9 +90,9 @@ header {
   padding: 10px 20px;
   position: fixed;
   width: 70%;
-  left: 0;
-  right: 0;
-  margin-inline: auto;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
   border-radius: 40px;
   z-index: 1000;
   user-select: none;
@@ -373,7 +373,6 @@ section {
   display: flex;
   justify-content: center;
   text-align: center;
-  overflow: hidden;
 }
 
 .img {
@@ -417,9 +416,8 @@ section {
   transition: all 0.3s ease;
 }
 .img2:hover {
-  background-color: black;
   transform: scale(1.1) rotate(2deg);
-  -webkit-transform:scale(1.1)  rotate(2deg);
+  -webkit-transform: scale(1.1) rotate(2deg);
   opacity: 0.9;
 }
 section .img div {
@@ -536,18 +534,16 @@ footer span {
 @keyframes appearOnScroll {
   from {
     opacity: 0;
-    transform: translateX(-100%);
+    transform: scale(0);
   }
   to {
     opacity: 1;
-    transform: translateX(0);
+    transform: scale(1);
   }
 }
 
 .img div {
   opacity: 0;
-  transform: translateY(30px);
-
   animation: appearOnScroll linear both;
   animation-timeline: view();
 
